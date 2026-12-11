@@ -132,7 +132,7 @@ format:
 
 ## **15A. Introduction** {.unlisted}
 
-Widespread across Europe, northern Africa, and Asia, the silver Y moth (SLYM), *Autographa gamma* Linnaeus (Lepidoptera: Noctuidae), is a highly polyphagous defoliator of cereals, *Brassica* spp., legumes, tobacco, and a wide range of fruit and vegetable crops, with particularly significant impacts on sugar beet (`\hyperref[ref-maceljski-balarin-1972]{Maceljski and Balarin 1972}`{=latex}`<a href="#ref-maceljski-balarin-1972">Maceljski and Balarin 1972</a>`{=html}, `\hyperref[ref-venette-2003]{Venette et al. 2003}`{=latex}`<a href="#ref-venette-2003">Venette et al. 2003</a>`{=html}, Sullivan and Molet 2007, `\hyperref[ref-eppo-2019]{EPPO 2019}`{=latex}`<a href="#ref-eppo-2019">EPPO 2019</a>`{=html}, `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}). Adults undertake annual migrations to northern breeding regions across Eurasia to avoid the hot, dry conditions of Mediterranean overwintering areas (`\hyperref[ref-honek-2002]{Honěk et al. 2002}`{=latex}`<a href="#ref-honek-2002">Honěk et al. 2002</a>`{=html}, `\hyperref[ref-chapman-2012]{Chapman et al. 2012}`{=latex}`<a href="#ref-chapman-2012">Chapman et al. 2012</a>`{=html}, `\hyperref[ref-chapman-2015]{Chapman et al. 2015}`{=latex}`<a href="#ref-chapman-2015">Chapman et al. 2015</a>`{=html}, `\hyperref[ref-saulich-2017]{Saulich et al. 2017}`{=latex}`<a href="#ref-saulich-2017">Saulich et al. 2017</a>`{=html}, `\hyperref[ref-becher-revadi-2020]{Becher and Revadi 2020}`{=latex}`<a href="#ref-becher-revadi-2020">Becher and Revadi 2020</a>`{=html}). Population outbreaks in these breeding regions occur sporadically and are often associated with periods of unusually wet weather (`\hyperref[ref-maceljski-balarin-1974]{Maceljski and Balarin 1974}`{=latex}`<a href="#ref-maceljski-balarin-1974">Maceljski and Balarin 1974</a>`{=html}, `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}). The species is considered a high-risk invasive agricultural pest for the United States, with the potential to damage more than 200 plant species, including lettuce, cabbage, and grape (`\hyperref[ref-sullivan-molet-2014]{Sullivan and Molet 2014}`{=latex}`<a href="#ref-sullivan-molet-2014">Sullivan and Molet 2014</a>`{=html}). It has been intercepted hundreds of times at United States ports of entry on approximately 130 plant taxa and is considered to have a high likelihood of establishment if introduced (`\hyperref[ref-sullivan-molet-2014]{Sullivan and Molet 2014}`{=latex}`<a href="#ref-sullivan-molet-2014">Sullivan and Molet 2014</a>`{=html}).
+Widespread across Europe, northern Africa, and Asia, the silver Y moth (SLYM), *Autographa gamma* Linnaeus (Lepidoptera: Noctuidae), is a highly polyphagous defoliator of cereals, *Brassica* spp., legumes, tobacco, and a wide range of fruit and vegetable crops, with particularly significant impacts on sugar beets (`\hyperref[ref-maceljski-balarin-1972]{Maceljski and Balarin 1972}`{=latex}`<a href="#ref-maceljski-balarin-1972">Maceljski and Balarin 1972</a>`{=html}, `\hyperref[ref-venette-2003]{Venette et al. 2003}`{=latex}`<a href="#ref-venette-2003">Venette et al. 2003</a>`{=html}, Sullivan and Molet 2007, `\hyperref[ref-eppo-2019]{EPPO 2019}`{=latex}`<a href="#ref-eppo-2019">EPPO 2019</a>`{=html}, `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}). Adults undertake annual migrations to northern breeding regions across Eurasia to avoid the hot, dry conditions of Mediterranean overwintering areas (`\hyperref[ref-honek-2002]{Honěk et al. 2002}`{=latex}`<a href="#ref-honek-2002">Honěk et al. 2002</a>`{=html}, `\hyperref[ref-chapman-2012]{Chapman et al. 2012}`{=latex}`<a href="#ref-chapman-2012">Chapman et al. 2012</a>`{=html}, `\hyperref[ref-chapman-2015]{Chapman et al. 2015}`{=latex}`<a href="#ref-chapman-2015">Chapman et al. 2015</a>`{=html}, `\hyperref[ref-saulich-2017]{Saulich et al. 2017}`{=latex}`<a href="#ref-saulich-2017">Saulich et al. 2017</a>`{=html}, `\hyperref[ref-becher-revadi-2020]{Becher and Revadi 2020}`{=latex}`<a href="#ref-becher-revadi-2020">Becher and Revadi 2020</a>`{=html}). Population outbreaks in these breeding regions occur sporadically and are often associated with periods of unusually wet weather (`\hyperref[ref-maceljski-balarin-1974]{Maceljski and Balarin 1974}`{=latex}`<a href="#ref-maceljski-balarin-1974">Maceljski and Balarin 1974</a>`{=html}, `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}). The species is considered a high-risk invasive agricultural pest for the United States, with the potential to damage more than 200 plant species, including lettuce, cabbage, and grape (`\hyperref[ref-sullivan-molet-2014]{Sullivan and Molet 2014}`{=latex}`<a href="#ref-sullivan-molet-2014">Sullivan and Molet 2014</a>`{=html}). It has been intercepted hundreds of times at United States ports of entry on approximately 130 plant taxa and is considered to have a high likelihood of establishment if introduced (`\hyperref[ref-sullivan-molet-2014]{Sullivan and Molet 2014}`{=latex}`<a href="#ref-sullivan-molet-2014">Sullivan and Molet 2014</a>`{=html}).
 
 A model for SLYM developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The full set of model parameters for SLYM, including developmental temperature thresholds, degree-day requirements for individual life stages, and climate stress thresholds and limits, are available at USPest.org (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}).
 
@@ -142,7 +142,7 @@ A model for SLYM developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted egg hatch and adult emergence generally showed earlier trends across portions of the western and central United States, with later events in portions of the northern and eastern interior (@fig-slym-emergence, @fig-slym-egg-hatch). Significant changes were concentrated in scattered areas, particularly in the central and eastern United States.
+Trends in predicted first adult emergence and egg hatch for OAB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in portions of the northern interior and western United States (@fig-slym-emergence, @fig-slym-egg-hatch). Statistically significant trends were more spatially restricted, occurring primarily in the East, the South, and higher elevations of the West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.8 days per year, with some of the largest shifts occurring at higher elevations in the West. Only a few isolated areas exhibited significant trends towards later phenology. 
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, earlier predicted egg hatch and adult emergence remained evident across portions of the West and central United States, while later events occurred in parts of the northern and eastern United States (@fig-slym-emergence-recent, @fig-slym-egg-hatch-recent). Significant changes were spatially limited.
+Trends in predictions of first adult emergence and egg hatch for ASRB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. In contrast to observations from the full time period, an earlier trend in phenology was observed in the southeastern, northeastern, and Pacific Northwest regions, while later trends were more spatially expansive across the Midwest, Southwest, and at higher elevations (@fig-slym-emergence-recent, @fig-slym-egg-hatch-recent). Statistically significant trends were limited to higher elevations in the West, the Midwest, and the Eastern Seaboard. Predicted adult emergence and egg hatch shifted earlier by approximately 0.01–1.1 days per year. Only a few isolated areas exhibited significant trends towards later phenology. 
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased broadly across the northern United States over 1981–2025, while heat stress increased in the western and southern United States (@fig-slym-cold-stress, @fig-slym-heat-stress). Changes in predicted climatic suitability were extremely limited, with little significant change across the CONUS (@fig-slym-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for SLYM decreased broadly across most of the CONUS, while heat stress mainly increased in the southwestern United States and Texas (@fig-slym-cold-stress, @fig-slym-heat-stress). Significant trends toward increasing cold stress occurred across the western, northeastern, and midwestern United States, whereas significant increasing heat stress trends in the Southwest and Texas were only slightly more spatially limited than all trends. Changes in predicted climatic suitability were extremely limited, with isolated significant changes only appearing along the California-Arizona border (@fig-slym-suitability). 
 
 ```{r}
 #| echo: false
@@ -219,13 +219,13 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, cold-stress changes became more mixed, with increases across portions of the northern and central interior (@fig-slym-cold-stress-recent). Heat stress continued to increase in the Southwest and southern Great Plains (@fig-slym-heat-stress-recent). Climatic-suitability changes remained negligible and highly localized (@fig-slym-suitability-recent).
+Predicted changes to cold stress over the recent 24-year period (2001–2025) encompassed most of CONUS but were much more variable than over the entire 44-year period (1981-2025) (@fig-slym-cold-stress-recent). Significant decreases in cold stress were limited to California and scattered regions of the Southwest, Southeast, and Northeast, while significant changes to increasing cold stress were spatially limited. Increases to heat stress were observed in Texas and the Southwest, where significant increases also occurred but were more spatially limited (@fig-slym-heat-stress-recent). Overall predicted changes to climatic suitability varied little from the observed 1981-2025 period. Significant climatic-suitability changes were negligible and highly localized (@fig-slym-suitability-recent).
 
 ```{r}
 #| echo: false
 #| out-width: 70%
 #| fig-align: center
-#| fig-cap: "Changes (units/year) in predicted cold stress for SLYM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
+#| fig-cap: "Changes (units/year) in predicted cold stress for SLYM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-slym-cold-stress-recent
 knitr::include_graphics("figure8.png")
 ```
@@ -250,13 +250,15 @@ knitr::include_graphics("figure10.png")
 
 ## **15C. Discussion** {.unlisted}
 
-Predicted phenology for SLYM showed regional changes in timing but relatively limited changes in climatic suitability. Earlier events in portions of the West and central United States could shift seasonal activity, while contrasting trends in northern and eastern areas indicate that the response is geographically heterogeneous. The recent-period maps also show that shorter-term climate patterns can differ from the longer-term signal.
+Although SLYM is not established in the CONUS, it is considered a national priority pest, and understanding predicted changes in phenology can inform surveillance planning (`\hyperref[ref-caps-2026]{CAPS 2026}`{=latex}`<a href="#ref-caps-2026">CAPS 2026</a>`{=html}). In areas with earlier phenological events, predicted dates shifted earlier by approximately 0.01–1.1 days per year, suggesting that surveillance materials may need to be deployed earlier in the season.
 
-The broad decline in cold stress over the full period did not produce a corresponding broad increase in predicted climatic suitability. This suggests that SLYM is not strongly constrained by the modeled cold-stress threshold across most of the CONUS. Increasing heat stress in the Southwest likewise produced little measurable change in overall suitability.
+Potentially suitable environmental conditions for SLYM occur across much of the United States, and establishment risk is especially high where corn, cotton, grapes, grains, solanaceous species, and soybeans are grown (`\hyperref[ref-caps-2026]{CAPS 2026}`{=latex}`<a href="#ref-caps-2026">CAPS 2026</a>`{=html}). However, sugar beets, brassicas, and lettuce are considered at highest risk (`\hyperref[ref-ppq-2025]{USDA-APHIS-PPQ 2025}`{=latex}`<a href="#ref-ppq-2025">USDA-APHIS-PPQ 2025</a>`{=html}). Surveys should emphasize sites near warehouses that receive cargo from countries where SLYM occurs, the northeastern U.S., and host fields near ports with a history of interceptions (`\hyperref[ref-caps-2026]{CAPS 2026}`{=latex}`<a href="#ref-caps-2026">CAPS 2026</a>`{=html}). As of 2012, SLYM had been intercepted more than 500 times at U.S. ports, mainly in cargo of cut flowers and herbs from the Netherlands (271 interceptions) and Israel (192 interceptions) (`\hyperref[ref-sullivan-molet-2014]{Sullivan and Molet 2014}`{=latex}`<a href="#ref-sullivan-molet-2014">Sullivan and Molet 2014</a>`{=html}).
 
-Potentially suitable environmental conditions for SLYM occur across much of the United States, although winter conditions may prevent long-term persistence across much of the northern United States, where annual migration from southern source populations could allow temporary establishment during the growing season (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-ppq-2025]{PPQ 2025}`{=latex}`<a href="#ref-ppq-2025">PPQ 2025</a>`{=html}). In Eurasia, populations generally complete one to four generations per year, with voltinism increasing toward lower latitudes (`\hyperref[ref-saulich-2017]{Saulich et al. 2017}`{=latex}`<a href="#ref-saulich-2017">Saulich et al. 2017</a>`{=html}, `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}). Similarly, SLYM is predicted to complete one to five generations annually in the contiguous United States (CONUS), with the highest voltinism occurring in the Southeast, Southwest, and California (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-ppq-2025]{PPQ 2025}`{=latex}`<a href="#ref-ppq-2025">PPQ 2025</a>`{=html}). Hot, dry conditions may also limit populations, with increased drying in the Mediterranean region potentially reducing northward migration and consequently affecting annual population size and generation number (`\hyperref[ref-ellis-2016]{Ellis 2016}`{=latex}`<a href="#ref-ellis-2016">Ellis 2016</a>`{=html}).
+The observed trend of earlier phenological events over the full period (1981-2025) corresponds with a broad decline in cold stress. However, because this decrease did not produce a corresponding increase in predicted climatic suitability, it suggests that SLYM is not strongly constrained by the modeled cold-stress threshold across most of the CONUS. Increasing heat stress in the Southwest likewise produced little measurable change in overall suitability. Changes in individual stress variables do not necessarily translate into changes in establishment likelihood when the modeled conditions remain within the suitable range. However, increased temperatures could potentially alter the timing of SLYM migration if southern overwintering grounds become unsuitable earlier in the year (`\hyperref[ref-chapman-2012]{Chapman et al. 2012}`{=latex}`<a href="#ref-chapman-2012">Chapman et al. 2012</a>`{=html}, `\hyperref[ref-saulich-2017]{Saulich et al. 2017}`{=latex}`<a href="#ref-saulich-2017">Saulich et al. 2017</a>`{=html}, `\hyperref[ref-becher-revadi-2020]{Becher and Revadi 2020}`{=latex}`<a href="#ref-becher-revadi-2020">Becher and Revadi 2020</a>`{=html}). Hot, dry overwintering conditions may also limit populations, as increased drying may reduce northward migration and consequently affect annual population size and generation number (`\hyperref[ref-ellis-2016]{Ellis 2016}`{=latex}`<a href="#ref-ellis-2016">Ellis 2016</a>`{=html}). Conversely, sporadic population outbreaks in northern breeding regions are often associated with periods of unusually wet weather (`\hyperref[ref-maceljski-balarin-1974]{Maceljski and Balarin 1974}`{=latex}`<a href="#ref-maceljski-balarin-1974">Maceljski and Balarin 1974</a>`{=html}; `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}).
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+Although winter conditions may prevent long-term persistence across much of the northern United States, annual migration from southern source populations could allow temporary establishment that coincides with the growing season (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-ppq-2025]{PPQ 2025}`{=latex}`<a href="#ref-ppq-2025">PPQ 2025</a>`{=html}). In Eurasia, populations generally complete one to four generations per year, with voltinism increasing toward lower latitudes (`\hyperref[ref-saulich-2017]{Saulich et al. 2017}`{=latex}`<a href="#ref-saulich-2017">Saulich et al. 2017</a>`{=html}, `\hyperref[ref-carneiro-2022]{Carneiro 2022}`{=latex}`<a href="#ref-carneiro-2022">Carneiro 2022</a>`{=html}). Similarly, SLYM is predicted to complete one to five generations annually in the contiguous United States (CONUS), with the highest voltinism occurring in the Southeast, Southwest, and California (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-ppq-2025]{USDA-APHIS-PPQ 2025}`{=latex}`<a href="#ref-ppq-2025">PPQ 2025</a>`{=html}).
+
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 ## **15D. References** {.unlisted}
 
@@ -269,12 +271,12 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 <span id="ref-barker-coop-2020"></span>
 \phantomsection\label{ref-barker-coop-2020}
 
-Barker, B. S., and L. Coop. 2020. Silver Y moth, *Autographa gamma*. Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (7/15/2020). Online at: <https://uspest.org/CAPS/Autographa_gamma_white_paper.pdf> (accessed 8 December 2025).
+Barker, B. S., and L. Coop. 2020. Silver Y moth, *Autographa gamma*. Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (7/15/2020). Available online: <https://uspest.org/CAPS/Autographa_gamma_white_paper.pdf> (accessed 8 December 2025).
 
 <span id="ref-becher-revadi-2020"></span>
 \phantomsection\label{ref-becher-revadi-2020}
 
-Becher, P. G., and S. V. Revadi. 2020. Current Knowledge on the Migratory Moth *Autographa gamma* as Basis for Future Chemo-ecological Research. Pages 191–200 in Y. Gao, H. Hokkanen, and I. Menzler-Hokkanen, editors. Integrative Biological Control, Progress in Biological Control. Springer Nature, Switzerland.
+Becher, P. G., and S. V. Revadi. 2020. Current Knowledge on the Migratory Moth *Autographa gamma* as Basis for Future Chemo-ecological Research. Pages 191–200 *in* Y. Gao, H. Hokkanen, and I. Menzler-Hokkanen, editors. Integrative Biological Control, Progress in Biological Control. Springer Nature, Switzerland.
 
 <span id="ref-carneiro-2022"></span>
 \phantomsection\label{ref-carneiro-2022}
@@ -291,6 +293,11 @@ Chapman, J. W., J. R. Bell, L. E. Burgin, D. R. Reynolds, L. B. Pettersson, J. K
 
 Chapman, J. W., D. R. Reynolds, and K. Wilson. 2015. Long-range seasonal migration in insects: Mechanisms, evolutionary drivers and ecological consequences. Ecology Letters 18:287–302.
 
+<span id="ref-caps-2026"></span>
+\phantomsection\label{ref-caps-2026}
+
+Cooperative Agricultural Pest Survey (CAPS). 2026. Approved Methods for Pest Surveillance (AMPS): Silver Y moth, *Autographa gamma*. Effective 16 March 2026. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/2133> (accessed 12 November 2026).
+
 <span id="ref-ellis-2016"></span>
 \phantomsection\label{ref-ellis-2016}
 
@@ -299,7 +306,7 @@ Ellis, W. N. 2016. What is going on with the silver Y, *Autographa gamma*? Entom
 <span id="ref-eppo-2019"></span>
 \phantomsection\label{ref-eppo-2019}
 
-EPPO. 2019. *Autographa gamma*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int/> (accessed 8 December 2025).
+EPPO. 2019. *Autographa gamma*. EPPO datasheets on pests recommended for regulation. Available online: <https://gd.eppo.int/> (accessed 8 December 2025).
 
 <span id="ref-honek-2002"></span>
 \phantomsection\label{ref-honek-2002}
@@ -316,11 +323,6 @@ Maceljski, M., and I. Balarin. 1972. On knowledge of polyphagy and its importanc
 
 Maceljski, M., and I. Balarin. 1974. Factors influencing the population density of the looper *Autographa gamma* L. in Yugoslavia. Acta Entomologica Jugoslavica 10:63–76.
 
-<span id="ref-ppq-2025"></span>
-\phantomsection\label{ref-ppq-2025}
-
-PPQ. 2025. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Autographa gamma* (Noctuidae): Silver Y Moth. United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine (PPQ), Raleigh, NC. Online at: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/12/Autographa-gamma-CAPS-Datasheet.pdf?utm_source=chatgpt.com> (accessed 16 September 2026).
-
 <span id="ref-saulich-2017"></span>
 \phantomsection\label{ref-saulich-2017}
 
@@ -329,12 +331,17 @@ Saulich, A. K., I. V. Sokolova, and D. L. Musolin. 2017. Seasonal cycles of noct
 <span id="ref-sullivan-molet-2014"></span>
 \phantomsection\label{ref-sullivan-molet-2014}
 
-Sullivan, M., and T. Molet. 2014. CPHST Pest Datasheet for *Autographa gamma*. USDA-APHIS-PPQ-CPHST. Online at: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Autographa-gamma_CPHST-Pest-Datasheet_2014-version.pdf> (accessed 16 September 2026).
+Sullivan, M., and T. Molet. 2014. CPHST Pest Datasheet for *Autographa gamma*. USDA-APHIS-PPQ-CPHST. Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Autographa-gamma_CPHST-Pest-Datasheet_2014-version.pdf> (accessed 16 September 2026).
 
 <span id="ref-venette-2003"></span>
 \phantomsection\label{ref-venette-2003}
 
-Venette, R. C., E. E. Davis, H. Heisler, and M. Larson. 2003. Mini risk assessment silver Y moth, *Autographa gamma* (L.) [Lepidoptera: Noctuidae]. Cooperative Agricultural Pest Survey, Animal and Plant Health Inspection Service, United States Department of Agriculture
+Venette, R. C., E. E. Davis, H. Heisler, and M. Larson. 2003. Mini risk assessment silver Y moth, *Autographa gamma* (L.) [Lepidoptera: Noctuidae]. Cooperative Agricultural Pest Survey, Animal and Plant Health Inspection Service, United States Department of Agriculture.
+
+<span id="ref-ppq-2025"></span>
+\phantomsection\label{ref-ppq-2025}
+
+USDA-APHIS-PPQ. 2025. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Autographa gamma* (Noctuidae): Silver Y Moth. United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine (PPQ), Raleigh, NC. Online at: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/12/Autographa-gamma-CAPS-Datasheet.pdf> (accessed 16 September 2026).
 
 \par
 \endgroup

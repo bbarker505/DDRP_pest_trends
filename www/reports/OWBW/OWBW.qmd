@@ -143,7 +143,7 @@ A model for OWBW developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted adult emergence and egg hatch generally shifted earlier across much of the southern and western United States, with later events across portions of the northern interior (@fig-owbw-emergence, @fig-owbw-egg-hatch). Significant changes were concentrated in the eastern and central United States and in scattered western areas.
+Trends in predicted first adult emergence and egg hatch for OWBW over the entire 44-year period (1981–2025) were predominantly negative, indicating that these phenological events shifted earlier over time (@fig-owbw-emergence, @fig-alb-owbw-hatch). Statistically significant (P < 0.1) decreases were concentrated across large portions of the East, Southwest, and localized areas in the Intermountain West. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Intermountain West.
 
 ```{r}
 #| echo: false
@@ -165,7 +165,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, earlier phenology remained widespread across much of the West and central United States, while later events were evident in portions of the northern and eastern interior (@fig-owbw-emergence-recent, @fig-owbw-egg-hatch-recent). Significant changes were less spatially extensive than over the full period.
+Trends in predictions of first adult emergence and egg hatch for OWBW over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Significant trends were similar in magnitude but less spatially extensive (@fig-owbw-emergence-recent, @fig-owbw-egg-hatch-recent), occurring mostly in the Northeast, Southeast, and Upper Midwest. In contrast to the longer-term trends, some  isolated areas of the West, primarily in the southern Intermountain West, exhibited significant trends toward later phenological events.
 
 ```{r}
 #| echo: false
@@ -189,7 +189,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased across much of the northern United States over 1981–2025, while heat stress increased in the Southwest and southern Great Plains (@fig-owbw-cold-stress, @fig-owbw-heat-stress). Significant increases in climatic suitability occurred primarily in portions of the Great Lakes and Northeast, with smaller areas elsewhere (@fig-owbw-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for OWBW decreased across much of the northern and western United States, with significant decreases especially evident in the Upper Midwest, Northeast, and Intermountain West (@fig-owbw-cold-stress). However, decreases across the Southeast, Great Plains, northern interior, and Pacific Coast were generally smaller and significant in only some areas. Predicted heat stress significantly increased in isolated parts of the Southwest and California (@fig-owbw-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for OWBW increased significantly across a band at *ca*. X-X N in the Northeast and Midwest, as well as parts of the Intermountain West and Pacific Northwest. Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
 
 ```{r}
 #| echo: false
@@ -220,7 +220,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, increases in cold stress were evident across portions of the northern and central interior, whereas heat stress continued to increase in the Southwest and southern Great Plains (@fig-owbw-cold-stress-recent, @fig-owbw-heat-stress-recent). Climatic-suitability changes were more limited during the recent period, although increases persisted in parts of the northern United States (@fig-owbw-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for OWBW over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, the Intermountain West, Southwest, and California (@fig-owbw-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the South and Pacific Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-owbw-heat-stress-recent). Climatic suitability for OWBW increased significantly in only a few isolated areas of the Northeast and Southwest.
 
 ```{r}
 #| echo: false
@@ -258,7 +258,7 @@ The decline in cold stress across northern regions and corresponding increases i
 
 Environmental suitability for OWBW is widespread across the United States, with modeling studies predicting suitable conditions across much of the eastern United States and portions of the West (`\hyperref[ref-kriticos-2015]{Kriticos et al. 2015}`{=latex}`<a href="#ref-kriticos-2015">Kriticos et al. 2015</a>`{=html}, `\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). In the United States, the number of generations per year varies geographically, with up to 10 generations predicted in Florida, while generation numbers are lower in more temperate regions (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). Under favorable conditions, generations can be completed in approximately 30 days, and up to 12 generations per year have been reported in tropical regions (`\hyperref[ref-eppo-2020]{EPPO 2020}`{=latex}`<a href="#ref-eppo-2020">EPPO 2020</a>`{=html}). OWBW is highly fecund, with females producing up to 3,000–4,000 eggs and eggs hatching in as little as three days under optimal conditions (`\hyperref[ref-hardwick-1965]{Hardwick 1965}`{=latex}`<a href="#ref-hardwick-1965">Hardwick 1965</a>`{=html}, `\hyperref[ref-silva-2018]{Silva et al. 2018}`{=latex}`<a href="#ref-silva-2018">Silva et al. 2018</a>`{=html}). The species can enter facultative diapause in response to temperature and photoperiod, with diapause incidence increasing with latitude, short-day photoperiods at 20 °C can induce diapause during the early fifth instar, although low temperatures may also induce diapause independently of photoperiod under appropriate conditions (`\hyperref[ref-hackett-gatehouse-1982]{Hackett and Gatehouse 1982}`{=latex}`<a href="#ref-hackett-gatehouse-1982">Hackett and Gatehouse 1982</a>`{=html}, `\hyperref[ref-nibouche-1998]{Nibouche 1998}`{=latex}`<a href="#ref-nibouche-1998">Nibouche 1998</a>`{=html}, `\hyperref[ref-kurban-2005]{Kurban et al. 2005}`{=latex}`<a href="#ref-kurban-2005">Kurban et al. 2005</a>`{=html}, `\hyperref[ref-mironidis-savopoulou-soultani-2012]{Mironidis and Savopoulou-Soultani 2012}`{=latex}`<a href="#ref-mironidis-savopoulou-soultani-2012">Mironidis and Savopoulou-Soultani 2012</a>`{=html}, `\hyperref[ref-shimizu-2006]{Shimizu et al. 2006}`{=latex}`<a href="#ref-shimizu-2006">Shimizu et al. 2006</a>`{=html}). Development and population dynamics may also vary among host plant species (`\hyperref[ref-liu-2004]{Liu et al. 2004}`{=latex}`<a href="#ref-liu-2004">Liu et al. 2004</a>`{=html}, `\hyperref[ref-silva-2018]{Silva et al. 2018}`{=latex}`<a href="#ref-silva-2018">Silva et al. 2018</a>`{=html}).
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 ## **11D. References** {.unlisted}
 

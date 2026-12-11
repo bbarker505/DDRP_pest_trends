@@ -142,7 +142,7 @@ A model for SLI developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted egg hatch generally shifted later across much of the northern and eastern United States, while adult emergence showed a broader mixture of earlier and later changes across the CONUS (@fig-sli-emergence, @fig-sli-egg-hatch). Significant changes were concentrated in scattered portions of the eastern and central United States.
+Trends in predicted first adult emergence and egg hatch for OAB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-sli-emergence, @fig-sli-egg-hatch)....
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, egg hatch showed earlier trends across much of the western and central United States, while adult emergence was later across portions of the northern interior and earlier in scattered southern areas (@fig-sli-emergence-recent, @fig-sli-egg-hatch-recent). Significant changes were spatially limited.
+Trends in predictions of first adult emergence and egg hatch for FCM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period.... egg hatch showed earlier trends across much of the western and central United States, while adult emergence was later across portions of the northern interior and earlier in scattered southern areas (@fig-sli-emergence-recent, @fig-sli-egg-hatch-recent). Significant changes were spatially limited.
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased across much of the northern United States over 1981–2025, while heat stress changes were highly localized and concentrated mainly in portions of the Southwest (@fig-sli-cold-stress, @fig-sli-heat-stress). Predicted climatic suitability showed very little statistically significant change (@fig-sli-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for FCM decreased across much of the northern United States, with significant decreases especially evident in...heat stress changes were highly localized and concentrated mainly in portions of the Southwest (@fig-sli-cold-stress, @fig-sli-heat-stress). Predicted climatic suitability showed very little statistically significant change (@fig-sli-suitability).
 
 ```{r}
 #| echo: false
@@ -219,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, cold-stress trends became more mixed, with increases across portions of the northern and central interior and decreases in scattered areas (@fig-sli-cold-stress-recent). Heat-stress changes remained localized to the Southwest (@fig-sli-heat-stress-recent). Climatic-suitability changes were essentially absent at the P < 0.1 level (@fig-sli-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for FCM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the... with increases across portions of the northern and central interior and decreases in scattered areas (@fig-sli-cold-stress-recent). Heat stress changes remained localized to the Southwest (@fig-sli-heat-stress-recent). Climatic-suitability changes were essentially absent at the P < 0.1 level (@fig-sli-suitability-recent).
 
 ```{r}
 #| echo: false

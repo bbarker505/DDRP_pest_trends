@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for CGN decreased across broad portions of the CONUS, with the strongest changes occurring in the Northeast, upper Midwest, and Intermountain West (@fig-cgn-cold-stress). However, trends across the Great Plains and South were generally smaller and mostly nonsignificant. Predicted heat stress increased across much of the West, southern Great Plains, and parts of the Southeast, although significant trends were concentrated primarily in the West (@fig-cgn-heat-stress). However, changes in stress units for CGN did not correspond to significant shifts in climatic suitability across the CONUS (@fig-cgn-suitability), indicating that accumulated stress generally remained within the limits defining CGN's climatic suitability.
+Over the entire 44-year period (1981–2025), predicted cold stress for CGN decreased across broad portions of the CONUS, with the strongest changes occurring in the Northeast, upper Midwest, and Intermountain West (@fig-cgn-cold-stress). However, trends across the Great Plains and South were generally smaller and mostly nonsignificant. Predicted heat stress increased across much of the West, southern Great Plains, and parts of the Southeast, although significant trends were concentrated primarily in the West (@fig-cgn-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Changes in stress units for CGN did not correspond to significant shifts in climatic suitability across the CONUS (@fig-cgn-suitability), indicating that accumulated stress generally remained within the limits.
 
 ```{r}
 #| echo: false

@@ -142,7 +142,7 @@ A model for SUNP developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted adult emergence and egg hatch generally shifted earlier across much of the southern and central United States, with later events in portions of the northern interior (@fig-sunp-emergence, @fig-sunp-egg-hatch). Significant changes occurred primarily in the eastern and central United States, with additional localized changes elsewhere.
+Trends in predicted first adult emergence and egg hatch for SUNP over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in small portions of the Northern Interior and pockets of the western United States (@fig-sunp-emergence, @fig-sunp-egg-hatch). Statistically significant trends were more spatially restricted, occurring primarily in the East, the South, and higher elevations of the West and Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.9 days per year.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, earlier predicted phenology remained evident across much of the West and central United States, while later events occurred in portions of the northern and eastern interior (@fig-sunp-emergence-recent, @fig-sunp-egg-hatch-recent). Significant changes were spatially limited.
+Trends in predictions of first adult emergence and egg hatch for SUNP over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. In contrast to observations from the full period, an earlier trend in phenology was observed throughout CONUS except for in the Southwest, Intermountain Region, and the southern Midwest (@fig-sunp-emergence-recent, @fig-sunp-egg-hatch-recent). Earlier statistically significant changes were less spatially extensive than over the full period and were limited mainly to the Eastern Seaboard. Predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.8 days per year. Only a few isolated areas in the Southwest exhibited significant trends towards later phenology.
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased across portions of the northern United States over 1981–2025, especially in the northern Plains and Great Lakes, while heat stress increased in the Southwest and southern Great Plains (@fig-sunp-cold-stress, @fig-sunp-heat-stress). Climatic suitability increased significantly in portions of the northern Plains and Great Lakes (@fig-sunp-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for SUNP decreased in the Northern Interior and Great Lakes regions (@fig-sunp-cold-stress). In contrast, heat stress increased in the southwestern United States and Texas (@fig-sunp-heat-stress). Significant trends toward increasing cold stress occurred only in small pockets of the Great Lakes region, whereas significant increasing heat stress trends in the Southwest and Texas were only slightly more spatially limited than all heat stress changes. Increases to predicted climatic suitability were observed throughout northern regions, with significant increases limited mainly to Wyoming, the Great Lakes regions, and northern New England (@fig-sunp-suitability).
 
 ```{r}
 #| echo: false
@@ -219,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, predicted cold stress increased across portions of the northern and central Plains, while decreases persisted in scattered northern areas (@fig-sunp-cold-stress-recent). Heat stress continued to increase in the Southwest and southern Great Plains (@fig-sunp-heat-stress-recent). Significant suitability changes were limited during the recent period, with small increases remaining in portions of the northern United States (@fig-sunp-suitability-recent).
+As observed for the entire 44-year period (1981-2025), predicted changes to cold stress, mainly increases in cold stress, over the recent 24-year period (2001–2025) were limited to the Northern Interior and Great Lakes regions (@fig-sunp-cold-stress-recent). Significant decreases in cold stress were centered around Montana and the Northern Interior. Increases to heat stress were observed in Texas and the Southwest, where significant increases also occurred but were more spatially limited (@fig-sunp-heat-stress-recent). Similar to observed predicted cold stress changes, changes to climatic suitability for this period were predicted in the Northern Interior, with significant decreases in suitability observed in Montana (@fig-sunp-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -254,9 +254,13 @@ The SUNP maps indicate earlier phenological timing over much of the CONUS during
 
 The long-term increase in predicted suitability across portions of the northern Plains and Great Lakes is consistent with declining cold stress in those regions. Recent increases in cold stress across parts of the same broad region correspond with fewer significant suitability changes, suggesting that the establishment signal has become less consistent during the recent period.
 
-SUNP is a univoltine pest with two major periods in its annual life cycle (`\hyperref[ref-davari-parker-2018]{Davari and Parker 2018}`{=latex}`<a href="#ref-davari-parker-2018">Davari and Parker 2018</a>`{=html}). Adults spend late summer through winter in aestivation and overwintering sites, where they undergo obligatory diapause and remain largely inactive until spring temperatures reach approximately 10–14 °C, triggering emergence and migration to cereal fields for reproduction (`\hyperref[ref-banks-1961]{Banks et al. 1961}`{=latex}`<a href="#ref-banks-1961">Banks et al. 1961</a>`{=html}, `\hyperref[ref-critchley-1998]{Critchley 1998}`{=latex}`<a href="#ref-critchley-1998">Critchley 1998</a>`{=html}, `\hyperref[ref-parker-2011]{Parker et al. 2011}`{=latex}`<a href="#ref-parker-2011">Parker et al. 2011</a>`{=html}, `\hyperref[ref-islamoglu-2022]{Islamoglu 2022}`{=latex}`<a href="#ref-islamoglu-2022">Islamoglu 2022</a>`{=html}). Following development through five nymphal instars and the subsequent adult emergence, adults migrate approximately 10–20 km to hillside aestivation and overwintering sites, which occur at higher elevations under bushes in the southern part of the range and in deciduous Quercus forests in the northern part (`\hyperref[ref-paulian-popov-1980]{Paulian and Popov 1980}`{=latex}`<a href="#ref-paulian-popov-1980">Paulian and Popov 1980</a>`{=html}, `\hyperref[ref-critchley-1998]{Critchley 1998}`{=latex}`<a href="#ref-critchley-1998">Critchley 1998</a>`{=html}, `\hyperref[ref-davari-parker-2018]{Davari and Parker 2018}`{=latex}`<a href="#ref-davari-parker-2018">Davari and Parker 2018</a>`{=html}). This seasonal movement between agricultural and non-crop habitats complicates management and requires appropriately timed monitoring and control (`\hyperref[ref-critchley-1998]{Critchley 1998}`{=latex}`<a href="#ref-critchley-1998">Critchley 1998</a>`{=html}, `\hyperref[ref-davari-parker-2018]{Davari and Parker 2018}`{=latex}`<a href="#ref-davari-parker-2018">Davari and Parker 2018</a>`{=html}), while regional geographic features that influence temperature can affect the timing and direction of migration (`\hyperref[ref-parker-2011]{Parker et al. 2011}`{=latex}`<a href="#ref-parker-2011">Parker et al. 2011</a>`{=html}, `\hyperref[ref-islamoglu-2022]{Islamoglu 2022}`{=latex}`<a href="#ref-islamoglu-2022">Islamoglu 2022</a>`{=html}). Potentially suitable environmental conditions for SUNP occur across most of the contiguous United States (CONUS), although mountainous and higher-latitude regions of the West may be unsuitable for development because of insufficient thermal accumulation (`\hyperref[ref-aljaryian-2016]{Aljaryian et al. 2016}`{=latex}`<a href="#ref-aljaryian-2016">Aljaryian et al. 2016</a>`{=html}, `\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}). Nevertheless, the species' migratory behavior could allow adults to move between suitable cereal-growing areas and nearby seasonal aestivation or overwintering sites, potentially facilitating persistence where seasonal conditions limit activity.
+SUNP is a univoltine pest with two major periods in its annual life cycle (`\hyperref[ref-davari-parker-2018]{Davari and Parker 2018}`{=latex}`<a href="#ref-davari-parker-2018">Davari and Parker 2018</a>`{=html}). Adults spend late summer through winter in aestivation and overwintering sites, where they undergo obligatory diapause and remain largely inactive until spring temperatures reach approximately 10–14 °C, triggering emergence and migration to cereal fields for reproduction (`\hyperref[ref-banks-1961]{Banks et al. 1961}`{=latex}`<a href="#ref-banks-1961">Banks et al. 1961</a>`{=html}, `\hyperref[ref-critchley-1998]{Critchley 1998}`{=latex}`<a href="#ref-critchley-1998">Critchley 1998</a>`{=html}, `\hyperref[ref-parker-2011]{Parker et al. 2011}`{=latex}`<a href="#ref-parker-2011">Parker et al. 2011</a>`{=html}, `\hyperref[ref-islamoglu-2022]{Islamoglu 2022}`{=latex}`<a href="#ref-islamoglu-2022">Islamoglu 2022</a>`{=html}). Following development through five nymphal instars and the subsequent adult emergence, adults migrate approximately 10–20 km to hillside aestivation and overwintering sites, which occur at higher elevations under bushes in the southern part of the range and in deciduous *Quercus* forests in the northern part (`\hyperref[ref-paulian-popov-1980]{Paulian and Popov 1980}`{=latex}`<a href="#ref-paulian-popov-1980">Paulian and Popov 1980</a>`{=html}, `\hyperref[ref-critchley-1998]{Critchley 1998}`{=latex}`<a href="#ref-critchley-1998">Critchley 1998</a>`{=html}, `\hyperref[ref-davari-parker-2018]{Davari and Parker 2018}`{=latex}`<a href="#ref-davari-parker-2018">Davari and Parker 2018</a>`{=html}). This seasonal movement between agricultural and non-crop habitats complicates management and requires appropriately timed monitoring and control (`\hyperref[ref-critchley-1998]{Critchley 1998}`{=latex}`<a href="#ref-critchley-1998">Critchley 1998</a>`{=html}, `\hyperref[ref-davari-parker-2018]{Davari and Parker 2018}`{=latex}`<a href="#ref-davari-parker-2018">Davari and Parker 2018</a>`{=html}), while regional geographic features that influence temperature can affect the timing and direction of migration (`\hyperref[ref-parker-2011]{Parker et al. 2011}`{=latex}`<a href="#ref-parker-2011">Parker et al. 2011</a>`{=html}, `\hyperref[ref-islamoglu-2022]{Islamoglu 2022}`{=latex}`<a href="#ref-islamoglu-2022">Islamoglu 2022</a>`{=html}). 
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+While SUNP is not known to occur in the U.S, it is a CAPS National Priority Pest included in the Small Grains survey (`\hyperref[ref-caps-2016]{CAPS 2016}`{=latex}`<a href="#ref-caps-2016">CAPS 2016</a>`{=html}). Since 2007, wheat (*Triticum aestivum*) from 12 countries where SUNP is present had been intercepted 58 times, and at least 16 of these interceptions contained live nymphs or adults, including interceptions from Iran, Pakistan, Turkey, Jordan, Lebanon, and Serbia. These interceptions occurred in baggage, permit cargo, and stores (Mackesy and Moylett 2018). 
+
+Potentially suitable environmental conditions for SUNP occur across most of the contiguous United States (CONUS) (`\hyperref[ref-aljaryian-2016]{Aljaryian et al. 2016}`{=latex}`<a href="#ref-aljaryian-2016">Aljaryian et al. 2016</a>`{=html}, `\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}). The states with highest risk include Kansas, North Dakota, Montana, Oklahoma, Texas, Colorado, Washington, South Dakota, Nebraska, Minnesota, and Idaho (`\hyperref[ref-mackesy-moylett-2018]{Mackesy and Moylett 2018}`{=latex}`<a href="#ref-mackesy-moylett-2018">Mackesy and Moylett 2018</a>`{=html}), although mountainous and higher-latitude regions of the West may be unsuitable for development because of insufficient thermal accumulation (`\hyperref[ref-aljaryian-2016]{Aljaryian et al. 2016}`{=latex}`<a href="#ref-aljaryian-2016">Aljaryian et al. 2016</a>`{=html}, `\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}). Nevertheless, the species' migratory behavior could allow adults to move between suitable cereal-growing areas and nearby seasonal aestivation or overwintering sites, potentially facilitating persistence where seasonal conditions limit activity.**Grain-growing regions that occur within migration distance of potential hillside overwintering and aestivation sites in particular may be at greater risk – Isa added.**
+
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 ## **17D. References** {.unlisted}
 
@@ -281,10 +285,15 @@ Banks, C. J., E. S. Brown, and A. Dezfulian. 1961. Field studies of the daily ac
 
 Barker, B. S., and L. Coop. 2020. Sunn pest, *Eurygaster integriceps*. Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (8/11/2020). Online at: <https://uspest.org/CAPS/Eurygaster_integriceps_white_paper.pdf> (accessed 15 December 2025).
 
+<span id="ref-caps-2016"></span>
+\phantomsection\label{ref-caps-2016}
+
+Cooperative Agricultural Pest Survey (CAPS). 2016. Approved methods for pest surveillance (AMPS): Sunn pest, Eurygaster integriceps. Effective 22 April 2016. USDA-APHIS-PPQ. Available at: <https://approvedmethods.ceris.purdue.edu/sheet/1812> (accessed 12 November 2026).
+
 <span id="ref-critchley-1998"></span>
 \phantomsection\label{ref-critchley-1998}
 
-Critchley, B. R. 1998. Literature review of sunn pest *Eurygaster integriceps* Put. (Hemiptera, Scutelleridae). Crop Protection 17:271–287.
+Critchley, B. R. 1998. Literature review of Sunn pest *Eurygaster integriceps* Put. (Hemiptera, Scutelleridae). Crop Protection 17:271–287.
 
 <span id="ref-davari-parker-2018"></span>
 \phantomsection\label{ref-davari-parker-2018}
@@ -304,7 +313,7 @@ Islamoglu, M. 2022. Effect of some abiotic factors on migration of Sunn pest (*E
 <span id="ref-kivan-kilic-2005"></span>
 \phantomsection\label{ref-kivan-kilic-2005}
 
-Kivan, M., and N. Kilic. 2005. Effects of storage at low-temperature of various heteropteran host eggs on the egg parasitoid, Trissolcus semistriatus. BioControl 50:589–600.
+Kivan, M., and N. Kilic. 2005. Effects of storage at low-temperature of various heteropteran host eggs on the egg parasitoid, *Trissolcus semistriatus*. BioControl 50:589–600.
 
 <span id="ref-mackesy-moylett-2018"></span>
 \phantomsection\label{ref-mackesy-moylett-2018}
@@ -319,7 +328,7 @@ Parker, B. L., M. Amir-Maafi, M. Skinner, J. S. Kim, and M. El Bouhssini. 2011. 
 <span id="ref-paulian-popov-1980"></span>
 \phantomsection\label{ref-paulian-popov-1980}
 
-Paulian, F., and C. Popov. 1980. Sunn pest or cereal bug. Wheat Documenta, Technical Monograph. Ciba-Geigy Ltd., Basle, Switzerland.
+Paulian, F., and C. Popov. 1980. Sunn Pest or Cereal Bug. Wheat Documenta, Technical Monograph. Ciba-Geigy Ltd., Basle, Switzerland.
 
 <span id="ref-usda-nass-2019"></span>
 \phantomsection\label{ref-usda-nass-2019}

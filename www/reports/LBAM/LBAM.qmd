@@ -142,7 +142,7 @@ A model for LBAM developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted first adult emergence and egg hatch generally occurred earlier across much of the South and West, while later events were more apparent across portions of the northern interior (@fig-lbam-emergence, @fig-lbam-egg-hatch). Significant changes occurred across broad portions of the eastern and central United States, with additional localized changes in the West.
+Trends in predicted first adult emergence and egg hatch for LBAM over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-lbam-emergence, @fig-lbam-egg-hatch). Statistically significant trends occurred primarily in portions of the East and Southwest and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, earlier predicted phenology remained widespread across much of the West and central United States, while later events occurred in portions of the East and South (@fig-lbam-emergence-recent, @fig-lbam-egg-hatch-recent). Significant changes were more spatially limited than during the full period.
+Trends in predictions of first adult emergence and egg hatch for LBAM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across parts of the Intermountain West and earlier events in scattered areas of CONUS, primarily in the Northeast and Southeast (@fig-lbam-emergence-recent, @fig-lbam-egg-hatch-recent).
 
 ```{r}
 #| echo: false
@@ -188,7 +188,8 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased broadly across the northern United States over 1981–2025, while predicted heat stress increased across much of the West and South and extended into portions of the East (@fig-lbam-cold-stress, @fig-lbam-heat-stress). These stress trends corresponded with relatively broad increases in predicted climatic suitability, particularly across portions of the central, southern, and eastern United States (@fig-lbam-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for LBAM decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West (@fig-lbam-cold-stress). Predicted heat stress significantly increased throughout parts of the Southwest, California, and Pacific Northwest (@fig-lbam-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for LBAM increased across a band at *ca*. X-X N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. 
+
 
 ```{r}
 #| echo: false
@@ -219,7 +220,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, cold-stress changes remained mixed but decreases persisted in portions of the northern United States, while heat stress continued to increase across much of the CONUS (@fig-lbam-cold-stress-recent, @fig-lbam-heat-stress-recent). Significant suitability increases were more spatially limited than over the full period but remained evident in portions of the central and eastern United States (@fig-lbam-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for LBAM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-lbam-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-lbam-heat-stress-recent). Only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025 exhibited significant trends over 2001–2025 (@fig-lbam-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -256,7 +257,7 @@ The combination of decreasing cold stress and increasing heat stress produced re
 
 Previous modeling studies indicated suitable environmental conditions for LBAM across much of the Southeast and along the Pacific coast (`\hyperref[ref-lozier-mills-2011]{Lozier \& Mills 2011}`{=latex}`<a href="#ref-lozier-mills-2011">Lozier &amp; Mills 2011</a>`{=html}, `\hyperref[ref-he-2012]{He et al. 2012}`{=latex}`<a href="#ref-he-2012">He et al. 2012</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Because LBAM does not undergo winter diapause, its distribution and population persistence are likely constrained in colder regions by minimum winter temperatures (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}). Cold tolerance varies among larval instars, with reported lower lethal temperatures ranging from –10.5 °C to –0.9 °C (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}), and associations with certain host plants may further increase larval cold tolerance and overwintering survival (`\hyperref[ref-morey-2016]{Morey et al. 2016}`{=latex}`<a href="#ref-morey-2016">Morey et al. 2016</a>`{=html}). In warmer regions, the absence of diapause or other strong seasonal synchronizing cues, such as photoperiod or temperature, allows LBAM to maintain overlapping generations throughout the year (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}). Consistent with this life-history strategy, the DDRP model predicted as many as nine generations per year in portions of the contiguous United States in 2018, although field observations in California reported an average of 3.27 generations in San Francisco and 4.58 generations in Santa Cruz (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Beyond temperature, population growth may also be influenced by rainfall and relative humidity, with higher growth rates reported under cooler temperatures and moderate moisture conditions (`\hyperref[ref-danthanarayana-1995]{Danthanarayana 1995}`{=latex}`<a href="#ref-danthanarayana-1995">Danthanarayana 1995</a>`{=html}). Together, these findings indicate that LBAM risk is influenced by multiple interacting environmental factors, including winter temperature, temperature during the growing season, and moisture conditions.
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. For example, increases in predicted cold stress in parts of the north-central United States may reflect this region's departure from the broader warming pattern during the more recent period, with some areas experiencing cooler conditions relative to the preceding years (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}).
 
 ## **9D. References** {.unlisted}
 
@@ -315,6 +316,11 @@ Lozier, J. D., and N. J. Mills. 2011. Predicting the potential invasive range of
 \phantomsection\label{ref-morey-2016}
 
 Morey, A. C., R. C. Venette, E. C. Nystrom Santacruz, L. A. Mosca, and W. D. Hutchison. 2016. Host-mediated shift in the cold tolerance of an invasive insect. Ecology and Evolution 6:8267–8275.
+
+<span id="ref-ncei-2021"></span>
+\phantomsection\label{ref-ncei-2021}
+
+National Centers for Environmental Information (NCEI). 2021. U.S. Climate Normals. National Oceanic and Atmospheric Administration, National Centers for Environmental Information. Available online: <https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals> (accessed 7 October 2026).
 
 <span id="ref-suckling-brockerhoff-2010"></span>
 \phantomsection\label{ref-suckling-brockerhoff-2010}

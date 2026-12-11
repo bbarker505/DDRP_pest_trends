@@ -19,7 +19,7 @@ A model for ALB developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Significant trends in predicted first adult emergence and egg hatch for ALB over the entire 44-year period (1981–2025) were predominantly negative, indicating that these phenological events shifted earlier over time (@fig-alb-emergence, @fig-alb-egg-hatch). Significant advances were concentrated across large portions of the eastern United States, with additional localized areas along the Pacific coast, in the South, and at higher elevations of the interior West. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.8 days per year, with some of the largest declines occurring at higher elevations in the West.
+Significant trends (P < 0.01) in predicted first adult emergence and egg hatch for ALB over the entire 44-year period (1981–2025) were predominantly negative, indicating that these phenological events shifted earlier over time (@fig-alb-emergence, @fig-alb-egg-hatch). Significant advances were concentrated across large portions of the eastern United States, with additional localized areas along the Pacific coast, in the South, and at higher elevations of the Intermountain West. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.8 days per year, with some of the largest declines occurring at higher elevations in the West.
 
 ```{r}
 #| echo: false
@@ -27,7 +27,7 @@ Significant trends in predicted first adult emergence and egg hatch for ALB over
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for ALB across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-alb-emergence
-knitr::include_graphics("./ALB/figure1.png")
+knitr::include_graphics("figure1.png")
 ```
 
 ```{r}
@@ -36,7 +36,7 @@ knitr::include_graphics("./ALB/figure1.png")
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first egg hatch for ALB across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-alb-egg-hatch
-knitr::include_graphics("./ALB/figure2.png")
+knitr::include_graphics("figure2.png")
 ```
 
 #### **Recent period: 2001--2025**
@@ -49,7 +49,7 @@ Trends in predictions of first adult emergence and egg hatch for ALB during the 
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for ALB across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-alb-emergence-recent
-knitr::include_graphics("./ALB/figure3.png")
+knitr::include_graphics("figure3.png")
 ```
 
 ```{r}
@@ -58,14 +58,14 @@ knitr::include_graphics("./ALB/figure3.png")
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first egg hatch for ALB across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-alb-egg-hatch-recent
-knitr::include_graphics("./ALB/figure4.png")
+knitr::include_graphics("figure4.png")
 ```
 
 ### **ii. Climatic suitability**
 
 #### **Entire period: 1981--2025**
 
-Significant trends in predicted cold stress for ALB over the full 44-year period (1981–2025) were predominantly negative (@fig-alb-cold-stress), indicating a general decrease in cold stress over time. In contrast, significant trends in heat stress were largely positive across portions of the Southwest, indicating increasing heat stress (@fig-alb-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Consistent with these trends, suitability for ALB increased in parts of the Midwest, including Minnesota and North Dakota, but decreased in southern California and adjacent desert regions (@fig-alb-suitability). However, only some of these changes were statistically significant, suggesting that shifts in climatic suitability were spatially limited.
+Significant trends in predicted cold stress for ALB over the entire 44-year period (1981–2025) were predominantly negative (@fig-alb-cold-stress), indicating a general decrease in cold stress over time. In contrast, significant trends in heat stress were largely positive across portions of the Southwest, indicating increasing heat stress (@fig-alb-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Consistent with these trends, suitability for ALB increased in parts of the Midwest, including Minnesota and North Dakota, but decreased in southern California and adjacent desert regions (@fig-alb-suitability). However, only some of these changes were statistically significant, suggesting that shifts in climatic suitability were spatially limited.
 
 ```{r}
 #| echo: false
@@ -73,7 +73,7 @@ Significant trends in predicted cold stress for ALB over the full 44-year period
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted cold stress for ALB across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-alb-cold-stress
-knitr::include_graphics("./ALB/figure5.png")
+knitr::include_graphics("figure5.png")
 ```
 
 ```{r}
@@ -82,7 +82,7 @@ knitr::include_graphics("./ALB/figure5.png")
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted heat stress for ALB across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-alb-heat-stress
-knitr::include_graphics("./ALB/figure6.png")
+knitr::include_graphics("figure6.png")
 ```
 
 ```{r}
@@ -91,12 +91,12 @@ knitr::include_graphics("./ALB/figure6.png")
 #| fig-align: center
 #| fig-cap: "Changes in predicted climatic suitability for ALB across the CONUS over the 44-year period (1981–2025). Suitability is defined as areas not excluded by cold and heat stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-alb-suitability
-knitr::include_graphics("./ALB/figure7.png")
+knitr::include_graphics("figure7.png")
 ```
 
 #### **Recent period: 2001--2025**
 
-Statistically significant trends in predicted heat and cold stress for ALB over the recent 24-year period (2001–2025) were more spatially limited than those observed over the entire 1981–2025 period (@fig-alb-cold-stress-recent, @fig-alb-heat-stress-recent). Areas with significant increases in heat stress were generally consistent with those identified for the entire period, whereas several areas with significant decreases in cold stress over 1981–2025 showed no significant trend during 2001–2025. Additionally, parts of the Midwest and Rocky Mountains exhibited significant increases in cold stress, although the magnitude of these changes was small. Consistent with these patterns, fewer areas with significant changes in climatic suitability were identified, indicating that the predicted likelihood of establishment was relatively stable during the recent recent period (@fig-alb-suitability-recent).
+Statistically significant trends in predicted heat and cold stress for ALB over the recent 24-year period (2001–2025) were more spatially limited than those observed over the entire 1981–2025 period (@fig-alb-cold-stress-recent, @fig-alb-heat-stress-recent). Areas with significant increases in heat stress were generally consistent with those identified for the entire period, whereas several areas with significant decreases in cold stress over 1981–2025 showed no significant trend during 2001–2025. Additionally, parts of the Upper Midwest and Rocky Mountains exhibited significant increases in cold stress, although the magnitude of these changes was small. Consistent with these patterns, fewer areas with significant changes in climatic suitability were identified, indicating that the predicted likelihood of establishment was relatively stable during the recent period (@fig-alb-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -104,7 +104,7 @@ Statistically significant trends in predicted heat and cold stress for ALB over 
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted cold stress for ALB across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-alb-cold-stress-recent
-knitr::include_graphics("./ALB/figure8.png")
+knitr::include_graphics("figure8.png")
 ```
 
 ```{r}
@@ -113,7 +113,7 @@ knitr::include_graphics("./ALB/figure8.png")
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted heat stress for ALB across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-alb-heat-stress-recent
-knitr::include_graphics("./ALB/figure9.png")
+knitr::include_graphics("figure9.png")
 ```
 
 ```{r}
@@ -122,16 +122,16 @@ knitr::include_graphics("./ALB/figure9.png")
 #| fig-align: center
 #| fig-cap: "Changes in predicted climatic suitability for ALB across CONUS over the recent 24-year period (2001–2025). Suitability is defined as areas not excluded by cold and heat stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-alb-suitability-recent
-knitr::include_graphics("./ALB/figure10.png")
+knitr::include_graphics("figure10.png")
 ```
 
 ## **1C. Discussion** {.unlisted}
 
-Predictions of phenology and climatic suitability for ALB show clear, directional changes, with the strongest and most spatially extensive signals emerging over the entire 44-year period (1981–2025). Predicted adult emergence and egg hatch occurred progressively earlier across large portions of CONUS, averaging 0.01–0.5 days earlier per year, which suggests that surveyors and other management staff in these areas may want to ensure that materials are prepared earlier in the season. Faster development under warmer conditions could also enable ALB to achieve more rapid population growth, increase its damage potential, and shorten or eliminate the pupal hold period, potentially increasing the likelihood of multiple generations per year (`\hyperref[ref-schmitt-2025a]{Schmitt et al. 2025a}`{=latex}`<a href="#ref-schmitt-2025a">Schmitt et al. 2025a</a>`{=html},`\hyperref[ref-schmitt-2025b]{b}`{=latex}`<a href="#ref-schmitt-2025b">b</a>`{=html}).
+Predictions of ALB phenology and climatic suitability show clear directional changes, with the strongest and most spatially extensive trends occurring over the 44-year period (1981–2025). Adult emergence and egg hatch shifted earlier across much of CONUS, including the East, Southwest, and Intermountain West, at rates of 0.01–0.5 days per year. In contrast, significant shifts during the more recent period were geographically more limited, occurring primarily in the East and Upper Midwest. These findings suggests that surveyors and other management staff in these areas may want to ensure that materials are prepared earlier in the season. Faster development under warmer conditions could also accelerate population growth and increase damage potential (`\hyperref[ref-schmitt-2025a]{Schmitt et al. 2025a}`{=latex}`<a href="#ref-schmitt-2025a">Schmitt et al. 2025a</a>`{=html},`\hyperref[ref-schmitt-2025b]{b}`{=latex}`<a href="#ref-schmitt-2025b">b</a>`{=html}). Host-plant stress from extreme weather, including deep freezes and prolonged drought, may further facilitate ALB development (`\hyperref[ref-hu-2009]{Hu et al. 2009}`{=latex}`<a href="#ref-hu-2009">Hu et al. 2009</a>`{=html}, `\hyperref[ref-huang-2021]{Huang et al. 2021}`{=latex}`<a href="#ref-huang-2021">Huang et al. 2021</a>`{=html}). Additionally, ALB exhibits a pupal hold, during which larval development pauses until winter chilling occurs (`\hyperref[ref-torson-2021]{Torson et al. 2021}`{=latex}`<a href="#ref-torson-2021">Torson et al. 2021</a>`{=html}). If this dormancy is not obligatory in warmer regions, ALB could potentially complete multiple generations per year. However, further research is needed to determine whether pupal hold is obligatory and establish the temperature and dormancy-duration thresholds governing its termination and subsequent pupation (`\hyperref[ref-trotter-keena-2016]{Trotter and Keena 2016}`{=latex}`<a href="#ref-trotter-keena-2016">Trotter and Keena 2016</a>`{=html}, `\hyperref[ref-torson-2021]{Torson et al. 2021}`{=latex}`<a href="#ref-torson-2021">Torson et al. 2021</a>`{=html}, `\hyperref[ref-schmitt-2025a]{Schmitt et al. 2025a}`{=latex}`<a href="#ref-schmitt-2025a">Schmitt et al. 2025a</a>`{=html}).
 
 Declines in predicted cold stress across northern and high-elevation regions—including parts of the Northeast and Midwest—may indicate increasing potential for overwinter survival in ALB. These regions may be especially vulnerable because of the high abundance of preferred host species for ALB, particularly maple (`\hyperref[ref-smith-wu-2008]{Smith and Wu 2008}`{=latex}`<a href="#ref-smith-wu-2008">Smith and Wu 2008</a>`{=html}; `\hyperref[ref-berland-elliott-2014]{Berland and Elliot 2014}`{=latex}`<a href="#ref-berland-elliott-2014">Berland and Elliot 2014</a>`{=html}). Thus, surveyors and managers may want to increase the prioritization of areas such as northern New England and Michigan. Although significant increases in heat stress—and corresponding reductions in establishment risk—are predicted for the hottest parts of the Southwest, risk in this region is likely already constrained by the relatively low density of hardwood forests.
 
-The stronger and more significant trends in predicted phenology and climate stress over the entire 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. For example, increases in predicted cold stress in parts of the north-central United States may reflect this region's departure from the broader warming pattern during the more recent period, with some areas experiencing cooler conditions relative to the preceding years (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}).
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. For example, increases in predicted cold stress in parts of the north-central United States may reflect this region's departure from the broader warming pattern during the more recent period, with some areas experiencing cooler conditions relative to the preceding years (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}).
 
 \vspace{1.5em}
 
@@ -181,7 +181,7 @@ van der Gaag, D. J., and A. J. M. Loomans. 2014. Host plants of *Anoplophora gla
 <span id="ref-haack-2006"></span>
 \phantomsection\label{ref-haack-2006}
 
-Haack, R. A. 2006. Exotic bark-and wood-boring Coleoptera in the United States: recent establishments and interceptions. Canadian Journal of Forest Research 36:269--288.
+Haack, R. A. 2006. Exotic bark-and wood-boring Coleoptera in the United States: Recent establishments and interceptions. Canadian Journal of Forest Research 36:269--288.
 
 <span id="ref-haack-hoebeke-1996"></span>
 \phantomsection\label{ref-haack-hoebeke-1996}
@@ -205,7 +205,7 @@ Huang, J., X. Lu, H. Liu, and S. Zong. 2021. The driving forces of *Anoplophora 
 <span id="ref-li-wu-1993"></span>
 \phantomsection\label{ref-li-wu-1993}
 
-Li W, and C. Wu. 1993. Species, distributions, and host plants of the longhorned beetles injuring poplars. Chapter 2 in Integrated management of longhorned beetles damaging poplar trees. China Forest Press, Beijing, China (in Standard Chinese).
+Li W, and C. Wu. 1993. Species, distributions, and host plants of the longhorned beetles injuring poplars. Chapter 2 *in* Integrated Management of Longhorned Beetles Damaging Poplar Trees. China Forest Press, Beijing, China (in Standard Chinese).
 
 <span id="ref-kappel-2017"></span>
 \phantomsection\label{ref-kappel-2017}
@@ -240,7 +240,7 @@ Schmitt, L. R., R. T. Trotter III, C. J. Bishop, K. E. Crout, S. E. Pfister, and
 <span id="ref-smith-wu-2008"></span>
 \phantomsection\label{ref-smith-wu-2008}
 
-Smith, M., and J. Wu. 2008. Asian longhorned beetle: renewed threat to northeastern USA and implications worldwide. International Pest Control 50:311--316.
+Smith, M., and J. Wu. 2008. Asian longhorned beetle: Renewed threat to northeastern USA and implications worldwide. International Pest Control 50:311--316.
 
 <span id="ref-torson-2021"></span>
 \phantomsection\label{ref-torson-2021}

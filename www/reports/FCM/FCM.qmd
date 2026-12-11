@@ -142,7 +142,7 @@ A model for FCM developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for FCM over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-fcm-emergence, @fig-fcm-egg-hatch). Earlier phenology was predicted across much of the eastern, south-central, and western United States. Statistically significant trends were more spatially restricted, occurring primarily in portions of the East and Southwest and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West but most were not statistically significant.
+Trends in predicted first adult emergence and egg hatch for FCM over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-fcm-emergence, @fig-fcm-egg-hatch). Statistically significant trends occurred primarily in portions of the East and Southwest and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for FCM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across portions of the central and northern United States and earlier events in parts of the Southeast and West (@fig-fcm-emergence-recent, @fig-fcm-egg-hatch-recent). Significant changes were relatively localized, particularly in the central and eastern United States.
+Trends in predictions of first adult emergence and egg hatch for FCM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across parts of the Midwest and Intermountain West and earlier events in parts of the Southeast and West (@fig-fcm-emergence-recent, @fig-fcm-egg-hatch-recent).
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for FCM decreased across much of the northern and western United States, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West (@fig-fcm-cold-stress). However, decreases across the Southeast, Great Plains, northern interior, and Pacific Coast were generally smaller and significant in only some areas. Predicted heat stress significantly increased in isolated parts of the Southwest and California (@fig-fcm-heat-stress). Climatic suitability increased significantly in parts of California and the southern United States, particularly along the Gulf Coast, although these trends were spatially limited (@fig-fcm-suitability). Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
+Over the entire 44-year period (1981–2025), predicted cold stress for FCM decreased across much of the northern and western United States, with significant decreases especially evident in the Upper Midwest, Northeast, and Intermountain West (@fig-fcm-cold-stress). However, decreases across the Southeast, Great Plains, northern interior, and Pacific Coast were generally smaller and significant in only some areas. Predicted heat stress significantly increased in isolated parts of the Southwest and California (@fig-fcm-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for FCM increased significantly in parts of California and the southern United States, particularly along the Gulf Coast, although these trends were spatially limited (@fig-fcm-suitability). Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
 
 ```{r}
 #| echo: false
@@ -219,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for FCM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, and California (@fig-fcm-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with increasing heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-fcm-heat-stress-recent). The climatic-suitability map showed relatively limited significant change, although increases remained evident in small portions of the South (@fig-fcm-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for FCM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Intermountain West, Southeast, Southwest, and California (@fig-fcm-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-fcm-heat-stress-recent). Climatic suitability for FCM significantly changed in only a few isolated areas, including increases in the South and decreases in the Sonoran Desert region (@fig-fcm-suitability-recent).
 
 ```{r}
 #| echo: false

@@ -189,7 +189,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for ECW decreased across broad portions of the CONUS, with the strongest changes occurring in the Northeast, Upper Midwest, and Intermountain West (@fig-ecw-cold-stress). However, trends across the Midwest and South were generally smaller and mostly nonsignificant. Predicted heat stress increased across much of the West and Great Plains, although significant trends were concentrated primarily in the West (@fig-ecw-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. However, changes in stress units for ECW did not correspond to widespread shifts in suitability; only a few small areas in California showed significant decreases in predicted suitability (@fig-ecw-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for ECW decreased across broad portions of the CONUS, with the strongest changes occurring in the Northeast, Upper Midwest, and Intermountain West (@fig-ecw-cold-stress). However, trends across the Midwest and South were generally smaller and mostly nonsignificant. Predicted heat stress increased across much of the West and Great Plains, although significant trends were concentrated primarily in the West (@fig-ecw-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Only a few small areas in California showed significant decreases in predicted suitability for ECW (@fig-ecw-suitability).
 
 ```{r}
 #| echo: false

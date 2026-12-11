@@ -142,7 +142,7 @@ A model for TABS developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted adult emergence and egg hatch showed mixed regional trends, with later events common across portions of the northern and central United States and earlier events in other regions (@fig-tabs-emergence, @fig-tabs-egg-hatch). Significant changes were concentrated in scattered areas of the central and eastern United States.
+Trends in predicted first adult emergence and egg hatch for TABS over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-tabs-emergence, @fig-tabs-egg-hatch). Statistically significant (P < 0.1) earlier phenology was predicted across parts of the East, Southwest, California, and the Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.7 days per year. Trends toward later phenology occurred in a some isolated areas of the Great Plains, Intermountain West, and Pacific Northwest but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, later predicted adult emergence and egg hatch were prominent across portions of the northern and central United States, while earlier events occurred in scattered western and southern regions (@fig-tabs-emergence-recent, @fig-tabs-egg-hatch-recent). Significant changes were relatively limited but included localized areas in the central United States.
+Trends in predictions of first adult emergence and egg hatch for TABS over the recent 24-year period (2001–2025) were mostly inconsistent with those observed over the 1981–2025 period. More here. Significantly later phenology was predicted across portions of the Lower Great Plains and isolated areas throughout the West (@fig-tabs-emergence-recent, @fig-tabs-egg-hatch-recent). Significant changes were relatively localized, particularly in the central and eastern United States.
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased broadly across the northern United States over 1981–2025, while heat stress increased across the western and southern United States (@fig-tabs-cold-stress, @fig-tabs-heat-stress). Significant increases in climatic suitability were concentrated in portions of the southern and central United States, with additional localized areas along the Pacific Coast (@fig-tabs-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for TABS decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West (@fig-tabs-cold-stress). Predicted heat stress significantly increased throughout parts of the Southwest, California, and Pacific Northwest (@fig-tabs-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for TABS increased across a band at *ca*. X-X N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. 
 
 ```{r}
 #| echo: false
@@ -219,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, increases in predicted cold stress became more apparent across portions of the northern and central interior, while heat stress continued to increase across the Southwest and southern Great Plains (@fig-tabs-cold-stress-recent, @fig-tabs-heat-stress-recent). Climatic-suitability increases remained localized, particularly in the southern and central United States (@fig-tabs-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for TABS over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-tabs-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-tabs-heat-stress-recent). Only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025 exhibited significant trends over 2001–2025 (@fig-tabs-suitability-recent).
 
 ```{r}
 #| echo: false
