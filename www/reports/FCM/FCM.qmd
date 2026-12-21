@@ -142,7 +142,7 @@ A model for FCM developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for FCM over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-fcm-emergence, @fig-fcm-egg-hatch). Statistically significant trends occurred primarily in portions of the East and Southwest and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West but most were not statistically significant.
+Trends in predicted first adult emergence and egg hatch for FCM over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-fcm-emergence, @fig-fcm-egg-hatch). Earlier phenology was predicted across much of CONUS, excepting the Interior North and higher-elevation areas of the West. Statistically significant trends (P < 0.1) were more spatially restricted, occurring primarily in portions of the Eastern Seaboard, Southwest, and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes. Trends toward later phenology occurred in the Northern Interior and Great Plains, but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for FCM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across parts of the Midwest and Intermountain West and earlier events in parts of the Southeast and West (@fig-fcm-emergence-recent, @fig-fcm-egg-hatch-recent).
+Trends in predictions of first adult emergence and egg hatch for FCM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period (@fig-fcm-emergence-recent, @fig-fcm-egg-hatch-recent). Trends were more spatially heterogeneous, with trends toward later phenological events occuring across the West and into the Midwest, though significantly later predicted events were limited to the Midwest and scattered areas of the Intermountain Region. A trend towards earlier emergency along the Eastern Seaboard, Texas, and the Great Lakes region persisted, though significant changes were relatively localized.
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for FCM decreased across much of the northern and western United States, with significant decreases especially evident in the Upper Midwest, Northeast, and Intermountain West (@fig-fcm-cold-stress). However, decreases across the Southeast, Great Plains, northern interior, and Pacific Coast were generally smaller and significant in only some areas. Predicted heat stress significantly increased in isolated parts of the Southwest and California (@fig-fcm-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for FCM increased significantly in parts of California and the southern United States, particularly along the Gulf Coast, although these trends were spatially limited (@fig-fcm-suitability). Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
+Over the entire 44-year period (1981–2025), predicted cold stress for ECW decreased across broad portions of the CONUS, with the strongest changes occurring in the Northeast, Upper Midwest, and Intermountain West (@fig-fcm-cold-stress). Significant decreases to cold stress were only slightly more spatially limited, with the Great Plains exhibiting very little significant decrease. Predicted heat stress  increased in isolated parts of the Southwest, Texas, and California, with significant changes more spatially limited (@fig-fcm-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability increased across California, the Pacific Coast, Texas, and the Gulf Coast, although significant changes were spatially limited (@fig-fcm-suitability). Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
 
 ```{r}
 #| echo: false
@@ -219,13 +219,13 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for FCM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Intermountain West, Southeast, Southwest, and California (@fig-fcm-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-fcm-heat-stress-recent). Climatic suitability for FCM significantly changed in only a few isolated areas, including increases in the South and decreases in the Sonoran Desert region (@fig-fcm-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for FCM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, and California (@fig-fcm-cold-stress-recent). Significant increases in predicted cold stress occurred in a few isolated areas of the Northwest. Areas with increasing heat stress were concentrated in the Southwest and Texas, whereas parts of California showed decreases (@fig-fcm-heat-stress-recent). Significant changes to heat stress were more spatially limited. The climatic-suitability map showed more limited change compared to the full 44-year period, although significant increases remained evident in the Gulf Coast, Texas, and California (@fig-fcm-suitability-recent).
 
 ```{r}
 #| echo: false
 #| out-width: 70%
 #| fig-align: center
-#| fig-cap: "Changes (units/year) in predicted cold stress for FCM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
+#| fig-cap: "Changes (units/year) in predicted cold stress for FCM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-fcm-cold-stress-recent
 knitr::include_graphics("figure8.png")
 ```
@@ -250,13 +250,13 @@ knitr::include_graphics("figure10.png")
 
 ## **6C. Discussion** {.unlisted}
 
-Although FCM is not established in the CONUS, understanding potential changes in phenology can inform surveillance planning. In areas exhibiting significant trends toward earlier phenology, predicted dates shifted earlier by approximately 0.01–0.6 days per year, suggesting that surveillance materials may need to be deployed earlier in the season. These trends may be particularly relevant where they overlap with major host-fruit production areas, including regions supporting intensive cultivation of citrus and other susceptible crops, such as avocados, peaches, and cotton. Such areas include parts of Florida, the Gulf Coast, and California (`\hyperref[ref-nappfast-2003]{NAPPFAST 2003}`{=latex}`<a href="#ref-nappfast-2003">NAPPFAST 2003</a>`{=html}).
+Although FCM is not established in the CONUS, understanding potential changes in phenology can inform surveillance planning, given that the pest been repeatedly intercepted at ports of entry in both cargo and passenger baggage (`\hyperref[ref-stibick-2006]{Stibick 2006}`{=latex}`<a href="#ref-stibick-2006">Stibick 2006</a>`{=html}). In areas exhibiting significant trends toward earlier phenology, such as the Eastern seaboard, Texas, and along the Pacific coast, predicted dates shifted earlier by approximately 0.01–0.6 days per year, suggesting that surveillance materials may need to be deployed earlier in the season. These trends may be particularly relevant where they overlap with major host-fruit production areas, including regions supporting intensive cultivation of citrus and other susceptible crops, such as avocados, peaches, and cotton. Such areas include parts of Florida, the Gulf Coast, and California, where the greatest statistically significant increased in suitability was observed in this study (`\hyperref[ref-nappfast-2003]{NAPPFAST 2003}`{=latex}`<a href="#ref-nappfast-2003">NAPPFAST 2003</a>`{=html}).
 
 Earlier adult emergence and egg hatch could potentially allow FCM to complete more generations per year, increasing pest pressure and associated crop damage. FCM can complete 2–10 generations annually, with developmental rates and voltinism influenced by temperature, food availability and quality, photoperiod, and humidity (`\hyperref[ref-venette-2003]{Venette et al. 2003}`{=latex}`<a href="#ref-venette-2003">Venette et al. 2003</a>`{=html}, `\hyperref[ref-gilligan-2011]{Gilligan et al. 2011}`{=latex}`<a href="#ref-gilligan-2011">Gilligan et al. 2011</a>`{=html}). In areas predicted to be environmentally suitable in the CONUS, FCM may complete 1–9 generations (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}). Moisture conditions may further modify development and host use: drought can affect host-plant availability and quality (`\hyperref[ref-gilligan-2011]{Gilligan et al. 2011}`{=latex}`<a href="#ref-gilligan-2011">Gilligan et al. 2011</a>`{=html}), and experimental studies have demonstrated effects of moisture stress on FCM development and tomato infestation (`\hyperref[ref-patrick-2021]{Patrick et al. 2021}`{=latex}`<a href="#ref-patrick-2021">Patrick et al. 2021</a>`{=html}).
 
-Decreases in predicted cold stress across parts of the CONUS, particularly in southern regions with substantial host-fruit production, suggest that low temperatures have become less limiting to FCM establishment in these areas. A biome-based risk assessment identified parts of Florida and the western United States, excluding the Pacific Coast, as suitable for FCM establishment (`\hyperref[ref-venette-2003]{Venette et al. 2003}`{=latex}`<a href="#ref-venette-2003">Venette et al. 2003</a>`{=html}), while subsequent modeling predicted suitable conditions in California and other parts of the Pacific Coast, as well as portions of the South (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}). These findings highlight the importance of continued surveillance, particularly in regions where susceptible crop hosts overlap with increasingly favorable climatic conditions.
+Decreases in predicted cold stress across parts of the CONUS, particularly in southern regions with substantial host-fruit production, suggest that low temperatures have become less limiting to FCM establishment in these areas. A biome-based risk assessment identified parts of Florida and the western United States, excluding the Pacific Coast, as suitable for FCM establishment (`\hyperref[ref-venette-2003]{Venette et al. 2003}`{=latex}`<a href="#ref-venette-2003">Venette et al. 2003</a>`{=html}), while subsequent modeling predicted suitable conditions in California and other parts of the Pacific Coast, as well as portions of the South (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}). These findings further highlight the importance of continued surveillance, particularly in regions where susceptible crop hosts overlap with increasingly favorable climatic conditions.
 
-In contrast, predicted heat stress increased significantly in the hottest parts of the Southwest, particularly the Sonoran Desert region, corresponding to declines in establishment suitability. Thus, despite the availability of suitable crop hosts, increasing thermal stress may make some areas less favorable for FCM establishment. However, these patterns should be interpreted cautiously because DDRP models assume equivalent climatic tolerances across life stages, which may not reflect FCM thermal biology. Larvae tolerate a broader range of temperatures than adults, while adults exhibit a heat-hardening response  (`\hyperref[ref-stotter-terblanche-2009]{Stotter and Terblanche 2009}`{=latex}`<a href="#ref-stotter-terblanche-2009">Stotter and Terblanche 2009</a>`{=html}, `\hyperref[ref-terblanche-2017]{Terblanche et al. 2017}`{=latex}`<a href="#ref-terblanche-2017">Terblanche et al. 2017</a>`{=html}). Consequently, predicted climate-stress trends provide an indication of changing thermal constraints but should not be interpreted as a definitive measure of establishment potential.
+In contrast, predicted heat stress increased significantly in the hottest parts of the Southwest, particularly the Sonoran Desert region, corresponding to declines in establishment suitability. Thus, despite the availability of suitable crop hosts, increasing thermal stress may make some areas less favorable for FCM establishment. However, these patterns should be interpreted cautiously because DDRP models assume equivalent climatic tolerances across life stages, which may not reflect FCM thermal biology. Though lacking a rapid cold hardening response, larvae tolerate a broader range of temperatures than adults, while adults exhibit a heat-hardening response (`\hyperref[ref-stotter-terblanche-2009]{Stotter and Terblanche 2009}`{=latex}`<a href="#ref-stotter-terblanche-2009">Stotter and Terblanche 2009</a>`{=html}, `\hyperref[ref-terblanche-2017]{Terblanche et al. 2017}`{=latex}`<a href="#ref-terblanche-2017">Terblanche et al. 2017</a>`{=html}). Consequently, predicted climate-stress trends provide an indication of changing thermal constraints but should not be interpreted as a definitive measure of establishment potential.
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
@@ -271,17 +271,17 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 <span id="ref-barker-coop-2019"></span>
 \phantomsection\label{ref-barker-coop-2019}
 
-Barker, B. S., and L. Coop. 2019. False codling moth, *Thaumatotibia leucotreta*.  Phenology/degree-day and climate suitability model analysis for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (12/2/2019). Online at: <https://uspest.org/CAPS/Thaumatotibia_leucotreta_white_paper.pdf> (accessed 8 September 2025).
+Barker, B. S., and L. Coop. 2019. False Codling Moth, *Thaumatotibia leucotreta*.  Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (12/2/2019). Available online: <https://uspest.org/CAPS/Thaumatotibia_leucotreta_white_paper.pdf> (accessed 8 September 2025).
 
 <span id="ref-carstens-moore-2020"></span>
 \phantomsection\label{ref-carstens-moore-2020}
 
-Carstens, E., and S. Moore. 2020. *Thaumatotibia leucotreta* (false codling moth (FCM)). CABI Compendium. Available online: <https://doi.org/10.1079/cabicompendium.6904> (accessed 25 August 2025).
+Carstens, E., and S. Moore. 2020. *Thaumatotibia leucotreta* (False Codling Moth (FCM)). CABI Compendium. Available online: <https://doi.org/10.1079/cabicompendium.6904> (accessed 25 August 2025).
 
 <span id="ref-eppo-2025"></span>
 \phantomsection\label{ref-eppo-2025}
 
-EPPO. 2025. *Thaumatotibia leucotreta*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int/> (accessed 25 August 2025).
+EPPO. 2025. *Thaumatotibia leucotreta*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 25 August 2025).
 
 <span id="ref-gilligan-2011"></span>
 \phantomsection\label{ref-gilligan-2011}
@@ -291,7 +291,7 @@ Gilligan, T. M., M. E. Epstein, and K. M. Hoffman. 2011. Discovery of false codl
 <span id="ref-nappfast-2003"></span>
 \phantomsection\label{ref-nappfast-2003}
 
-NAPPFAST. 2003. Pest assessment: False codling moth, *Cryptophlebia leucotreta* (Meyrick), (Lepidoptera: Tortricidae). USDA-APHIS-PPQ-CPHST-PERAL/NCSU.
+NAPPFAST. 2003. Pest Assessment: False Codling Moth, *Cryptophlebia leucotreta* (Meyrick), (Lepidoptera: Tortricidae). USDA-APHIS-PPQ-CPHST-PERAL/NCSU.
 
 <span id="ref-patrick-2021"></span>
 \phantomsection\label{ref-patrick-2021}
@@ -311,12 +311,12 @@ Terblanche, J. S., K. A. Mitchell, W. Uys, C. Short, and L. Boardman. 2017. Ther
 <span id="ref-stibick-2006"></span>
 \phantomsection\label{ref-stibick-2006}
 
-Stibick, J. 2006. New pest response guidelines: false codling moth *Thaumatotibia leucotreta*. USDA-APHIS-PPQ-Emergency and Domestic Programs, Riverdale, Maryland. Online at: <https://www.cdfa.ca.gov/plant/fcm/pdfs/publications/Stibick_2006-FCM_NPRG.pdf> (accessed 3 April 2026).
+Stibick, J. 2006. New Pest Response Guidelines: false codling moth *Thaumatotibia leucotreta*. USDA-APHIS-PPQ-Emergency and Domestic Programs, Riverdale, Maryland. Available online: <https://www.cdfa.ca.gov/plant/fcm/pdfs/publications/Stibick_2006-FCM_NPRG.pdf> (accessed 3 April 2026).
 
 <span id="ref-venette-2003"></span>
 \phantomsection\label{ref-venette-2003}
 
-Venette, R. C., E. E. Davis, M. Dacosta, H. Heisler, and M. Larson. 2003. Mini risk assessment False codling moth, *Thaumatotibia* (=*Cryptophlebia*) *leucotreta* (Meyrick) [Lepidoptera: Tortricidae]. CAPS PRA, St. Paul, Minnesota.
+Venette, R. C., E. E. Davis, M. Dacosta, H. Heisler, and M. Larson. 2003. Mini Risk Assessment: False codling moth, *Thaumatotibia* (=*Cryptophlebia*) *leucotreta* (Meyrick) [Lepidoptera: Tortricidae]. CAPS PRA, St. Paul, Minnesota.
 
 \par
 \endgroup

@@ -144,7 +144,7 @@ A model for OAB developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for OAB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in small portions of the Northern Interior and pockets of the western United States (@fig-oab-emergence, @fig-oab-egg-hatch). Statistically significant trends were more spatially restricted, occurring primarily in the East, the South, and higher elevations of the West and Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.8 days per year, with some of the largest significant shifts occurring for predicted egg hatch.
+Trends in predicted first adult emergence and egg hatch for OAB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in small portions of the Northern Interior and pockets of the western United States (@fig-oab-emergence, @fig-oab-egg-hatch). Statistically significant (P < 0.1) trends were more spatially restricted, occurring primarily in the East, the South, and higher elevations of the West and Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.8 days per year, with some of the largest significant shifts occurring for predicted egg hatch.
 
 ```{r}
 #| echo: false
@@ -190,7 +190,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for OAB decreased broadly throughout the CONUS, except for the Pacific Coast and the coastal Southeast (@fig-oab-cold-stress). In contrast, heat stress increased in the southwestern United States and Texas (@fig-oab-heat-stress). Significant trends toward increasing cold stress occurred across the Intermountain and Great Lakes regions as well as the Northeast, whereas significant increasing heat stress trends in the Southwest and Texas were only slightly more spatially limited than all heat stress changes. Increases to predicted climatic suitability were observed throughout the northern interior and Northeast, with significant increases limited to portions of the Intermountain and Great Lakes regions as well as the Northeast (@fig-oab-suitability). 
+Over the entire 44-year period (1981–2025), predicted cold stress for OAB decreased broadly throughout the CONUS, except for the Pacific Coast and the coastal Southeast (@fig-oab-cold-stress). In contrast, heat stress increased in the southwestern United States and Texas (@fig-oab-heat-stress). Significant trends toward increasing cold stress occurred across the Intermountain and Great Lakes regions as well as the Northeast, whereas significant increasing heat stress trends in the Southwest and Texas were only slightly more spatially limited than all heat stress changes. When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Increases to predicted climatic suitability were observed throughout the northern interior and Northeast across a band at *ca*. 45&deg; , with significant increases limited to portions of the Intermountain and Great Lakes regions as well as the Northeast (@fig-oab-suitability). 
 
 ```{r}
 #| echo: false
@@ -273,27 +273,27 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 <span id="ref-barker-coop-2020"></span>
 \phantomsection\label{ref-barker-coop-2020}
 
-Barker, B. S., and L. Coop. 2020. Oak ambrosia beetle, *Platypus quercivorus*.  Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (3/27/2020). Online at: <https://uspest.org/CAPS/Platypus_quercivorus_white_paper.pdf> (accessed 22 September 2025).
+Barker, B. S., and L. Coop. 2020. Oak Ambrosia Beetle, *Platypus quercivorus*.  Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (3/27/2020). Available online: <https://uspest.org/CAPS/Platypus_quercivorus_white_paper.pdf> (accessed 22 September 2025).
 
 <span id="ref-caps-2011"></span>
 \phantomsection\label{ref-caps-2011}
 
-Cooperative Agricultural Pest Survey (CAPS). 2011. Approved Methods for Pest Surveillance (AMPS): Oak ambrosia beetle, *Platypus quercivorus*. Effective 16 June 2011. USDA-APHIS-PPQ. Available at: <https://approvedmethods.ceris.purdue.edu/sheet/556> (accessed 12 November 2026).
+Cooperative Agricultural Pest Survey (CAPS). 2011. Approved Methods for Pest Surveillance (AMPS): Oak Ambrosia Beetle, *Platypus quercivorus*. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/556> (accessed 12 November 2026).
 
 <span id="ref-davis-2005"></span>
 \phantomsection\label{ref-davis-2005}
 
-Davis, E. E., S. French, and R. C. Venette. 2005. Mini risk assessment: Ambrosia beetle, *Platypus quercivorus* Murayama [Coleoptera: Platypodidae]. U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Center for Plant Health Science and Technology, St. Paul, MN. 29 pp.
+Davis, E. E., S. French, and R. C. Venette. 2005. Mini Risk Assessment: Ambrosia Beetle, *Platypus quercivorus* Murayama [Coleoptera: Platypodidae]. U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Center for Plant Health Science and Technology, St. Paul, MN.
 
 <span id="ref-eppo-2020"></span>
 \phantomsection\label{ref-eppo-2020}
 
-EPPO. 2020. EPPO Technical Document No. 1081, EPPO Study on the risk of bark and ambrosia beetles associated with imported non-coniferous wood. EPPO, Paris. Online at: <https://www.eppo.int/media/uploaded_images/RESOURCES/eppo_publications/TD-1081_EPPO_Study_bark_ambrosia.pdf?utm_source=chatgpt.com> (accessed 16 September 2026).
+EPPO. 2020. EPPO Technical Document No. 1081, EPPO Study on the risk of bark and ambrosia beetles associated with imported non-coniferous wood. EPPO, Paris. Available online: <https://www.eppo.int/media/uploaded_images/RESOURCES/eppo_publications/TD-1081_EPPO_Study_bark_ambrosia.pdf?utm_source=chatgpt.com> (accessed 16 September 2026).
 
 <span id="ref-eppo-2026"></span>
 \phantomsection\label{ref-eppo-2026}
 
-EPPO. 2026. New data on quarantine pests and pests of the EPPO Alert List. EPPO Reporting Service no. 04-2026, article 2026/085. Available at: <https://gd.eppo.int/reporting/article-8381> (accessed 12 November 2026).
+EPPO. 2026. New Data on Quarantine Pests and Pests of the EPPO Alert List. EPPO Reporting Service no. 04-2026, article 2026/085. Available online: <https://gd.eppo.int/reporting/article-8381> (accessed 12 November 2026).
 
 <span id="ref-frankel-2022"></span>
 \phantomsection\label{ref-frankel-2022}
@@ -313,7 +313,7 @@ Kinuura, H. 1995. Life history of *Platypus quercivorus* (Murayama) (Coleoptera:
 <span id="ref-kinuura-2002"></span>
 \phantomsection\label{ref-kinuura-2002}
 
-Kinuura, H. 2002. Relative dominance of the mold fungus, Raffaelea sp., in the mycangium and proventriculus in relation to adult stages of the oak platypodid beetle, *Platypus quercivorus* (Coleoptera; Platypodidae). Journal of Forest Research 7:7–12.
+Kinuura, H. 2002. Relative dominance of the mold fungus, *Raffaelea* sp., in the mycangium and proventriculus in relation to adult stages of the oak platypodid beetle, *Platypus quercivorus* (Coleoptera; Platypodidae). Journal of Forest Research 7:7–12.
 
 <span id="ref-kobayashi-2020"></span>
 \phantomsection\label{ref-kobayashi-2020}
@@ -343,12 +343,12 @@ Takeuchi, Y., A. Tripodi, and K. Montgomery. 2023. SAFARIS: A spatial analytic f
 <span id="ref-usda-aphis-2011"></span>
 \phantomsection\label{ref-usda-aphis-2011}
 
-USDA-APHIS. 2011. New pest response guidelines: Exotic wood-boring and bark beetles. United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS).
+USDA-APHIS. 2011. New Pest Response Guidelines: Exotic Wood-Boring and Bark Beetles. U.S. Department of Agriculture, Animal and Plant Health Inspection Service.
 
 <span id="ref-usda-aphis-ppq-2025"></span>
 \phantomsection\label{ref-usda-aphis-ppq-2025}
 
-USDA-APHIS-PPQ. 2025. Cooperative Agricultural Pest Survey (CAPS) pest datasheet for Platypus quercivorus (Curculionidae): Oak ambrosia beetle. Version 2 (10 December 2025). Raleigh, NC. Available at: <https://caps.ceris.purdue.edu/platypus-quercivorus-caps-datasheet/> (accessed 12 November 2026).
+USDA-APHIS-PPQ. 2025. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Platypus quercivorus* (Curculionidae): Oak Ambrosia Beetle. U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Raleigh, NC. Available online: <https://caps.ceris.purdue.edu/platypus-quercivorus-caps-datasheet/> (accessed 12 November 2026).
 
 \par
 \endgroup

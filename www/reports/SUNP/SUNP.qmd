@@ -142,7 +142,7 @@ A model for SUNP developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for SUNP over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in small portions of the Northern Interior and pockets of the western United States (@fig-sunp-emergence, @fig-sunp-egg-hatch). Statistically significant trends were more spatially restricted, occurring primarily in the East, the South, and higher elevations of the West and Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.9 days per year.
+Trends in predicted first adult emergence and egg hatch for SUNP over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in small portions of the Northern Interior and pockets of the western United States (@fig-sunp-emergence, @fig-sunp-egg-hatch). Statistically significant (P < 0.1) trends were more spatially restricted, occurring primarily in the East, the South, and higher elevations of the West and Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.9 days per year.
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for SUNP decreased in the Northern Interior and Great Lakes regions (@fig-sunp-cold-stress). In contrast, heat stress increased in the southwestern United States and Texas (@fig-sunp-heat-stress). Significant trends toward increasing cold stress occurred only in small pockets of the Great Lakes region, whereas significant increasing heat stress trends in the Southwest and Texas were only slightly more spatially limited than all heat stress changes. Increases to predicted climatic suitability were observed throughout northern regions, with significant increases limited mainly to Wyoming, the Great Lakes regions, and northern New England (@fig-sunp-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for SUNP decreased in the Northern Interior and Great Lakes regions (@fig-sunp-cold-stress). In contrast, heat stress increased in the southwestern United States and Texas (@fig-sunp-heat-stress). Significant trends toward increasing cold stress occurred only in small pockets of the Great Lakes region, whereas significant increasing heat stress trends in the Southwest and Texas were only slightly more spatially limited than all heat stress changes. When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Increases to predicted climatic suitability were observed throughout northern regions, with significant increases limited mainly to Wyoming, the Great Lakes regions, and northern New England (@fig-sunp-suitability).
 
 ```{r}
 #| echo: false
@@ -283,12 +283,12 @@ Banks, C. J., E. S. Brown, and A. Dezfulian. 1961. Field studies of the daily ac
 <span id="ref-barker-coop-2020"></span>
 \phantomsection\label{ref-barker-coop-2020}
 
-Barker, B. S., and L. Coop. 2020. Sunn pest, *Eurygaster integriceps*. Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (8/11/2020). Online at: <https://uspest.org/CAPS/Eurygaster_integriceps_white_paper.pdf> (accessed 15 December 2025).
+Barker, B. S., and L. Coop. 2020. Sunn Pest, *Eurygaster integriceps*. Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (8/11/2020). Available online: <https://uspest.org/CAPS/Eurygaster_integriceps_white_paper.pdf> (accessed 15 December 2025).
 
 <span id="ref-caps-2016"></span>
 \phantomsection\label{ref-caps-2016}
 
-Cooperative Agricultural Pest Survey (CAPS). 2016. Approved methods for pest surveillance (AMPS): Sunn pest, Eurygaster integriceps. Effective 22 April 2016. USDA-APHIS-PPQ. Available at: <https://approvedmethods.ceris.purdue.edu/sheet/1812> (accessed 12 November 2026).
+Cooperative Agricultural Pest Survey (CAPS). 2016. Approved methods for Pest Surveillance (AMPS): Sunn Pest, *Eurygaster integriceps*. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/1812> (accessed 12 November 2026).
 
 <span id="ref-critchley-1998"></span>
 \phantomsection\label{ref-critchley-1998}
@@ -298,12 +298,12 @@ Critchley, B. R. 1998. Literature review of Sunn pest *Eurygaster integriceps* P
 <span id="ref-davari-parker-2018"></span>
 \phantomsection\label{ref-davari-parker-2018}
 
-Davari, A., and B. L. Parker. 2018. A review of research on Sunn Pest {*Eurygaster integriceps* Puton (Hemiptera: Scutelleridae)} management published 2004–2016. Journal of Asia-Pacific Entomology 21:352–360.
+Davari, A., and B. L. Parker. 2018. A review of research on Sunn pest {*Eurygaster integriceps* Puton (Hemiptera: Scutelleridae)} management published 2004–2016. Journal of Asia-Pacific Entomology 21:352–360.
 
 <span id="ref-eppo-2021"></span>
 \phantomsection\label{ref-eppo-2021}
 
-EPPO. 2021. *Eurygaster integriceps*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int/> (accessed 8 December 2025).
+EPPO. 2021. *Eurygaster integriceps*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 8 December 2025).
 
 <span id="ref-islamoglu-2022"></span>
 \phantomsection\label{ref-islamoglu-2022}
@@ -318,7 +318,7 @@ Kivan, M., and N. Kilic. 2005. Effects of storage at low-temperature of various 
 <span id="ref-mackesy-moylett-2018"></span>
 \phantomsection\label{ref-mackesy-moylett-2018}
 
-Mackesy, D. and H. Moylett. 2018. CPHST Pest Datasheet for *Eurygaster integriceps*. USDA-APHIS-PPQ-CPHST (updated 16 August 2018). Online at: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Eurygaster-integriceps-datasheet-final.pdf> (accessed 17 September 2026).
+Mackesy, D. and H. Moylett. 2018. CPHST Pest Datasheet for *Eurygaster integriceps*. USDA-APHIS-PPQ-CPHST (updated 16 August 2018). Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Eurygaster-integriceps-datasheet-final.pdf> (accessed 17 September 2026).
 
 <span id="ref-parker-2011"></span>
 \phantomsection\label{ref-parker-2011}

@@ -142,7 +142,7 @@ A model for SLI developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for OAB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-sli-emergence, @fig-sli-egg-hatch)....
+Trends in predicted first adult emergence and egg hatch for SLI over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred in portions of the Northern Interior and western United States (@fig-sli-emergence, @fig-sli-egg-hatch). Statistically significant trends (P < 0.1) were more spatially restricted, occurring primarily in the East, the Southwest, and higher elevations of the West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.4 days per year. Only a few minute, isolated areas exhibited significant trends towards later phenology.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for FCM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period.... egg hatch showed earlier trends across much of the western and central United States, while adult emergence was later across portions of the northern interior and earlier in scattered southern areas (@fig-sli-emergence-recent, @fig-sli-egg-hatch-recent). Significant changes were spatially limited.
+Trends in predictions of first adult emergence and egg hatch for SLI over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period, but trends towards later phenological events were more widespread (@fig-sli-emergence-recent, @fig-sli-egg-hatch-recent). Significant trends towards earlier phenology were mainly scattered across the Eastern seaboard, while pockets of significant later trends were centered around the Intermountain region and the Midwest.
 
 ```{r}
 #| echo: false
@@ -188,7 +188,8 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for FCM decreased across much of the northern United States, with significant decreases especially evident in...heat stress changes were highly localized and concentrated mainly in portions of the Southwest (@fig-sli-cold-stress, @fig-sli-heat-stress). Predicted climatic suitability showed very little statistically significant change (@fig-sli-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for SLI decreased across CONUS, including the Great Lakes region, the Northeast, and the Rocky Mountains, though statistically significant results were more spatially limited (@fig-sli-cold-stress). Increases to predicted heat stress were observed in the Southwest, much of which was also statistically significant (@fig-sli-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. However, changes in stress units for SLI did not correspond to widespread shifts in suitability; only a small area of Washington state showed a change in suitability, which was not significant (@fig-sli-suitability).
+
 
 ```{r}
 #| echo: false
@@ -219,7 +220,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for FCM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the... with increases across portions of the northern and central interior and decreases in scattered areas (@fig-sli-cold-stress-recent). Heat stress changes remained localized to the Southwest (@fig-sli-heat-stress-recent). Climatic-suitability changes were essentially absent at the P < 0.1 level (@fig-sli-suitability-recent).
+While the heat and cold stress patterns for the recent period of 2001-2025 generally followed the geopgrahical regions seen in the full period (1981-2025), areas with significant changes were more spatially limited (@fig-sli-cold-stress-recent,@fig-sli-heat-stress-recent). Decreasing cold stress was most pronounced in the Northeast, corresponding with the most pronounced significant decreasing cold stress. Predicted heat stress increases remained in the Southwest, where a small pocket ofsignificant increasing heat stress was localized. Climatic-suitability changes were essentially absent at the P < 0.1 level (@fig-sli-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -250,11 +251,11 @@ knitr::include_graphics("figure10.png")
 
 ## **14C. Discussion** {.unlisted}
 
-The SLI maps indicate that phenological trends vary by event and region, with no single directional pattern dominating the CONUS. This variability suggests that changes in one developmental event should not necessarily be assumed to represent changes in all stages. Where significant phenological shifts occur, monitoring and management schedules may need to be adjusted regionally.
+The SLI maps indicate that phenological trends vary by event and region, with no single directional pattern dominating the CONUS. This variability suggests that changes in one developmental event should not necessarily be assumed to represent changes in all stages. Where significant phenological shifts occur, such as in the Intermountain region, the Midwest, the Southeast, and the Eastern Seaboard, monitoring and management schedules may need to be adjusted regionally. 
 
-Despite substantial long-term declines in predicted cold stress across northern regions, the climatic-suitability maps showed little significant change. The limited heat-stress signal further suggests that climatic conditions remain broadly within the modeled suitability range across most of the CONUS, at least with respect to the stress thresholds represented by the model.
+Potentially environmentally suitable areas for establishment for SLI in the CONUS include much of the southeastern United States and along the Pacific Coast (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). Despite substantial long-term declines in predicted cold stress across the Northeast and the West, the climatic-suitability maps in this study showed little significant change. The limited heat-stress signal further suggests that climatic conditions remain broadly within the modeled suitability range across most of the CONUS, at least with respect to the stress thresholds represented by the model. Due to SLI's high degree of polyphagy, it is unlikely to be limited by the range of host plant species (`\hyperref[ref-sullivan-2007]{Sullivan 2007}`{=latex}`<a href="#ref-sullivan-2007">Sullivan 2007</a>`{=html}). Hence, little significant change to climatic suitability could indicate that key crop production areas including California and the Southeast will remain at risk of establishment. Regions with soybean, cotton, tomatoes, potatoes, and beets may be particularly vulnerable (`\hyperref[ref-sullivan-2007]{Sullivan 2007}`{=latex}`<a href="#ref-sullivan-2007">Sullivan 2007</a>`{=html}, `\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}). 
 
-Potentially environmentally suitable areas for establishment for SLI in the CONUS include much of the southeastern United States and along the Pacific Coast (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). If introduced to the United States, SLI could potentially overwinter in protected environments such as greenhouses or establish northern migratory populations (`\hyperref[ref-bragard-2019]{Bragard et al. 2019}`{=latex}`<a href="#ref-bragard-2019">Bragard et al. 2019</a>`{=html}). Development and fecundity are strongly influenced by temperature, humidity, and host plant quality (`\hyperref[ref-garad-1985]{Garad et al. 1985}`{=latex}`<a href="#ref-garad-1985">Garad et al. 1985</a>`{=html}, `\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}, `\hyperref[ref-maharjan-2023]{Maharjan et al. 2023}`{=latex}`<a href="#ref-maharjan-2023">Maharjan et al. 2023</a>`{=html}, `\hyperref[ref-fu-2025]{Fu et al. 2025}`{=latex}`<a href="#ref-fu-2025">Fu et al. 2025</a>`{=html}). SLI does not undergo diapause and therefore cannot survive winter conditions in areas north of approximately 30°N in China, where it instead establishes seasonal migratory populations (`\hyperref[ref-fand-2015]{Fand et al. 2015}`{=latex}`<a href="#ref-fand-2015">Fand et al. 2015</a>`{=html}, `\hyperref[ref-fu-2015]{Fu et al. 2015}`{=latex}`<a href="#ref-fu-2015">Fu et al. 2015</a>`{=html}, `\hyperref[ref-bragard-2019]{Bragard et al. 2019}`{=latex}`<a href="#ref-bragard-2019">Bragard et al. 2019</a>`{=html}, `\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}). SLI completes 3-12 generations in tropical regions versus three generations in colder parts of its distribution, including northern China (`\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}). Consistent with its high reproductive potential under warm conditions, a DDRP model predicted one to ten possible generations annually in the conterminous United States, with four to six generations predicted across much of the Southeast and California (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). SLI may also respond to changing temperatures through shifts in its geographic distribution and population growth, although warming could reduce suitability in some areas if temperatures exceed optimal conditions for development (`\hyperref[ref-fand-2015]{Fand et al. 2015}`{=latex}`<a href="#ref-fand-2015">Fand et al. 2015</a>`{=html}, `\hyperref[ref-fu-2025]{Fu et al. 2025}`{=latex}`<a href="#ref-fu-2025">Fu et al. 2025</a>`{=html}).
+If introduced to the United States, SLI could potentially overwinter in protected environments such as greenhouses or establish northern migratory populations (`\hyperref[ref-bragard-2019]{Bragard et al. 2019}`{=latex}`<a href="#ref-bragard-2019">Bragard et al. 2019</a>`{=html}). Development and fecundity are strongly influenced by temperature, humidity, and host plant quality (`\hyperref[ref-garad-1985]{Garad et al. 1985}`{=latex}`<a href="#ref-garad-1985">Garad et al. 1985</a>`{=html}, `\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}, `\hyperref[ref-maharjan-2023]{Maharjan et al. 2023}`{=latex}`<a href="#ref-maharjan-2023">Maharjan et al. 2023</a>`{=html}, `\hyperref[ref-fu-2025]{Fu et al. 2025}`{=latex}`<a href="#ref-fu-2025">Fu et al. 2025</a>`{=html}). SLI does not undergo diapause and therefore cannot survive winter conditions in areas north of approximately 30°N in China, where it instead establishes seasonal migratory populations (`\hyperref[ref-fand-2015]{Fand et al. 2015}`{=latex}`<a href="#ref-fand-2015">Fand et al. 2015</a>`{=html}, `\hyperref[ref-fu-2015]{Fu et al. 2015}`{=latex}`<a href="#ref-fu-2015">Fu et al. 2015</a>`{=html}, `\hyperref[ref-bragard-2019]{Bragard et al. 2019}`{=latex}`<a href="#ref-bragard-2019">Bragard et al. 2019</a>`{=html}, `\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}). SLI completes 3-12 generations in tropical regions versus three generations in colder parts of its distribution, including northern China (`\hyperref[ref-eppo-2023]{EPPO 2023}`{=latex}`<a href="#ref-eppo-2023">EPPO 2023</a>`{=html}). Consistent with its high reproductive potential under warm conditions, a DDRP model predicted one to ten possible generations annually in the conterminous United States, with four to six generations predicted across much of the Southeast and California (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). SLI may also respond to changing temperatures through shifts in its geographic distribution and population growth; while not widely observed in this study, increases to heat stress could reduce suitability in some areas if temperatures exceed optimal conditions for development (`\hyperref[ref-fand-2015]{Fand et al. 2015}`{=latex}`<a href="#ref-fand-2015">Fand et al. 2015</a>`{=html}, `\hyperref[ref-fu-2025]{Fu et al. 2025}`{=latex}`<a href="#ref-fu-2025">Fu et al. 2025</a>`{=html}).
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
@@ -274,12 +275,12 @@ Bragard, C., K. Dehnen-Schmutz, F. Di Serio, P. Gonthier, M. A. Jacques, J. A. J
 <span id="ref-coop-2018"></span>
 \phantomsection\label{ref-coop-2018}
 
-Coop, K. 2018. IPPC Model Analysis Summary: Cotton or common cutworm (*Spodoptera litura*) Phenology (degree-day) Model. Developed for Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ) – Cooperative Agricultural Pest Survey (CAPS). Vs. 1.0 (9/25/2017). Online at: <https://uspest.org/wea/Spodoptera_litura_model.pdf> (accessed 12 November 2025).
+Coop, K. 2018. IPPC Model Analysis Summary: Cotton or Common Cutworm (*Spodoptera litura*) Phenology (Degree-Day) Model. Developed for Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ) – Cooperative Agricultural Pest Survey (CAPS). Vs. 1.0 (9/25/2017). Available online: <https://uspest.org/wea/Spodoptera_litura_model.pdf> (accessed 12 November 2025).
 
 <span id="ref-eppo-2023"></span>
 \phantomsection\label{ref-eppo-2023}
 
-EPPO. 2023. *Spodoptera litura*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int/> (accessed 8 December 2025).
+EPPO. 2023. *Spodoptera litura*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 8 December 2025).
 
 <span id="ref-fand-2015"></span>
 \phantomsection\label{ref-fand-2015}
@@ -319,7 +320,7 @@ Prasad, Y. G., M. Gayathri, M. Prabhakar, P. Jeyakumar, S. Vennila, A. V. M. Sub
 <span id="ref-sullivan-2007"></span>
 \phantomsection\label{ref-sullivan-2007}
 
-Sullivan, M. 2007. CPHST Pest Datasheet for *Spodoptera litura*. USDA-APHIS-PPQ-CPHST (updated April 2014). Available at: https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Spodoptera-litura_CPHST-Datasheet_2014.pdf (accessed 3 April 2026).
+Sullivan, M. 2007. CPHST Pest Datasheet for *Spodoptera litura*. USDA-APHIS-PPQ-CPHST (updated July 2016). Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Spodoptera-litura_CPHST-Datasheet_2014.pdf> (accessed 3 April 2026).
 
 <span id="ref-tu-2010"></span>
 \phantomsection\label{ref-tu-2010}
@@ -329,7 +330,7 @@ Tu, Y. G., K. M. Wu, F. Sen Xue, and Y. H. Lu. 2010. Laboratory evaluation of fl
 <span id="ref-venette-2003"></span>
 \phantomsection\label{ref-venette-2003}
 
-Venette, R. C., Davis, E. E., Zaspel, J., H., Heisler, and M. Larson. 2003. Mini risk assessment: rice cutworm, *Spodoptera litura* Fabricius [Lepidoptera: Noctuidae]. Department of Entomology, University of Minnesota, St. Paul, MN.
+Venette, R. C., Davis, E. E., Zaspel, J., H., Heisler, and M. Larson. 2003. Mini risk assessment: Rice cutworm, *Spodoptera litura* Fabricius [Lepidoptera: Noctuidae]. Department of Entomology, University of Minnesota, St. Paul, MN.
 
 <span id="ref-wan-2008"></span>
 \phantomsection\label{ref-wan-2008}
