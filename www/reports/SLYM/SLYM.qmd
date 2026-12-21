@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for ASRB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. In contrast to observations from the full time period, an earlier trend in phenology was observed in the southeastern, northeastern, and Pacific Northwest regions, while later trends were more spatially expansive across the Midwest, Southwest, and at higher elevations (@fig-slym-emergence-recent, @fig-slym-egg-hatch-recent). Statistically significant trends were limited to higher elevations in the West, the Midwest, and the Eastern Seaboard. Predicted adult emergence and egg hatch shifted earlier by approximately 0.01–1.1 days per year. Only a few isolated areas exhibited significant trends towards later phenology. 
+Trends in predictions of first adult emergence and egg hatch for ASRB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. In contrast to observations from the full time period, an earlier trend in phenology was observed in the southeastern, northeastern, and Pacific Northwest regions, while later trends were more spatially expansive across the Midwest, Southwest, and at higher elevations (@fig-slym-emergence-recent, @fig-slym-egg-hatch-recent). Statistically significant trends (P < 0.1) were limited to higher elevations in the West, the Midwest, and the Eastern Seaboard. Predicted adult emergence and egg hatch shifted earlier by approximately 0.01–1.1 days per year. Only a few isolated areas exhibited significant trends towards later phenology. 
 
 ```{r}
 #| echo: false
@@ -271,7 +271,7 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 <span id="ref-barker-coop-2020"></span>
 \phantomsection\label{ref-barker-coop-2020}
 
-Barker, B. S., and L. Coop. 2020. Silver Y moth, *Autographa gamma*. Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (7/15/2020). Available online: <https://uspest.org/CAPS/Autographa_gamma_white_paper.pdf> (accessed 8 December 2025).
+Barker, B. S., and L. Coop. 2020. Silver Y Moth, *Autographa gamma*. Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (7/15/2020). Available online: <https://uspest.org/CAPS/Autographa_gamma_white_paper.pdf> (accessed 8 December 2025).
 
 <span id="ref-becher-revadi-2020"></span>
 \phantomsection\label{ref-becher-revadi-2020}
@@ -296,7 +296,7 @@ Chapman, J. W., D. R. Reynolds, and K. Wilson. 2015. Long-range seasonal migrati
 <span id="ref-caps-2026"></span>
 \phantomsection\label{ref-caps-2026}
 
-Cooperative Agricultural Pest Survey (CAPS). 2026. Approved Methods for Pest Surveillance (AMPS): Silver Y moth, *Autographa gamma*. Effective 16 March 2026. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/2133> (accessed 12 November 2026).
+Cooperative Agricultural Pest Survey (CAPS). 2026. Approved Methods for Pest Surveillance (AMPS): Silver Y Moth, *Autographa gamma*. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/2133> (accessed 12 November 2026).
 
 <span id="ref-ellis-2016"></span>
 \phantomsection\label{ref-ellis-2016}
@@ -306,7 +306,7 @@ Ellis, W. N. 2016. What is going on with the silver Y, *Autographa gamma*? Entom
 <span id="ref-eppo-2019"></span>
 \phantomsection\label{ref-eppo-2019}
 
-EPPO. 2019. *Autographa gamma*. EPPO datasheets on pests recommended for regulation. Available online: <https://gd.eppo.int/> (accessed 8 December 2025).
+EPPO. 2019. *Autographa gamma*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 8 December 2025).
 
 <span id="ref-honek-2002"></span>
 \phantomsection\label{ref-honek-2002}
@@ -341,7 +341,7 @@ Venette, R. C., E. E. Davis, H. Heisler, and M. Larson. 2003. Mini risk assessme
 <span id="ref-ppq-2025"></span>
 \phantomsection\label{ref-ppq-2025}
 
-USDA-APHIS-PPQ. 2025. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Autographa gamma* (Noctuidae): Silver Y Moth. United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine (PPQ), Raleigh, NC. Online at: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/12/Autographa-gamma-CAPS-Datasheet.pdf> (accessed 16 September 2026).
+USDA-APHIS-PPQ. 2025. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Autographa gamma* (Noctuidae): Silver Y Moth. United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Raleigh, NC. Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/12/Autographa-gamma-CAPS-Datasheet.pdf> (accessed 16 September 2026).
 
 \par
 \endgroup

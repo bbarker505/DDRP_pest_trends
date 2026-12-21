@@ -132,7 +132,7 @@ format:
 
 ## **16A. Introduction** {.unlisted}
 
-The small tomato borer (STB), *Neoleucinodes elegantalis* (Guenée) (Lepidoptera: Pyralidae), is an oligophagous pest of Solanum species, including tomato, eggplant, red and green pepper, lulo (naranjilla), and wild Solanum spp. (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}, `\hyperref[ref-oepp-eppo-2015]{OEPP/EPPO 2015}`{=latex}`<a href="#ref-oepp-eppo-2015">OEPP/EPPO 2015</a>`{=html}). Native to South America, it has expanded its range into Mexico, Central America, and the Caribbean (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}, `\hyperref[ref-oepp-eppo-2015]{OEPP/EPPO 2015}`{=latex}`<a href="#ref-oepp-eppo-2015">OEPP/EPPO 2015</a>`{=html}, `\hyperref[ref-diaz-montilla-2013]{Díaz-Montilla 2013a}`{=latex}`<a href="#ref-diaz-montilla-2013">Díaz-Montilla 2013a</a>`{=html}). The species occupies a wide range of climatic conditions in South America, although its distribution varies depending on host plant availability and altitude (Díaz Montilla 2013b). Larvae develop through five instars, with the third through fifth instars responsible for the majority of fruit damage, and development rates that may vary by host plant (`\hyperref[ref-serrano-plaza-1992]{Serrano Plaza et al. 1992}`{=latex}`<a href="#ref-serrano-plaza-1992">Serrano Plaza et al. 1992</a>`{=html}, `\hyperref[ref-diaz-montilla-2013]{Díaz-Montilla 2013a}`{=latex}`<a href="#ref-diaz-montilla-2013">Díaz-Montilla 2013a</a>`{=html}). Infestations can result in severe economic losses, with reported yield reductions in South American tomato crops ranging from 45% to 90% (`\hyperref[ref-diaz-montilla-2024]{Díaz Montilla and Kondo 2024}`{=latex}`<a href="#ref-diaz-montilla-2024">Díaz Montilla and Kondo 2024</a>`{=html}). If introduced to the United States, regions with high levels of tomato and pepper production would be particularly vulnerable (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}, `\hyperref[ref-usda-aphis-ppq-2024]{USDA-APHIS-PPQ 2024}`{=latex}`<a href="#ref-usda-aphis-ppq-2024">USDA-APHIS-PPQ 2024</a>`{=html}). In addition, STB poses a significant barrier to the export of solanaceous crops from South America to the United States and the European Union (`\hyperref[ref-diaz-montilla-2013]{Díaz-Montilla 2013a}`{=latex}`<a href="#ref-diaz-montilla-2013">Díaz-Montilla 2013a</a>`{=html}, `\hyperref[ref-diaz-montilla-2013-2]{Díaz-Montilla 2013b}`{=latex}`<a href="#ref-diaz-montilla-2013-2">Díaz-Montilla 2013b</a>`{=html}). The pest has been intercepted hundreds of times at United States ports of entry, with most interceptions originating from Brazil (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}).
+The small tomato borer (STB), *Neoleucinodes elegantalis* (Guenée) (Lepidoptera: Pyralidae), is an oligophagous pest of *Solanum* species, including tomato, eggplant, red and green pepper, lulo (naranjilla), and wild *Solanum* spp. (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}, `\hyperref[ref-oepp-eppo-2015]{OEPP/EPPO 2015}`{=latex}`<a href="#ref-oepp-eppo-2015">OEPP/EPPO 2015</a>`{=html}). Native to South America, it has expanded its range into Mexico, Central America, and the Caribbean (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}, `\hyperref[ref-oepp-eppo-2015]{OEPP/EPPO 2015}`{=latex}`<a href="#ref-oepp-eppo-2015">OEPP/EPPO 2015</a>`{=html}, `\hyperref[ref-diaz-montilla-2013]{Díaz-Montilla 2013a}`{=latex}`<a href="#ref-diaz-montilla-2013">Díaz-Montilla 2013a</a>`{=html}). The species occupies a wide range of climatic conditions in South America, although its distribution varies depending on host plant availability and altitude (`\hyperref[ref-diaz-montilla-2013b]{Díaz Montilla 2013b}`{=latex}`<a href="#ref-diaz-montilla-2013b">Díaz Montilla 2013b</a>`{=html}). Larvae develop through five instars, with the third through fifth instars responsible for the majority of fruit damage, and development rates that may vary by host plant (`\hyperref[ref-serrano-plaza-1992]{Serrano Plaza et al. 1992}`{=latex}`<a href="#ref-serrano-plaza-1992">Serrano Plaza et al. 1992</a>`{=html}, `\hyperref[ref-diaz-montilla-2013]{Díaz-Montilla 2013a}`{=latex}`<a href="#ref-diaz-montilla-2013">Díaz-Montilla 2013a</a>`{=html}). Infestations can result in severe economic losses, with reported yield reductions in South American tomato crops ranging from 45% to 90% (`\hyperref[ref-diaz-montilla-2024]{Díaz Montilla and Kondo 2024}`{=latex}`<a href="#ref-diaz-montilla-2024">Díaz Montilla and Kondo 2024</a>`{=html}). If introduced to the United States, regions with high levels of tomato and pepper production would be particularly vulnerable (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}, `\hyperref[ref-usda-aphis-ppq-2024]{USDA-APHIS-PPQ 2024}`{=latex}`<a href="#ref-usda-aphis-ppq-2024">USDA-APHIS-PPQ 2024</a>`{=html}). In addition, STB poses a significant barrier to the export of solanaceous crops from South America to the United States and the European Union (`\hyperref[ref-diaz-montilla-2013]{Díaz-Montilla 2013a}`{=latex}`<a href="#ref-diaz-montilla-2013">Díaz-Montilla 2013a</a>`{=html}, `\hyperref[ref-diaz-montilla-2013-2]{Díaz-Montilla 2013b}`{=latex}`<a href="#ref-diaz-montilla-2013-2">Díaz-Montilla 2013b</a>`{=html}). The pest has been intercepted hundreds of times at United States ports of entry, with most interceptions originating from Brazil (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}).
 
 A model for STB developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The full set of model parameters for STB, including developmental temperature thresholds, degree-day requirements for individual life stages, and climate stress thresholds and limits, are available at USPest.org (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}).
 
@@ -142,7 +142,7 @@ A model for STB developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for STB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-stb-emergence, @fig-stb-egg-hatch). Statistically significant (P < 0.1) earlier phenology was predicted across parts of the East, Southwest, California, and the Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.7 days per year. Trends toward later phenology occurred in a some isolated areas of the Great Plains, Intermountain West, and Pacific Northwest but most were not statistically significant.
+Trends in predicted first adult emergence and egg hatch for STB over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-stb-emergence, @fig-stb-egg-hatch). Statistically significant (P < 0.1) earlier phenology was predicted across parts of the East, Southwest, California, and the Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.7 days per year. Trends toward later phenology occurred in some isolated areas of the Great Plains, Intermountain West, and Pacific Northwest, but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for STB over the recent 24-year period (2001–2025) were mostly inconsistent with those observed over the 1981–2025 period. More here. Significantly later phenology was predicted across portions of the Lower Great Plains and isolated areas throughout the West (@fig-stb-emergence-recent, @fig-stb-egg-hatch-recent). Significant changes were relatively localized, particularly in the central and eastern United States.
+Trends in predictions of first adult emergence and egg hatch for STB over the recent 24-year period (2001–2025) were mostly inconsistent with those observed over the 1981–2025 period (@fig-stb-emergence-recent, @fig-stb-egg-hatch-recent). While some areas of the Southeast and the Great Lakes and Intermountain regions demonstrated earlier trends, trends of up to 1.5 days later appeared over the rest of CONUS. Significantly later phenology was predicted across localized portions of the lower Great Plains and isolated areas throughout the West. Significant later changes were limited to small pockets in the East and California. 
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for STB decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West (@fig-stb-cold-stress). Predicted heat stress significantly increased throughout parts of the Southwest, California, and Pacific Northwest (@fig-stb-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for STB increased across a band at *ca*. X-X N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. 
+Over the entire 44-year period (1981–2025), predicted cold stress for STB decreased across much of the CONUS, with significant decreases especially evident evident in the Great Lakes region, the Midwest, the Northeast, and the Intermountain West (@fig-stb-cold-stress). Predicted heat stress increased throughout the Southwest, California, and Pacific Northwest; significant increases were more spatially limited in the same regions (@fig-stb-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for STB increased across a band at *ca.* 35&ndash;40&deg; N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. Observed significant changes to climatic suitability followed the same pattern.
 
 ```{r}
 #| echo: false
@@ -219,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for STB over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-stb-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-stb-heat-stress-recent). Only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025 exhibited significant trends over 2001–2025 (@fig-stb-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for STB over 1981–2025 no longer showed significant trends during the recent period, despite the majority of CONUS experiencing decreasing cold stress. These significant areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-stb-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-stb-heat-stress-recent). While changes to climatic suitability roughly matched that of the full period, only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025 exhibited significant trends over 2001–2025 (@fig-stb-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -252,9 +252,11 @@ knitr::include_graphics("figure10.png")
 
 The STB results show a clear difference between the long-term and recent phenological patterns. Earlier emergence and egg hatch were common over 1981–2025, whereas later events became more prominent in the recent period across portions of the northern and central United States. This contrast suggests that recent regional climate variability has substantially influenced the short-term phenological signal and should be considered when interpreting current management timing.
 
-The increase in predicted suitability across northern and central regions over the full period coincided with declining cold stress, suggesting that warming has reduced a temperature-related limitation in those areas. The recent increase in cold stress and corresponding reduction in suitability changes indicate that this long-term expansion signal is less evident during 2001–2025.
+The increase in predicted suitability across the Southeast and central regions over the full period coincided with declining cold stress, suggesting that warming has reduced a temperature-related limitation in those areas. The recent increase in cold stress and corresponding reduction in suitability changes indicate that this long-term expansion signal is less evident during 2001–2025.
 
 Potentially suitable environmental conditions for STB occur in western portions of the Pacific states, the Southeast, and parts of the southern Northeast, although colder conditions limit suitability across much of the northern United States (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). In its native range, increases in temperature and precipitation appear to favor STB populations, while arid conditions can limit its distribution, suggesting that moisture availability may influence STB distribution and climatic suitability in the contiguous United States (CONUS; `\hyperref[ref-silva-2020]{Silva et al. 2020}`{=latex}`<a href="#ref-silva-2020">Silva et al. 2020</a>`{=html}, `\hyperref[ref-da-silva-2018]{da Silva et al. 2018}`{=latex}`<a href="#ref-da-silva-2018">da Silva et al. 2018</a>`{=html}). Annual voltinism also varies substantially with climate, with models predicting 2–11 generations per year in Colombia and 5–10 generations in Brazil (`\hyperref[ref-moraes-foerster-2015]{de Moraes and Foerster 2015}`{=latex}`<a href="#ref-moraes-foerster-2015">de Moraes and Foerster 2015</a>`{=html}, `\hyperref[ref-santos-2021]{dos Santos and Marchioro 2021}`{=latex}`<a href="#ref-santos-2021">dos Santos and Marchioro 2021</a>`{=html}). STB does not appear to have a diapause or distinct overwintering stage and can produce continuous, overlapping generations, with voltinism generally increasing toward warmer, lower-latitude regions (`\hyperref[ref-serrano-plaza-1992]{Serrano Plaza et al. 1992}`{=latex}`<a href="#ref-serrano-plaza-1992">Serrano Plaza et al. 1992</a>`{=html}, `\hyperref[ref-moraes-foerster-2015]{Moraes and Foerster 2015}`{=latex}`<a href="#ref-moraes-foerster-2015">Moraes and Foerster 2015</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). In CONUS, annual voltinism is predicted to range from one to two generations in colder parts of the Pacific Northwest to seven to nine generations in coastal areas of the Southeast, with three to six generations across much of the remainder of the CONUS (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}).
+
+Areas with high production of solanaceous species that overlap with suitable regions for STB include the Southeast and Eastern seaboard states. Tomato fields are the focus of surveys, as well as commercial fields close to packing houses of host storage facilities, and processors and vendors with hosts on site are prime concerns (`\hyperref[ref-caps-2013]{CAPS 2013}`{=latex}`<a href="#ref-caps-2013">CAPS 2013</a>`{=html}). Florida, California, and Georgia are considered at highest risk due to being major producers of tomato, pepper, and eggplant; additionally, Tennessee, New Jersey, the Carolinas, Virginia, and Alabama are tomato producers with suitable climates for STB (`\hyperref[ref-usda-aphis-ppq-2024]{USDA-APHIS-PPQ 2024}`{=latex}`<a href="#ref-usda-aphis-ppq-2024">USDA-APHIS-PPQ 2024</a>`{=html}). As of 2012, STB had been intercepted more than 1,150 times at U.S. ports, almost entirely on host fruit, with most interceptions originating from Brazil (610), Venezuela (157), Ecuador, (102), and Peru (59) (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}).
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
@@ -271,13 +273,18 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 
 Barker, B. S., L. Coop, T. Wepprich, F. Grevstad, and G. Cook. 2020. DDRP: Real-time phenology and climatic suitability modeling of invasive insects. PLoS ONE 15:e2557.
 
+<span id="ref-caps-2013"></span>
+\phantomsection\label{ref-caps-2013}
+
+Cooperative Agricultural Pest Survey (CAPS). 2013. Approved Methods for Pest Surveillance (AMPS): Tomato Fruit Borer, *Neoleucinodes elegantalis*. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/1389> (accessed 12 November 2026).
+
 <span id="ref-diaz-montilla-2013"></span>
 \phantomsection\label{ref-diaz-montilla-2013}
 
 Diaz Montilla, A. E., M. A. Solis, and T. Kondo. 2013. The Tomato Fruit Borer, *Neoleucinodes elegantalis* (Guenée) (Lepidoptera: Crambidae), an Insect Pest of Neotropical Solanaceous Fruits. Pages 137–159 *in* J. Peña, editor. Potential Invasive Pests of Agricultural Crops. CAB International, Boston.
 
-<span id="ref-diaz-montilla-2013-2"></span>
-\phantomsection\label{ref-diaz-montilla-2013-2}
+<span id="ref-diaz-montilla-2013b"></span>
+\phantomsection\label{ref-diaz-montilla-2013b}
 
 Díaz Montilla, A. E., H. G. Suárez-Baron, G. Gallego-Sánchez, C. I. Saldamando-Benjumea, and J. Tohme. 2013. Geographic differentiation of Colombian *Neoleucinodes elegantalis* (Lepidoptera: Crambidae) haplotypes: Evidence for solanaceae host plant association and Holdridge life zones for genetic differentiation. Annals of the Entomological Society of America 106:586–597.
 
@@ -289,7 +296,7 @@ Díaz Montilla AE, Kondo T. 2024. Biological control of *Neoleucinodes elegantal
 <span id="ref-molet-2012"></span>
 \phantomsection\label{ref-molet-2012}
 
-Molet, T. 2012. CPHST Pest Datasheet for *Neoleucinodes elegantalis*. USDA-APHISPPQ-CPHST. Revised February 2013. Online at: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Neoleucinodes-elegantalis_Molet_2012.pdf> (accessed 3 April 2026).
+Molet, T. 2012. CPHST Pest Datasheet for *Neoleucinodes elegantalis*. USDA-APHISPPQ-CPHST. Revised February 2013. Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Neoleucinodes-elegantalis_Molet_2012.pdf> (accessed 3 April 2026).
 
 <span id="ref-moraes-foerster-2015"></span>
 \phantomsection\label{ref-moraes-foerster-2015}
@@ -300,16 +307,6 @@ Moraes, C. P., and L. A. Foerster. 2015. Thermal requirements, fertility, and nu
 \phantomsection\label{ref-oepp-eppo-2015}
 
 OEPP/EPPO. 2015. *Neoleucinodes elegantalis*. EPPO Bulletin 45:9–13.
-
-<span id="ref-usda-aphis-ppq-2024"></span>
-\phantomsection\label{ref-usda-aphis-ppq-2024}
-
-USDA-APHIS-PPQ. 2024. Cooperative Agricultural Pest Survey (CAPS) pest datasheet for *Neoleucinodes elegantalis* Guenée (Crambidae): Tomato fruit borer. Raleigh, NC.
-
-<span id="ref-diaz-montilla-kondo-2024"></span>
-\phantomsection\label{ref-diaz-montilla-kondo-2024}
-
-Díaz Montilla, A. E., and T. Kondo. 2024. Biological control of *Neoleucinodes elegantalis* (Guenée) (Lepidoptera: Crambidae): A comprehensive review of IPM strategies for Andean solanaceous crops. Biological Control 199:105654.
 
 <span id="ref-santos-2021"></span>
 \phantomsection\label{ref-santos-2021}
@@ -330,6 +327,11 @@ Silva, M., R. S. Silva, P. C. Gontijo, J. F. Rosado, L. Bacci, J. C. Martins, an
 \phantomsection\label{ref-da-silva-2018}
 
 da Silva, R. S., L. Kumar, F. Shabani, A. V. Ribeiro, and M. C. Picanço. 2018. Dry stress decreases areas suitable for *Neoleucinodes elegantalis* (Lepidoptera: Crambidae) and affects its survival under climate predictions in South America. Ecological Informatics 46:103–113.
+
+<span id="ref-usda-aphis-ppq-2024"></span>
+\phantomsection\label{ref-usda-aphis-ppq-2024}
+
+USDA-APHIS-PPQ. 2024. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Neoleucinodes elegantalis* Guenée (Crambidae): Tomato Fruit Borer. United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Raleigh, NC.
 
 \par
 \endgroup

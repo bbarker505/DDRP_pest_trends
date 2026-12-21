@@ -142,7 +142,7 @@ A model for LBAM developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for LBAM over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-lbam-emergence, @fig-lbam-egg-hatch). Statistically significant trends occurred primarily in portions of the East and Southwest and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West but most were not statistically significant.
+Trends in predicted first adult emergence and egg hatch for LBAM over the 44-year period (1981–2025) were predominantly negative in all of the CONUS excepting the Northern Interior, indicating that both phenological events shifted earlier over time (@fig-lbam-emergence, @fig-lbam-egg-hatch). Statistically significant (P < 0.1) trends occurred primarily in portions of the East, Southwest, California, and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes and the West Coast. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West, but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for LBAM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across parts of the Intermountain West and earlier events in scattered areas of CONUS, primarily in the Northeast and Southeast (@fig-lbam-emergence-recent, @fig-lbam-egg-hatch-recent).
+Trends in predictions of first adult emergence and egg hatch for LBAM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across parts of the Intermountain West and significantly earlier events in scattered areas of CONUS, primarily in the Northeast and Southeast (@fig-lbam-emergence-recent, @fig-lbam-egg-hatch-recent).
 
 ```{r}
 #| echo: false
@@ -188,8 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for LBAM decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West (@fig-lbam-cold-stress). Predicted heat stress significantly increased throughout parts of the Southwest, California, and Pacific Northwest (@fig-lbam-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for LBAM increased across a band at *ca*. X-X N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. 
-
+Over the entire 44-year period (1981–2025), predicted cold stress for LBAM decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain and Great Lakes regions (@fig-lbam-cold-stress). Heat stress continued to increase broadly across most of the CONUS excepting the Great Plains, though significant increases were limited mainly to western regions of the Southwest, California, and Pacific Northwest and some scattered portions of the Northeast and Florida (@fig-lbam-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for LBAM increased across a band at *ca*. 40&deg; in the Midwest, Texas, and the West coast owing to decreasing cold stress. Significant increases in suitability followed the same pattern though were slightly spatially limited.
 
 ```{r}
 #| echo: false
@@ -220,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for LBAM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-lbam-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-lbam-heat-stress-recent). Only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025 exhibited significant trends over 2001–2025 (@fig-lbam-suitability-recent).
+Though cold stress still decreased for the more recent period over most of CONUS, many areas that exhibited significant decreases in cold stress for LBAM over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain region (@fig-lbam-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Increases to heat stress covered most of CONUS; areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-lbam-heat-stress-recent). Increases to climate suitability followed the same pattern as the full 44-year time period, though significant changes were even more spatially restricted compared to the full time period (1981-2025) (@fig-lbam-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -251,11 +250,11 @@ knitr::include_graphics("figure10.png")
 
 ## **9C. Discussion** {.unlisted}
 
-The LBAM maps show broad changes in predicted phenology over the full period, with many regions experiencing earlier adult emergence and egg hatch. Because LBAM is a multivoltine pest whose development is strongly temperature dependent, earlier seasonal activity could increase the period during which populations can develop and reproduce in environmentally suitable areas. The recent-period maps show that these long-term patterns are not uniform through time, emphasizing the importance of considering both long-term trends and recent climate variability.
-
-The combination of decreasing cold stress and increasing heat stress produced relatively broad changes in predicted climatic suitability over the full period. In northern regions, declining cold stress may reduce a major climatic constraint, whereas increasing heat stress in the warmest regions could offset potential suitability gains. The more limited recent-period suitability changes suggest that establishment potential has been comparatively stable in many regions during the shorter period.
+The LBAM maps show broad changes in predicted phenology over the full period, with many regions experiencing earlier adult emergence and egg hatch. Because LBAM is a multivoltine pest whose development is strongly temperature dependent, earlier seasonal activity could increase the period during which populations can develop and reproduce in environmentally suitable areas. The recent-period maps show that these long-term patterns are not uniform through time, emphasizing the importance of considering both long-term trends and recent climate variability. The combination of decreasing cold stress and increasing heat stress produced relatively broad changes in predicted climatic suitability over the full period. In northern regions, declining cold stress may reduce a major climatic constraint, whereas increasing heat stress in the warmest regions could offset potential suitability gains. The more limited recent-period suitability changes suggest that establishment potential has been comparatively stable in many regions during the shorter period.
 
 Previous modeling studies indicated suitable environmental conditions for LBAM across much of the Southeast and along the Pacific coast (`\hyperref[ref-lozier-mills-2011]{Lozier \& Mills 2011}`{=latex}`<a href="#ref-lozier-mills-2011">Lozier &amp; Mills 2011</a>`{=html}, `\hyperref[ref-he-2012]{He et al. 2012}`{=latex}`<a href="#ref-he-2012">He et al. 2012</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Because LBAM does not undergo winter diapause, its distribution and population persistence are likely constrained in colder regions by minimum winter temperatures (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}). Cold tolerance varies among larval instars, with reported lower lethal temperatures ranging from –10.5 °C to –0.9 °C (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}), and associations with certain host plants may further increase larval cold tolerance and overwintering survival (`\hyperref[ref-morey-2016]{Morey et al. 2016}`{=latex}`<a href="#ref-morey-2016">Morey et al. 2016</a>`{=html}). In warmer regions, the absence of diapause or other strong seasonal synchronizing cues, such as photoperiod or temperature, allows LBAM to maintain overlapping generations throughout the year (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}). Consistent with this life-history strategy, the DDRP model predicted as many as nine generations per year in portions of the contiguous United States in 2018, although field observations in California reported an average of 3.27 generations in San Francisco and 4.58 generations in Santa Cruz (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Beyond temperature, population growth may also be influenced by rainfall and relative humidity, with higher growth rates reported under cooler temperatures and moderate moisture conditions (`\hyperref[ref-danthanarayana-1995]{Danthanarayana 1995}`{=latex}`<a href="#ref-danthanarayana-1995">Danthanarayana 1995</a>`{=html}). Together, these findings indicate that LBAM risk is influenced by multiple interacting environmental factors, including winter temperature, temperature during the growing season, and moisture conditions.
+
+Due to the polyphagy of LBAM, it is unlikely to be spatially limited by host plants, though economic damage will likely occur to nursery stock; stone, pome, and citrus fruit orchards; and viticulture operations (`\hyperref[ref-sullivan-2007]{Sullivan 2007}`{=latex}`<a href="#ref-sullivan-2007">Sullivan 2007</a>`{=html}). However, LBAM is no longer a federal survey target and has been reclassified as a non-quarantine pest; restrictions on the movement of host material were lifted, effective 17 December 2021 (`\hyperref[ref-usda-aphis-2021]{USDA-APHIS 2021}`{=latex}`<a href="#ref-usda-aphis-2021">USDA-APHIS 2021</a>`{=html}). Surveys were recommended in areas with host material, including nurseries, orchards, and vineyards. LBAM was historically intercepted at U.S. ports on *Vaccinium*, *Prunus*, *Malus*, and *Fragaria* material originating from New Zealand and Australia (`\hyperref[ref-sullivan-2007]{Sullivan 2007}`{=latex}`<a href="#ref-sullivan-2007">Sullivan 2007</a>`{=html}). As observed in this study, widespread increases to climatic suitability in the Midwest states, the Pacific Northwest, and California may warrant increased surveillance to help detect potential introductions into areas with suitable host crops.
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. For example, increases in predicted cold stress in parts of the north-central United States may reflect this region's departure from the broader warming pattern during the more recent period, with some areas experiencing cooler conditions relative to the preceding years (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}).
 
@@ -300,7 +299,7 @@ Danthanarayana, W., H. Gu, and S. Ashley. 1995. Population growth potential of *
 <span id="ref-eppo-2024"></span>
 \phantomsection\label{ref-eppo-2024}
 
-EPPO. 2024. *Epiphyas postvittana*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int> (accessed 5 June 2025).
+EPPO. 2024. *Epiphyas postvittana*. EPPO Datasheets on Pests Recommended for Regulation. Online at: <https://gd.eppo.int> (accessed 5 June 2025).
 
 <span id="ref-he-2012"></span>
 \phantomsection\label{ref-he-2012}
@@ -326,6 +325,16 @@ National Centers for Environmental Information (NCEI). 2021. U.S. Climate Normal
 \phantomsection\label{ref-suckling-brockerhoff-2010}
 
 Suckling, D. M., and E. G. Brockerhoff. 2010. Invasion biology, ecology, and management of the light brown apple moth (Tortricidae). Annual Review of Entomology 55:285–306.
+
+<span id="ref-sullivan-2007"></span>
+\phantomsection\label{ref-sullivan-2007}
+
+Sullivan, M. 2007. CPHST Pest Datasheet for *Epiphyas postvittana*. USDA-APHIS-PPQ-CPHST (updated November 2014). Available online: <https://download.ceris.purdue.edu/file/3067> (accessed 11 June 2025).
+
+<span id="ref-usda-aphis-2021"></span>
+\phantomsection\label{ref-usda-aphis-2021}
+
+USDA-APHIS. 2021. APHIS Removes the Federal Domestic Quarantine for Light Brown Apple Moth (*Epiphyas postvittana*) and Interstate Movement Restrictions. Federal Order DA-2021-29, 3 December 2021. U.S. Department of Agriculture, Animal and Plant Health Inspection Service. Available online: <https://www.aphis.usda.gov/media/document/6678/file> (accessed 12 November 2026).
 
 <span id="ref-zimmerman-1978"></span>
 \phantomsection\label{ref-zimmerman-1978}

@@ -132,10 +132,9 @@ format:
 
 ## **11A. Introduction** {.unlisted}
 
-The Old World bollworm (OWBW), *Helicoverpa armigera* (Hübner) (Lepidoptera: Noctuidae), is a highly polyphagous pest that feeds on agricultural crops from 68 plant families, including chickpea, corn, cotton, tobacco, tomato, potato, and soybean (`\hyperref[ref-cunningham-zalucki-2014]{Cunningham and Zalucki 2014}`{=latex}`<a href="#ref-cunningham-zalucki-2014">Cunningham and Zalucki 2014</a>`{=html}, `\hyperref[ref-eppo-2020]{EPPO 2020}`{=latex}`<a href="#ref-eppo-2020">EPPO 2020</a>`{=html}). Larvae are the primary damaging life stage of OWBW, as feeding by larvae directly damages vegetative and reproductive plant tissues and can cause substantial yield loss (`\hyperref[ref-rogers-brier-2010]{Rogers and Brier 2010}`{=latex}`<a href="#ref-rogers-brier-2010">Rogers and Brier 2010</a>`{=html}, `\hyperref[ref-cameron-2001]{Cameron et al. 2001}`{=latex}`<a href="#ref-cameron-2001">Cameron et al. 2001</a>`{=html}). It is widely distributed across much of Europe, Asia, Africa, and Australasia, and began expanding into Central and South America in 2013 (`\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}). In 2015, several specimens were detected in Florida, although populations did not become established (`\hyperref[ref-florida-2015]{Florida Department of Agriculture and Consumer Services 2015}`{=latex}`<a href="#ref-florida-2015">Florida Department of Agriculture and Consumer Services 2015</a>`{=html}). The species is capable of long-distance migration, traveling up to 2,000 km when assisted by favorable winds (`\hyperref[ref-widmer-schofield-1983]{Widmer and Schofield 1983}`{=latex}`<a href="#ref-widmer-schofield-1983">Widmer and Schofield 1983</a>`{=html}). It has also developed resistance to multiple insecticides and some transgenic crops (`\hyperref[ref-efsa-2014]{EFSA 2014}`{=latex}`<a href="#ref-efsa-2014">EFSA 2014</a>`{=html}). If established in the United States, OWBW could place crops valued at an estimated $78 billion annually at risk of damage (`\hyperref[ref-kriticos-2015]{Kriticos et al. 2015}`{=latex}`<a href="#ref-kriticos-2015">Kriticos et al. 2015</a>`{=html}).
+The Old World bollworm (OWBW), *Helicoverpa armigera* (Hübner) (Lepidoptera: Noctuidae), is a highly polyphagous pest that feeds on agricultural crops from 68 plant families, including chickpea, corn, cotton, tobacco, tomato, potato, and soybean (`\hyperref[ref-cunningham-zalucki-2014]{Cunningham and Zalucki 2014}`{=latex}`<a href="#ref-cunningham-zalucki-2014">Cunningham and Zalucki 2014</a>`{=html}, `\hyperref[ref-eppo-2020]{EPPO 2020}`{=latex}`<a href="#ref-eppo-2020">EPPO 2020</a>`{=html}). Larvae are the primary damaging life stage of OWBW, as feeding by larvae directly damages vegetative and reproductive plant tissues and can cause substantial yield loss (`\hyperref[ref-rogers-brier-2010]{Rogers and Brier 2010}`{=latex}`<a href="#ref-rogers-brier-2010">Rogers and Brier 2010</a>`{=html}, `\hyperref[ref-cameron-2001]{Cameron et al. 2001}`{=latex}`<a href="#ref-cameron-2001">Cameron et al. 2001</a>`{=html}). It is widely distributed across much of Europe, Asia, Africa, and Australasia and began expanding into Central and South America in 2013 (`\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}). In 2015, several specimens were detected in Florida, although populations did not become established (`\hyperref[ref-hayden-brambila-2015]{Hayden and Brambila 2015}`{=latex}`<a href="#ref-hayden-brambila-2015">Hayden and Brambila 2015</a>`{=html}). The species is capable of long-distance migration, traveling up to 2,000 km when assisted by favorable winds (`\hyperref[ref-widmer-schofield-1983]{Widmer and Schofield 1983}`{=latex}`<a href="#ref-widmer-schofield-1983">Widmer and Schofield 1983</a>`{=html}). It has also developed resistance to multiple insecticides and some transgenic crops (`\hyperref[ref-efsa-2014]{EFSA 2014}`{=latex}`<a href="#ref-efsa-2014">EFSA 2014</a>`{=html}). If established in the United States, OWBW could place crops annually valued at an estimated $78 billion at risk of damage (`\hyperref[ref-kriticos-2015]{Kriticos et al. 2015}`{=latex}`<a href="#ref-kriticos-2015">Kriticos et al. 2015</a>`{=html}).
 
 A model for OWBW developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The full set of model parameters for OWBW, including developmental temperature thresholds, degree-day requirements for individual life stages, and climate stress thresholds and limits, are available at USPest.org (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}).
-
 
 ## **11B. Results** {.unlisted}
 
@@ -143,7 +142,7 @@ A model for OWBW developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for OWBW over the entire 44-year period (1981–2025) were predominantly negative, indicating that these phenological events shifted earlier over time (@fig-owbw-emergence, @fig-alb-owbw-hatch). Statistically significant (P < 0.1) decreases were concentrated across large portions of the East, Southwest, and localized areas in the Intermountain West. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Intermountain West.
+Trends in predicted first adult emergence and egg hatch for OWBW over the entire 44-year period (1981–2025) were predominantly negative across CONUS, indicating that these phenological events shifted earlier over time (@fig-owbw-emergence, @fig-owbw-egg-hatch). Statistically significant (P < 0.1) decreases were concentrated across large portions of the East, Southwest, and localized areas in the Intermountain West. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Intermountain West. Later phenological events were observed in the Northern Interior, though none were statistically significant. 
 
 ```{r}
 #| echo: false
@@ -165,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for OWBW over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Significant trends were similar in magnitude but less spatially extensive (@fig-owbw-emergence-recent, @fig-owbw-egg-hatch-recent), occurring mostly in the Northeast, Southeast, and Upper Midwest. In contrast to the longer-term trends, some  isolated areas of the West, primarily in the southern Intermountain West, exhibited significant trends toward later phenological events.
+Trends in predictions of first adult emergence and egg hatch for OWBW over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Significant trends were similar in magnitude but less spatially extensive (@fig-owbw-emergence-recent, @fig-owbw-egg-hatch-recent), occurring mostly in the Northeast, Southeast, and Upper Midwest. In contrast to the longer-term trends, trends toward later phenological events were observed throughout the Southwest, Intermountain region, and the lower Great Plains, though significant trends were limited to the Intermountain region. 
 
 ```{r}
 #| echo: false
@@ -189,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for OWBW decreased across much of the northern and western United States, with significant decreases especially evident in the Upper Midwest, Northeast, and Intermountain West (@fig-owbw-cold-stress). However, decreases across the Southeast, Great Plains, northern interior, and Pacific Coast were generally smaller and significant in only some areas. Predicted heat stress significantly increased in isolated parts of the Southwest and California (@fig-owbw-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for OWBW increased significantly across a band at *ca*. X-X N in the Northeast and Midwest, as well as parts of the Intermountain West and Pacific Northwest. Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
+Over the entire 44-year period (1981–2025), predicted cold stress for OWBW decreased across much of the northern and western CONUS (@fig-owbw-cold-stress). Significant decreases were more spatially limited to the West, Northeast, Southeast, and Great Lakes region. Predicted heat stress increased in parts of the Southwest and California; significant increases followed the same pattern but were more spatially restricted (@fig-owbw-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for OWBW increased significantly across a band at *ca*. 40&deg; N in the Northeast and Midwest, as well as parts of the Intermountain West and Pacific Northwest. Decreases in suitability owing to heat stress were predicted in parts of the Sonoran Desert region of the Southwest. 
 
 ```{r}
 #| echo: false
@@ -220,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for OWBW over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, the Intermountain West, Southwest, and California (@fig-owbw-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the South and Pacific Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-owbw-heat-stress-recent). Climatic suitability for OWBW increased significantly in only a few isolated areas of the Northeast and Southwest.
+Decreases to predicted cold stress over the recent were more spatially restricted than those observed during the full period of 1981-2025, mainly concentrated in scattered patches across the Northeast, the Southeast, and the Great Lakes and Intermountain regions (@fig-owbw-cold-stress-recent). Significant increases in predicted cold stress were limited to the Northeast, Southwest, and Intermountain region. Areas with increases in heat stress were concentrated in the Southwest, particularly Texas (@fig-owbw-heat-stress-recent). Significant increases followed a spatially limited pattern, whereas parts of California showed significant decreases. While changes climatic suitability followed a similar pattern to the full 44-year time period, significant climatic suitability for OWBW increased in only a few isolated areas of the Northeast and Southwest.
 
 ```{r}
 #| echo: false
@@ -251,12 +250,13 @@ knitr::include_graphics("figure10.png")
 
 ## **11C. Discussion** {.unlisted}
 
-The OWBW maps indicate widespread regional changes in phenological timing, with earlier adult emergence and egg hatch occurring across many portions of the CONUS over the full period. Because OWBW is highly polyphagous and can have multiple generations in suitable climates, earlier development could increase the period available for population growth and reproduction in regions that remain environmentally suitable.
+The OWBW maps indicate widespread regional changes in phenological timing, with earlier adult emergence and egg hatch occurring across many portions of the CONUS over the full period. Because OWBW is highly polyphagous and can have multiple generations in suitable climates, earlier development could increase the period available for population growth and reproduction in regions that remain environmentally suitable. The decline in cold stress across northern regions and corresponding increases in climatic suitability suggest a potential reduction in cold limitation over the long term. Increasing heat stress in the Southwest may counteract this effect at the warm end of the species' climatic range. The more limited recent-period suitability changes indicate that establishment potential has not changed uniformly during the shorter period.
 
-The decline in cold stress across northern regions and corresponding increases in climatic suitability suggest a potential reduction in cold limitation over the long term. Increasing heat stress in the Southwest may counteract this effect at the warm end of the species' climatic range. The more limited recent-period suitability changes indicate that establishment potential has not changed uniformly during the shorter period.
+Predicting phenological events and climatic suitability is complicated by OWBW's ability to enter facultative diapause in response to temperature and photoperiod. Diapause incidence increases with latitude, and short-day photoperiods at a constant 20 °C can induce diapause during the early fifth instar. However, low temperatures may also induce diapause independently of photoperiod under appropriate conditions (`\hyperref[ref-hackett-gatehouse-1982]{Hackett and Gatehouse 1982}`{=latex}`<a href="#ref-hackett-gatehouse-1982">Hackett and Gatehouse 1982</a>`{=html}, `\hyperref[ref-nibouche-1998]{Nibouche 1998}`{=latex}`<a href="#ref-nibouche-1998">Nibouche 1998</a>`{=html}, `\hyperref[ref-kurban-2005]{Kurban et al. 2005}`{=latex}`<a href="#ref-kurban-2005">Kurban et al. 2005</a>`{=html}, `\hyperref[ref-mironidis-savopoulou-soultani-2012]{Mironidis and Savopoulou-Soultani 2012}`{=latex}`<a href="#ref-mironidis-savopoulou-soultani-2012">Mironidis and Savopoulou-Soultani 2012</a>`{=html}, `\hyperref[ref-shimizu-2006]{Shimizu et al. 2006}`{=latex}`<a href="#ref-shimizu-2006">Shimizu et al. 2006</a>`{=html}). Prolonged warm weather in the autumn could allow higher numbers of OWBW to entire diapause and survive the winter (`\hyperref[ref-shimizu-2006]{Shimizu et al. 2006}`{=latex}`<a href="#ref-shimizu-2006">Shimizu et al. 2006</a>`{=html}). Development and population dynamics may also vary among host plant species (`\hyperref[ref-liu-2004]{Liu et al. 2004}`{=latex}`<a href="#ref-liu-2004">Liu et al. 2004</a>`{=html}, `\hyperref[ref-silva-2018]{Silva et al. 2018}`{=latex}`<a href="#ref-silva-2018">Silva et al. 2018</a>`{=html}).
 
+Environmental suitability for OWBW is widespread across the United States, with modeling studies predicting suitable conditions across much of the eastern United States and portions of the West (`\hyperref[ref-kriticos-2015]{Kriticos et al. 2015}`{=latex}`<a href="#ref-kriticos-2015">Kriticos et al. 2015</a>`{=html}, `\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). In the United States, the number of predicted generations per year varies geographically: up to 10 generations have been predicted in Florida, while generation numbers are likely lower in more temperate regions (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). Under favorable conditions, generations can be completed in approximately 30 days, and up to 12 generations per year have been reported in tropical regions (`\hyperref[ref-eppo-2020]{EPPO 2020}`{=latex}`<a href="#ref-eppo-2020">EPPO 2020</a>`{=html}). OWBW is highly fecund, with females producing up to 3,000–4,000 eggs and eggs hatching in as little as three days under optimal conditions (`\hyperref[ref-hardwick-1965]{Hardwick 1965}`{=latex}`<a href="#ref-hardwick-1965">Hardwick 1965</a>`{=html}, `\hyperref[ref-silva-2018]{Silva et al. 2018}`{=latex}`<a href="#ref-silva-2018">Silva et al. 2018</a>`{=html}). 
 
-Environmental suitability for OWBW is widespread across the United States, with modeling studies predicting suitable conditions across much of the eastern United States and portions of the West (`\hyperref[ref-kriticos-2015]{Kriticos et al. 2015}`{=latex}`<a href="#ref-kriticos-2015">Kriticos et al. 2015</a>`{=html}, `\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). In the United States, the number of generations per year varies geographically, with up to 10 generations predicted in Florida, while generation numbers are lower in more temperate regions (`\hyperref[ref-coop-2018]{Coop 2018}`{=latex}`<a href="#ref-coop-2018">Coop 2018</a>`{=html}). Under favorable conditions, generations can be completed in approximately 30 days, and up to 12 generations per year have been reported in tropical regions (`\hyperref[ref-eppo-2020]{EPPO 2020}`{=latex}`<a href="#ref-eppo-2020">EPPO 2020</a>`{=html}). OWBW is highly fecund, with females producing up to 3,000–4,000 eggs and eggs hatching in as little as three days under optimal conditions (`\hyperref[ref-hardwick-1965]{Hardwick 1965}`{=latex}`<a href="#ref-hardwick-1965">Hardwick 1965</a>`{=html}, `\hyperref[ref-silva-2018]{Silva et al. 2018}`{=latex}`<a href="#ref-silva-2018">Silva et al. 2018</a>`{=html}). The species can enter facultative diapause in response to temperature and photoperiod, with diapause incidence increasing with latitude, short-day photoperiods at 20 °C can induce diapause during the early fifth instar, although low temperatures may also induce diapause independently of photoperiod under appropriate conditions (`\hyperref[ref-hackett-gatehouse-1982]{Hackett and Gatehouse 1982}`{=latex}`<a href="#ref-hackett-gatehouse-1982">Hackett and Gatehouse 1982</a>`{=html}, `\hyperref[ref-nibouche-1998]{Nibouche 1998}`{=latex}`<a href="#ref-nibouche-1998">Nibouche 1998</a>`{=html}, `\hyperref[ref-kurban-2005]{Kurban et al. 2005}`{=latex}`<a href="#ref-kurban-2005">Kurban et al. 2005</a>`{=html}, `\hyperref[ref-mironidis-savopoulou-soultani-2012]{Mironidis and Savopoulou-Soultani 2012}`{=latex}`<a href="#ref-mironidis-savopoulou-soultani-2012">Mironidis and Savopoulou-Soultani 2012</a>`{=html}, `\hyperref[ref-shimizu-2006]{Shimizu et al. 2006}`{=latex}`<a href="#ref-shimizu-2006">Shimizu et al. 2006</a>`{=html}). Development and population dynamics may also vary among host plant species (`\hyperref[ref-liu-2004]{Liu et al. 2004}`{=latex}`<a href="#ref-liu-2004">Liu et al. 2004</a>`{=html}, `\hyperref[ref-silva-2018]{Silva et al. 2018}`{=latex}`<a href="#ref-silva-2018">Silva et al. 2018</a>`{=html}).
+OWBW is a CAPS National Priority Pest included in the corn, cotton, small grains, solanaceous hosts, and soybean surveys (`\hyperref[ref-caps-2026]{CAPS 2026}`{=latex}`<a href="#ref-caps-2026">CAPS 2026</a>`{=html}). A risk assessment estimated that OWBW could establish in 49% of the land area of CONUS, from Minnesota to Florida (`\hyperref[ref-usda-aphis-ppq-2021]{USDA-APHIS-PPQ 2021}`{=latex}`<a href="#ref-usda-aphis-ppq-2021">USDA-APHIS-PPQ 2021</a>`{=html}), and APHIS has listed 23 states in addition to Florida as being at risk, including Alabama, California, Georgia, Illinois, Iowa, Kansas, Minnesota, Nebraska, Texas, and Wisconsin (`\hyperref[ref-usda-aphis-2023]{USDA-APHIS 2023}`{=latex}`<a href="#ref-usda-aphis-2023">USDA-APHIS 2023</a>`{=html}). As observed in this study, increases to climatic suitability in the Midwest states and decreases to cold stress in the Southeast may warrant increased surveillance to help detect potential introductions into areas with suitable host crops. As of 2021, OWBW has been intercepted at U.S ports 843 times since 2010 from more than 60 countries on plant commodities, cut flowers, cargo, baggage, and mail (`\hyperref[ref-usda-aphis-ppq-2021]{USDA-APHIS-PPQ 2021}`{=latex}`<a href="#ref-usda-aphis-ppq-2021">USDA-APHIS-PPQ 2021</a>`{=html}).
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
@@ -268,20 +268,25 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 
 \noindent
 
+<span id="ref-caps-2026"></span>
+\phantomsection\label{ref-caps-2026}
+
+Cooperative Agricultural Pest Survey (CAPS). 2026. Approved Methods for Pest Surveillance (AMPS): Old World Bollworm, *Helicoverpa armigera*. USDA-APHIS-PPQ. Available online: <https://approvedmethods.ceris.purdue.edu/sheet/2145> (accessed 12 November 2026).
+
 <span id="ref-coop-2018"></span>
 \phantomsection\label{ref-coop-2018}
 
-Coop, K. 2018. IPPC Model Analysis Summary: Old world bollworm (OWBW) (*Helicoverpa armigera*) Phenology (degree-day) Model. Developed for Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ) – Cooperative Agricultural Pest Survey (CAPS). Vs. 1.1 (4/2/2018). Online at: <https://uspest.org/wea/Helicoverpa_armigera_model.pdf>  (accessed 5 November 2025).
+Coop, K. 2018. IPPC Model Analysis Summary: Old world Bollworm (OWBW) (*Helicoverpa armigera*) Phenology (Degree-Day) Model. Developed for Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ) – Cooperative Agricultural Pest Survey (CAPS). Vs. 1.1 (4/2/2018). Available online: <https://uspest.org/wea/Helicoverpa_armigera_model.pdf>  (accessed 5 November 2025).
 
 <span id="ref-cameron-2001"></span>
 \phantomsection\label{ref-cameron-2001}
 
-Cameron PJ, Walker GP, Herman TJB, Wallace AR. 2001. Development of economic thresholds and monitoring systems for Helicoverpa armigera (Lepidoptera: Noctuidae) in tomatoes. Journal of Economic Entomology 94:1104–1112. DOI: 10.1603/0022-0493-94.5.1104.
+Cameron, P. J., G. P. Walker, T. J. B. Walker, T. J. B. Herman, and A. R. Wallace. 2001. Development of economic thresholds and monitoring systems for *Helicoverpa armigera* (Lepidoptera: Noctuidae) in tomatoes. Journal of Economic Entomology 94:1104–1112.
 
 <span id="ref-cunningham-zalucki-2014"></span>
 \phantomsection\label{ref-cunningham-zalucki-2014}
 
-Cunningham, J. P., and M. P. Zalucki. 2014. Understanding heliothine (Lepidoptera: Heliothinae) pests: what is a host plant? Journal of Economic Entomology 107:881–896.
+Cunningham, J. P., and M. P. Zalucki. 2014. Understanding heliothine (Lepidoptera: Heliothinae) pests: What is a host plant? Journal of Economic Entomology 107:881–896.
 
 <span id="ref-efsa-2014"></span>
 \phantomsection\label{ref-efsa-2014}
@@ -291,22 +296,17 @@ EFSA. 2014. Scientific opinion on the pest categorisation of *Helicoverpa armige
 <span id="ref-eppo-2020"></span>
 \phantomsection\label{ref-eppo-2020}
 
-EPPO. 2020. *Helicoverpa armigera*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int/> (accessed 5 November 2025).
+EPPO. 2020. *Helicoverpa armigera*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 5 November 2025).
 
 <span id="ref-eppo-2025"></span>
 \phantomsection\label{ref-eppo-2025}
 
-EPPO. 2025. EPPO global database distribution. Online at: <https://gd.eppo.int/taxon/HELIAR/distribution> (accessed 16 September 2026).
-
-<span id="ref-florida-2015"></span>
-\phantomsection\label{ref-florida-2015}
-
-Florida Department of Agriculture and Consumer Services, Division of Plant Industry. 2015. Pest alert: *Helicoverpa armigera* (Lepidoptera: Noctuidae), the Old World bollworm. J. E. Hayden and J. Brambila. June 1, 2015.
+EPPO. 2025. EPPO global database distribution. Available online: <https://gd.eppo.int/taxon/HELIAR/distribution> (accessed 16 September 2026).
 
 <span id="ref-hackett-gatehouse-1982"></span>
 \phantomsection\label{ref-hackett-gatehouse-1982}
 
-Hackett, D. S., and A. G. Gatehouse. 1982. Diapause in Heliothis armigera (Hübner) and H. fletcheri (Hardwick) (Lepidoptera: Noctuidae) in the Sudan Gezira. Bulletin of Entomological Research 72:409–422.
+Hackett, D. S., and A. G. Gatehouse. 1982. Diapause in *Heliothis armigera* (Hübner) and *H. fletcheri* (Hardwick) (Lepidoptera: Noctuidae) in the Sudan Gezira. Bulletin of Entomological Research 72:409–422.
 
 <span id="ref-hardwick-1965"></span>
 \phantomsection\label{ref-hardwick-1965}
@@ -315,6 +315,11 @@ Hardwick, D. F. 1965. The corn earworm complex. Memoirs of the Entomological Soc
 
 <span id="ref-kriticos-2015"></span>
 \phantomsection\label{ref-kriticos-2015}
+
+<span id="ref-hayden-brambila-2015"></span>
+\phantomsection\label{ref-hayden-brambila-2015}
+
+Hayden, J. E. and J. Brambila. 2015. Pest Alert: *Helicoverpa armigera* (Lepidoptera: Noctuidae), the Old World Bollworm. Florida Department of Agriculture and Consumer Services, Division of Plant Industry. FDACS-02039. Available online: <https://docslib.org/doc/11482764/pest-alert-pest-alert-updated-1-june-2015-florida-department-of-agriculture-and-consumer-services-division-of-plant-industry> (accessed 8 December 2026).
 
 Kriticos, D. J., N. Ota, W. D. Hutchison, J. Beddow, T. Walsh, W. T. Tay, D. M. Borchert, S. V. Paula-Moreas, C. Czepak, and M. P. Zalucki. 2015. The potential distribution of invading *Helicoverpa armigera* in North America: Is it just a matter of time? PLoS ONE 10:e0119618.
 
@@ -341,7 +346,7 @@ Nibouche, S. 1998. High temperature induced diapause in the cotton bollworm *Hel
 <span id="ref-rogers-brier-2010"></span>
 \phantomsection\label{ref-rogers-brier-2010}
 
-Rogers, D. J., and H. Brier. 2010. Pest-damage relationships for *Helicoverpa armigera* (Hübner) (Lepidoptera: Noctuidae) on soybean (Glycine max) and dry bean (Phaseolus vulgaris) during pod-fill. Crop Protection 29:47–57.
+Rogers, D. J., and H. Brier. 2010. Pest-damage relationships for *Helicoverpa armigera* (Hübner) (Lepidoptera: Noctuidae) on soybean (*Glycine max*) and dry bean (*Phaseolus vulgaris*) during pod-fill. Crop Protection 29:47–57.
 
 <span id="ref-shimizu-2006"></span>
 \phantomsection\label{ref-shimizu-2006}
@@ -353,10 +358,20 @@ Shimizu, K., K. Shimizu, and K. Fujisaki. 2006. Timing of diapause induction and
 
 Silva, I. F., E. L. L. Baldin, A. Specht, D. R. Sosa-Gómez, V. F. Roque-Specht, R. Morando, and S. V. Paula-Moraes. 2018. Biotic potential and life table of *Helicoverpa armigera* (Hübner) (Lepidoptera: Noctuidae) from three Brazilian regions. Neotropical Entomology 47:344–351.
 
+<span id="ref-usda-aphis-2023"></span>
+\phantomsection\label{ref-usda-aphis-2023}
+
+USDA-APHIS. 2023. Old World Bollworm Management Program in Illinois: Final Environmental Assessment, May 2023. U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Riverdale, MD. Available online: <https://www.aphis.usda.gov/sites/default/files/owb-il-ea.pdf> (accessed 12 November 2026).
+
+<span id="ref-usda-aphis-ppq-2021"></span>
+\phantomsection\label{ref-usda-aphis-ppq-2021}
+
+USDA-APHIS-PPQ. 2021. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Helicoverpa armigera* (Noctuidae): Old World Bollworm. Version 4 (22 June 2021). U.S. Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Raleigh, NC. Available online: <https://caps.ceris.purdue.edu/file-4101/> (accessed 12 November 2026).
+
 <span id="ref-widmer-schofield-1983"></span>
 \phantomsection\label{ref-widmer-schofield-1983}
 
-Widmer, M., and P. Schofield. 1983. Heliothis dispersal and migration. Tropical Development and Research Institute, London, UK. 41 p.
+Widmer, M., and P. Schofield. 1983. *Heliothis* Dispersal and Migration. Tropical Development and Research Institute, London, UK.
 
 \par
 \endgroup
