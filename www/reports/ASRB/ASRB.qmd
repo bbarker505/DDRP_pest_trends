@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for ASRB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. In the eastern United States, significant trends towards earlier phenology were larger in magnitude but less spatially extensive (@fig-asrb-emergence-recent, @fig-asrb-egg-hatch-recent), whereas most trends in the West were not significant. In contrast to the longer-term trends, portions of the Southwest, Intermountain region, and Midwest showed trends toward later phenological events. 
+Trends in predictions of first adult emergence and egg hatch for ASRB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. In the eastern United States, significant trends towards earlier phenology were larger in magnitude but less spatially extensive (@fig-asrb-emergence-recent, @fig-asrb-egg-hatch-recent), whereas most trends in the West were not significant. In contrast to the longer-term trends, portions of the Southwest, Intermountain West, and Midwest showed trends toward later phenological events. 
 
 ```{r}
 #| echo: false
