@@ -17,7 +17,7 @@ A model for CGN developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for CGN over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across most of the CONUS (@fig-cgn-emergence, @fig-cgn-egg-hatch). Statistically significant trends were more spatially restricted, occurring primarily in portions of the southern and eastern United States and in scattered areas of the West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.8 days per year, with some of the largest shifts occurring at higher elevations in the West. Trends toward later phenology occurred in a some isolated areas of the West but most were not statistically significant. 
+Trends in predicted first adult emergence and egg hatch for CGN over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across most of the CONUS (@fig-cgn-emergence, @fig-cgn-egg-hatch). Statistically significant trends (P < 0.1) were more spatially restricted, occurring primarily in portions of the southern and eastern United States and in scattered areas of the West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.8 days per year, with some of the largest shifts occurring at higher elevations in the West. Trends toward later phenology were observed mainly in the Northern Interior, but only a few isolated pockets were statistically significant in the Intermountain West.
 
 ```{r}
 #| echo: false
@@ -25,7 +25,7 @@ Trends in predicted first adult emergence and egg hatch for CGN over the 44-year
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for CGN across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-cgn-emergence
-knitr::include_graphics("./CGN/figure1.png")
+knitr::include_graphics("figure1.png")
 ```
 
 ```{r}
@@ -34,12 +34,12 @@ knitr::include_graphics("./CGN/figure1.png")
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first egg hatch for CGN across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-cgn-egg-hatch
-knitr::include_graphics("./CGN/figure2.png")
+knitr::include_graphics("figure2.png")
 ```
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for CGN over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Significant trends towards earlier phenology were similar in magnitude but less spatially extensive, occurring predominantly in parts of the upper Midwest, Northeast, and Southeast (@fig-cgn-emergence-recent, @fig-cgn-egg-hatch-recent). In contrast, areas exhibiting trends toward later phenological events were somewhat larger and more spatially extensive across the West.
+Trends in predictions of first adult emergence and egg hatch for CGN over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period, as trends towards later phenological events were greater in distribution across the West, Great Plains, and Midwest (@fig-cgn-emergence-recent, @fig-cgn-egg-hatch-recent). Significant trends towards earlier phenology were similar in magnitude but less spatially extensive, occurring predominantly in parts of Great Lakes region, the Northeast, and Southeast. In contrast, statistically significant later trends were observed throughout the Intermountain West.
 
 ```{r}
 #| echo: false
@@ -47,7 +47,7 @@ Trends in predictions of first adult emergence and egg hatch for CGN over the re
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for CGN across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-cgn-emergence-recent
-knitr::include_graphics("./CGN/figure3.png")
+knitr::include_graphics("figure3.png")
 ```
 
 ```{r}
@@ -56,14 +56,14 @@ knitr::include_graphics("./CGN/figure3.png")
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first egg hatch for CGN across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-cgn-egg-hatch-recent
-knitr::include_graphics("./CGN/figure4.png")
+knitr::include_graphics("figure4.png")
 ```
 
 ### **ii. Climatic suitability**
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for CGN decreased across broad portions of the CONUS, with the strongest changes occurring in the Northeast, upper Midwest, and Intermountain West (@fig-cgn-cold-stress). However, trends across the Great Plains and South were generally smaller and mostly nonsignificant. Predicted heat stress increased across much of the West, southern Great Plains, and parts of the Southeast, although significant trends were concentrated primarily in the West (@fig-cgn-heat-stress). However, changes in stress units for CGN did not correspond to significant shifts in climatic suitability across the CONUS (@fig-cgn-suitability), indicating that accumulated stress generally remained within the limits defining CGN's climatic suitability.
+Over the entire 44-year period (1981–2025), predicted cold stress for CGN decreased across broad portions of the CONUS (@fig-cgn-cold-stress). The strongest changes were observed in the Northeast and the Great Lakes and Intermountain West, coinciding with regions of statistically significant increase. Trends across the Great Plains and South were generally smaller and mostly nonsignificant. Predicted heat stress increased across much of the West, Great Plains, and parts of the Southeast, although significant trends were concentrated primarily in the West and Southwest (@fig-cgn-heat-stress). While some changes to climatic suitability were observed along the Pacific Coast, changes in stress units for CGN largely did not correspond to shifts in climatic suitability across the rest of CONUS (@fig-cgn-suitability), indicating that accumulated stress generally remained within the limits defining CGN's climatic suitability.
 
 ```{r}
 #| echo: false
@@ -71,7 +71,7 @@ Over the entire 44-year period (1981–2025), predicted cold stress for CGN decr
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted cold stress for CGN across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-cgn-cold-stress
-knitr::include_graphics("./CGN/figure5.png")
+knitr::include_graphics("figure5.png")
 ```
 
 ```{r}
@@ -80,7 +80,7 @@ knitr::include_graphics("./CGN/figure5.png")
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted heat stress for CGN across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-cgn-heat-stress
-knitr::include_graphics("./CGN/figure6.png")
+knitr::include_graphics("figure6.png")
 ```
 
 ```{r}
@@ -89,12 +89,12 @@ knitr::include_graphics("./CGN/figure6.png")
 #| fig-align: center
 #| fig-cap: "Changes in predicted climatic suitability for CGN across the CONUS over the 44-year period (1981–2025). Suitability is defined as areas not excluded by cold and heat stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-cgn-suitability
-knitr::include_graphics("./CGN/figure7.png")
+knitr::include_graphics("figure7.png")
 ```
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for CGN over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the East and South and at higher elevations in the West (@fig-cgn-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the West. Significant increases in heat stress were concentrated in the South, particularly Texas, whereas parts of California showed significant decreases (@fig-cgn-heat-stress-recent). As in the 1981–2025 analysis, changes in cold and heat stress did not produce significant changes in climatic suitability (@fig-cgn-suitability-recent).
+Observations to changes in cold stress for the recent period largely corresponded to changes observed over 1981–2025 (@fig-cgn-cold-stress-recent). However, many formerly significant decreases no longer coincided with those during the recent period. These areas were concentrated in scattered patches across the East and South and at higher elevations in the West. Significant increases in predicted cold stress occurred in a few small, isolated areas of the West. Heat stress was mostly concentrated in the West, though scattered regions occurred through the Southeast and the Great Plains. Significant increases in heat stress were concentrated in the South, particularly Texas, whereas parts of California showed significant decreases (@fig-cgn-heat-stress-recent). As in the 1981–2025 analysis, changes in cold and heat stress did not produce significant changes in climatic suitability (@fig-cgn-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -102,7 +102,7 @@ Many areas that exhibited significant decreases in cold stress for CGN over 1981
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted cold stress for CGN across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-cgn-cold-stress-recent
-knitr::include_graphics("./CGN/figure8.png")
+knitr::include_graphics("figure8.png")
 ```
 
 ```{r}
@@ -111,7 +111,7 @@ knitr::include_graphics("./CGN/figure8.png")
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted heat stress for CGN across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-cgn-heat-stress-recent
-knitr::include_graphics("./CGN/figure9.png")
+knitr::include_graphics("figure9.png")
 ```
 
 ```{r}
@@ -120,18 +120,18 @@ knitr::include_graphics("./CGN/figure9.png")
 #| fig-align: center
 #| fig-cap: "Changes in predicted climatic suitability for CGN across the CONUS over the recent 24-year period (2001–2025). Suitability is defined as areas not excluded by cold and heat stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-cgn-suitability-recent
-knitr::include_graphics("./CGN/figure10.png")
+knitr::include_graphics("figure10.png")
 ```
 
 ## **3C. Discussion** {.unlisted}
 
 Although CGN is not established in the CONUS, understanding predicted changes in phenology can inform surveillance planning. In areas exhibiting significant trends toward earlier phenology, predicted dates shifted earlier by approximately 0.01–0.8 days per year, suggesting that surveillance materials may need to be deployed earlier in the season. Surveillance efforts may be particularly important where these trends overlap with major host-fruit production areas, including those supporting intensive cultivation of grapes, citrus, pomegranates, and avocados. Such areas include parts of the West and South, particularly California and Texas, as well as portions of the Gulf Coast.
 
-Earlier adult emergence and egg hatch could potentially allow CGN to complete more generations per year, increasing pest pressure and associated crop damage. CGN lacks a true winter diapause and can complete multiple generations under warm conditions (`\hyperref[ref-avidov-gothilf-1960]{Avidov and Gothilf 1960}`{=latex}`<a href="#ref-avidov-gothilf-1960">Avidov and Gothilf 1960</a>`{=html}, `\hyperref[ref-molet-2013]{Molet 2013}`{=latex}`<a href="#ref-molet-2013">Molet 2013</a>`{=html}, `\hyperref[ref-lucchi-2019]{Lucchi et al. 2019}`{=latex}`<a href="#ref-lucchi-2019">Lucchi et al. 2019</a>`{=html}). The number of generations completed annually therefore depends partly on whether local environmental conditions permit continued development throughout the growing season. CGN can complete as many as nine generations annually in the warmest parts of its range, such as northeastern Brazil (`\hyperref[ref-ringenberg-2005]{Ringenberg et al. 2005}`{=latex}`<a href="#ref-ringenberg-2005">Ringenberg et al. 2005</a>`{=html}, `\hyperref[ref-ioriatti-2012]{Ioriatti et al. 2012}`{=latex}`<a href="#ref-ioriatti-2012">Ioriatti et al. 2012</a>`{=html}, `\hyperref[ref-molet-2013]{Molet 2013}`{=latex}`<a href="#ref-molet-2013">Molet 2013</a>`{=html}, `\hyperref[ref-ozturk-2018]{Öztürk 2018}`{=latex}`<a href="#ref-ozturk-2018">Öztürk 2018</a>`{=html}, `\hyperref[ref-lucchi-2019]{Lucchi et al. 2019}`{=latex}`<a href="#ref-lucchi-2019">Lucchi et al. 2019</a>`{=html}, `\hyperref[ref-corbetta-2025]{Corbetta et al. 2025}`{=latex}`<a href="#ref-corbetta-2025">Corbetta et al. 2025</a>`{=html}). DDRP predictions indicate that CGN may complete at least one generation annually and up to eight generations in the South within climatically suitable areas (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}). These findings underscore the importance of interpreting regional trends in predicted phenology alongside climatic suitability and the potential for multiple generations, which together determine the timing and duration of seasonal CGN activity.
+Earlier adult emergence and egg hatch could potentially allow CGN to complete more generations per year, increasing pest pressure and associated crop damage. CGN lacks a true winter diapause and can complete multiple generations under warm conditions (`\hyperref[ref-avidov-gothilf-1960]{Avidov and Gothilf 1960}`{=latex}`<a href="#ref-avidov-gothilf-1960">Avidov and Gothilf 1960</a>`{=html}, `\hyperref[ref-molet-2013]{Molet 2013}`{=latex}`<a href="#ref-molet-2013">Molet 2013</a>`{=html}, `\hyperref[ref-lucchi-2019]{Lucchi et al. 2019}`{=latex}`<a href="#ref-lucchi-2019">Lucchi et al. 2019</a>`{=html}). The number of generations completed annually therefore depends partly on whether local environmental conditions permit continued development throughout the growing season. CGN can complete as many as nine generations annually in the warmest parts of its range, such as northeastern Brazil (`\hyperref[ref-ringenberg-2005]{Ringenberg et al. 2005}`{=latex}`<a href="#ref-ringenberg-2005">Ringenberg et al. 2005</a>`{=html}, `\hyperref[ref-ioriatti-2012]{Ioriatti et al. 2012}`{=latex}`<a href="#ref-ioriatti-2012">Ioriatti et al. 2012</a>`{=html}, `\hyperref[ref-molet-2013]{Molet 2013}`{=latex}`<a href="#ref-molet-2013">Molet 2013</a>`{=html}, `\hyperref[ref-ozturk-2018]{Öztürk 2018}`{=latex}`<a href="#ref-ozturk-2018">Öztürk 2018</a>`{=html}, `\hyperref[ref-lucchi-2019]{Lucchi et al. 2019}`{=latex}`<a href="#ref-lucchi-2019">Lucchi et al. 2019</a>`{=html}, `\hyperref[ref-corbetta-2025]{Corbetta et al. 2025}`{=latex}`<a href="#ref-corbetta-2025">Corbetta et al. 2025</a>`{=html}). DDRP predictions indicate that CGN may complete at least one generation annually and up to eight generations in the South within climatically suitable areas (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}). These findings underscore the importance of interpreting regional trends in predicted phenology alongside climatic suitability and the potential for multiple generations, which together determine the timing and duration of seasonal CGN activity. Further, the shifting of phenological events earlier or later may expose host plants that were formerly temporally excluded from attack (`\hyperref[ref-bisotto-de-oliveira-et-al-2007]{Bisotto-De-Oliveira et al. 2007}`{=latex}`<a href="#ref-bisotto-de-oliveira-et-al-2007">Bisotto-De-Oliveira et al. 2007</a>`{=html}, `\hyperref[ref-simoglou-et-al-2025]{Simoglou et al. 2025}`{=latex}`<a href="#ref-simoglou-et-al-2025">Simoglou et al. 2025</a>`{=html}).
 
-The climate-stress trend maps showed broad changes in both cold and heat stress, but these changes translated into statistically significant shifts in predicted climatic suitability for ECW in only a few isolated areas of California and the Southwest. The contrast between widespread climate-stress trends and limited suitability changes suggests that the modeled climatic limits remain sufficiently broad that changes in individual stress variables do not necessarily alter establishment potential. Previous modeling studies for CGN identified suitable environments for the pest throughout the South and Midwest, as well as along the West Coast, whereas cold temperatures would likely exclude the pest from colder regions, including the Intermountain West and latitudes north of *ca.* 41° N in the East (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}, `\hyperref[ref-zumbado-2023]{Zumbado-Ulate et al. 2023}`{=latex}`<a href="#ref-zumbado-2023">Zumbado-Ulate et al. 2023</a>`{=html}). The results of this study suggest that these areas have remained suitable for CGN establishment over the study periods. However, a recent modeling study predicted increasing climatic suitability for CGN in the Mediterranean region, with suitable conditions shifting northward along the region’s northern margins. These findings highlight the need for further investigation into potential shifts in CGN establishment risk across the CONUS (`\hyperref[ref-rossi-2026]{Rossi et al. 2026}`{=latex}`<a href="#ref-rossi-2026">Rossi et al. 2026</a>`{=html}).
+The climate-stress trend maps showed broad changes in both cold and heat stress, but these changes translated into statistically significant shifts in predicted climatic suitability for ECW in only a few isolated areas of California and the Southwest. The contrast between widespread climate-stress trends and limited suitability changes suggests that the modeled climatic limits remain sufficiently broad that changes in individual stress variables do not necessarily alter establishment potential. Previous modeling studies for CGN identified suitable environments for the pest throughout the South and Midwest, as well as along the West Coast, whereas cold temperatures would likely exclude the pest from colder regions, including the Intermountain West and latitudes north of *ca.* 41° N in the East (`\hyperref[ref-barker-coop-2019]{Barker and Coop 2019}`{=latex}`<a href="#ref-barker-coop-2019">Barker and Coop 2019</a>`{=html}, `\hyperref[ref-zumbado-2023]{Zumbado-Ulate et al. 2023}`{=latex}`<a href="#ref-zumbado-2023">Zumbado-Ulate et al. 2023</a>`{=html}). However, a recent modeling study of CGN in the Mediterranean Basin predicted increasing climatic suitability under future climates, with suitable conditions shifting northward along the region’s northern margins (`\hyperref[ref-rossi-2026]{Rossi et al. 2026}`{=latex}`<a href="#ref-rossi-2026">Rossi et al. 2026</a>`{=html}). These findings highlight the need for further investigation into potential shifts in CGN establishment risk across the CONUS.
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 ## **3D. References** {.unlisted}
 
@@ -149,7 +149,12 @@ Avidov, Z., and S. Gothilf. 1960. Observations on the honeydew moth (*Cryptoblab
 <span id="ref-barker-coop-2019"></span>
 \phantomsection\label{ref-barker-coop-2019}
 
-Barker, B. S., and L. Coop. 2019. Honeydew moth, *Cryptoblabes gnidiella*. Phenology/degree-day and climate suitability model analysis for USPEST.ORG. Prepared for Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (12/9/2019). Available online: <https://uspest.org/CAPS/Cryptoblabes_gnidiella_white_paper.pdf> (accessed 21 July 2025).
+Barker, B. S., and L. Coop. 2019. Honeydew Moth, *Cryptoblabes gnidiella*. Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (12/9/2019). Available online: <https://uspest.org/CAPS/Cryptoblabes_gnidiella_white_paper.pdf> (accessed 21 July 2025).
+
+<span id="ref-bisotto-de-oliveira-et-al-2007"></span>
+\phantomsection\label{ref-bisotto-de-oliveira-et-al-2007}
+
+Bisotto-De-Oliveira, R., L. R. Redaelli, J. Sant’Ana, C. Cover, and M. Botton. 2007. Ocorrência de *Cryptoblabes gnidiella* (Millière) (Lepidoptera: Pyralidae) relacionada à fenologia da videira em Bento Gonçalves, RS. Neotropical Entomology 36:555–559.
 
 <span id="ref-corbetta-2025"></span>
 \phantomsection\label{ref-corbetta-2025}
@@ -159,12 +164,12 @@ Corbetta, M., G. Benelli, R. Ricciardi, V. Rossi, and A. Lucchi. 2025. Adaptatio
 <span id="ref-eppo-2025"></span>
 \phantomsection\label{ref-eppo-2025}
 
-EPPO. 2025. *Cryptoblabes gnidiella*. EPPO datasheets on pests recommended for regulation. Available online: <https://gd.eppo.int/> (accessed 11 August 2025).
+EPPO. 2025. *Cryptoblabes gnidiella*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 11 August 2025).
 
 <span id="ref-ioriatti-2012"></span>
 \phantomsection\label{ref-ioriatti-2012}
 
-Ioriatti, C., A. Lucchi, and L. G. Varela. 2012. Grape Berry Moths in Western European Vineyards and Their Recent Movement into the New World. Pages 339–359 in N. J. Bostanian, C. Vincent, and R. Isaacs, editors. Arthropod Management in Vineyards: Pests, Approaches, and Future Directions. Springer, Dordrecht.
+Ioriatti, C., A. Lucchi, and L. G. Varela. 2012. Grape Berry Moths in Western European Vineyards and Their Recent Movement into the New World. Pages 339–359 *in* N. J. Bostanian, C. Vincent, and R. Isaacs, editors. Arthropod Management in Vineyards: Pests, Approaches, and Future Directions. Springer, Dordrecht.
 
 <span id="ref-lucchi-2019"></span>
 \phantomsection\label{ref-lucchi-2019}
@@ -174,7 +179,7 @@ Lucchi, A., R. Ricciardi, G. Benelli, and B. Bagnoli. 2019. What do we really kn
 <span id="ref-molet-2013"></span>
 \phantomsection\label{ref-molet-2013}
 
-Molet, T. 2013. CPHST Pest Datasheet for *Cryptoblabes gnidiella*. USDA-APHIS-PPQ-CPHST  (updated 29 July 2016). Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Cryptoblabes-gnidiella_CPHST-Pest-Datasheet_2014.pdf> (accessed 4 August 2025).
+Molet, T. 2013. CPHST Pest Datasheet for *Cryptoblabes gnidiella*. USDA-APHIS-PPQ-CPHST (updated 29 July 2016). Available online: <https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Cryptoblabes-gnidiella_CPHST-Pest-Datasheet_2014.pdf> (accessed 4 August 2025).
 
 <span id="ref-ozturk-2018"></span>
 \phantomsection\label{ref-ozturk-2018}
@@ -194,12 +199,17 @@ Rossi J, Streito J, Ipekdal K, Constant N. 2026. Climate change reshapes suitabl
 <span id="ref-silva-mexia-1999"></span>
 \phantomsection\label{ref-silva-mexia-1999}
 
-Silva, E. B., and A. Mexia. 1999. The pest complex *Cryptoblabes gnidiella* (Milliére) (Lepidoptera: Pyralidae) and Planococcus citri (Risso) (Homoptera: Pseudococcidae) on sweet orange groves (Citrus sinensis (L.) Osbeck) in Portugal: Interspecific association. Boletín de sanidad vegetal 25:89–98.
+Silva, E. B., and A. Mexia. 1999. The pest complex *Cryptoblabes gnidiella* (Milliére) (Lepidoptera: Pyralidae) and *Planococcus citri* (Risso) (Homoptera: Pseudococcidae) on sweet orange groves (Citrus sinensis (L.) Osbeck) in Portugal: Interspecific association. Boletín de sanidad vegetal 25:89–98.
+
+<span id="ref-simoglou-et-al-2025"></span>
+\phantomsection\label{ref-simoglou-et-al-2025}
+
+Simoglou, K. B., I. Topalidis, D. N. Avtzis, A. Kaltsidis, and E. Roditakis. 2025. *Cryptoblabes gnidiella* Millière (Pyralidae, Phycitinae): An emerging grapevine pest in Greece. Insects 16:1–11.
 
 <span id="ref-velez-gavilan-2023"></span>
 \phantomsection\label{ref-velez-gavilan-2023}
 
-Velez-Gavilan, J. 2023. *Cryptoblabes gnidiella* (honeydew moth). CABI Compendium. Available online: <https://doi.org/10.1079/cabicompendium.16381> (accessed 11 August 2025).
+Velez-Gavilan, J. 2023. *Cryptoblabes gnidiella* (Honeydew Moth). CABI Compendium. Available online: <https://doi.org/10.1079/cabicompendium.16381> (accessed 11 August 2025).
 
 <span id="ref-yehuda-1991"></span>
 \phantomsection\label{ref-yehuda-1991}
@@ -208,6 +218,7 @@ Yehuda, S. Ben, M. Wyoski, and D. Rosen. 1991. Phenology of the honeydew moth, *
 
 <span id="ref-zumbado-2023"></span>
 \phantomsection\label{ref-zumbado-2023}
+
 Zumbado-Ulate H, Schartel TE, Simmons GS, Daugherty MP. 2023. Assessing the risk of invasion by a vineyard moth pest guild. NeoBiota 86:169–191. 
 
 \par

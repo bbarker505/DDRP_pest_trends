@@ -9,9 +9,7 @@
 
 Native to Australia, the light brown apple moth (LBAM), *Epiphyas postvittana* (Walker) (Lepidoptera: Tortricidae), is an invasive species established in the United States, the United Kingdom, New Zealand, New Caledonia, and the Azores, with additional interceptions reported worldwide (`\hyperref[ref-danthanarayana-1975]{Danthanarayana 1975}`{=latex}`<a href="#ref-danthanarayana-1975">Danthanarayana 1975</a>`{=html}, `\hyperref[ref-eppo-2024]{EPPO 2024}`{=latex}`<a href="#ref-eppo-2024">EPPO 2024</a>`{=html}). This highly polyphagous pest has a host range exceeding 500 plant species, although its most significant economic impacts have been observed in apples, pears, and grapes (`\hyperref[ref-brockerhoff-2011]{Brockerhoff et al. 2011}`{=latex}`<a href="#ref-brockerhoff-2011">Brockerhoff et al. 2011</a>`{=html}). Infestations can create market access challenges due to the risk of transporting live larvae on a wide variety of host plants (`\hyperref[ref-suckling-brockerhoff-2010]{Suckling and Brockerhoff 2010}`{=latex}`<a href="#ref-suckling-brockerhoff-2010">Suckling and Brockerhoff 2010</a>`{=html}). In the United States, its distribution is currently limited to Hawaii, where it was first reported in 1893, and California, where it was confirmed in 2007 and now persists primarily in the San Francisco Bay Area, the Central Coast, and parts of southern California (`\hyperref[ref-zimmerman-1978]{Zimmerman 1978}`{=latex}`<a href="#ref-zimmerman-1978">Zimmerman 1978</a>`{=html}; `\hyperref[ref-suckling-brockerhoff-2010]{Suckling and Brockerhoff 2010}`{=latex}`<a href="#ref-suckling-brockerhoff-2010">Suckling and Brockerhoff 2010</a>`{=html}; `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}).
 
-Previous modeling studies indicated suitable environmental conditions for LBAM across much of the southeastern United States and along the Pacific coast (`\hyperref[ref-lozier-mills-2011]{Lozier \& Mills 2011}`{=latex}`<a href="#ref-lozier-mills-2011">Lozier &amp; Mills 2011</a>`{=html}, `\hyperref[ref-he-2012]{He et al. 2012}`{=latex}`<a href="#ref-he-2012">He et al. 2012</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Because LBAM does not undergo winter diapause, its distribution and population persistence are likely constrained in colder regions by minimum winter temperatures (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}). Cold tolerance varies among larval instars, with reported lower lethal temperatures ranging from –10.5 °C to –0.9 °C (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}), and associations with certain host plants may further increase larval cold tolerance and overwintering survival (`\hyperref[ref-morey-2016]{Morey et al. 2016}`{=latex}`<a href="#ref-morey-2016">Morey et al. 2016</a>`{=html}). In warmer regions, the absence of diapause or other strong seasonal synchronizing cues, such as photoperiod or temperature, allows LBAM to maintain overlapping generations throughout the year (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}). Consistent with this life-history strategy, the DDRP model predicted as many as nine generations per year in portions of the contiguous United States in 2018, although field observations in California reported an average of 3.27 generations in San Francisco and 4.58 generations in Santa Cruz (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Beyond temperature, population growth may also be influenced by rainfall and relative humidity, with higher growth rates reported under cooler temperatures and moderate moisture conditions (`\hyperref[ref-danthanarayana-1995]{Danthanarayana 1995}`{=latex}`<a href="#ref-danthanarayana-1995">Danthanarayana 1995</a>`{=html}). Together, these findings indicate that LBAM risk is influenced by multiple interacting environmental factors, including winter temperature, temperature during the growing season, and moisture conditions.
-
-A model for LBAM developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The phenology model applies a lower developmental threshold of 7.2 °C and upper threshold of 31.1 °C for all life stages (egg, larva, pupa, and adult) and assumes the larva is the overwintering stage. The climatic suitability model applies a lower cold stress threshold and upper heat stress threshold of 3 °C and 31 °C, respectively. The full set of model parameters for LBAM, including degree-day requirements for individual life stages and climate stress limits, are presented in @tbl-lbam-parameters. Details on model parameterization are available at USPest.org (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). The phenology model applies a lower developmental threshold of 7.2 °C and an upper developmental threshold of 31.1 °C to all life stages (egg, larva, pupa, and adult) and assumes that the larva is the overwintering stage. The climatic suitability model applies thresholds of 3 °C and 31 °C for cold and heat stress, respectively.
+A model for LBAM developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. Details on model parameterization are available at USPest.org (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). 
 
 ## **9B. Results** {.unlisted}
 
@@ -19,7 +17,7 @@ A model for LBAM developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted first adult emergence and egg hatch generally occurred earlier across much of the southern and western United States, while later events were more apparent across portions of the northern interior (@fig-lbam-emergence, @fig-lbam-egg-hatch). Significant changes occurred across broad portions of the eastern and central United States, with additional localized changes in the West.
+Trends in predicted first adult emergence and egg hatch for LBAM over the 44-year period (1981–2025) were predominantly negative in all of the CONUS excepting the Northern Interior, indicating that both phenological events shifted earlier over time (@fig-lbam-emergence, @fig-lbam-egg-hatch). Statistically significant (P < 0.1) trends occurred primarily in portions of the East, Southwest, California, and scattered areas of the Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year, with some of the largest shifts occurring in southern latitudes and the West Coast. Trends toward later phenology occurred in a some isolated areas of the Great Plains and Intermountain West, but most were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -27,7 +25,7 @@ Over 1981–2025, predicted first adult emergence and egg hatch generally occurr
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for LBAM across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-lbam-emergence
-knitr::include_graphics("./LBAM/figure1.png")
+knitr::include_graphics("figure1.png")
 ```
 
 ```{r}
@@ -36,12 +34,12 @@ knitr::include_graphics("./LBAM/figure1.png")
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first egg hatch for LBAM across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-lbam-egg-hatch
-knitr::include_graphics("./LBAM/figure2.png")
+knitr::include_graphics("figure2.png")
 ```
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, earlier predicted phenology remained widespread across much of the West and central United States, while later events occurred in portions of the eastern and southern United States (@fig-lbam-emergence-recent, @fig-lbam-egg-hatch-recent). Significant changes were more spatially limited than during the full period.
+Trends in predictions of first adult emergence and egg hatch for LBAM over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Trends were more spatially heterogeneous, with significantly later predicted events across parts of the Intermountain West and significantly earlier events in scattered areas of the CONUS, primarily in the Northeast and Southeast (@fig-lbam-emergence-recent, @fig-lbam-egg-hatch-recent).
 
 ```{r}
 #| echo: false
@@ -49,7 +47,7 @@ During 2001–2025, earlier predicted phenology remained widespread across much 
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for LBAM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-lbam-emergence-recent
-knitr::include_graphics("./LBAM/figure3.png")
+knitr::include_graphics("figure3.png")
 ```
 
 ```{r}
@@ -58,14 +56,14 @@ knitr::include_graphics("./LBAM/figure3.png")
 #| fig-align: center
 #| fig-cap: "Changes (days/year) in predicted dates of first egg hatch for LBAM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
 #| label: fig-lbam-egg-hatch-recent
-knitr::include_graphics("./LBAM/figure4.png")
+knitr::include_graphics("figure4.png")
 ```
 
 ### **ii. Climatic suitability**
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased broadly across the northern United States over 1981–2025, while predicted heat stress increased across much of the western and southern United States and extended into portions of the eastern CONUS (@fig-lbam-cold-stress, @fig-lbam-heat-stress). These stress trends corresponded with relatively broad increases in predicted climatic suitability, particularly across portions of the central, southern, and eastern United States (@fig-lbam-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for LBAM decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West and Great Lakes region (@fig-lbam-cold-stress). Heat stress continued to increase broadly across most of the CONUS excepting the Great Plains, though significant increases were limited mainly to western regions of the Southwest, California, and Pacific Northwest and some scattered portions of the Northeast and Florida (@fig-lbam-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for LBAM increased across a latitudinal band near 40° N in the East and Midwest, as well as in Texas and parts of the West, owing to decreasing cold stress. Significant increases in suitability followed the same pattern though were slightly spatially limited.
 
 ```{r}
 #| echo: false
@@ -73,7 +71,7 @@ Predicted cold stress decreased broadly across the northern United States over 1
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted cold stress for LBAM across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-lbam-cold-stress
-knitr::include_graphics("./LBAM/figure5.png")
+knitr::include_graphics("figure5.png")
 ```
 
 ```{r}
@@ -82,21 +80,21 @@ knitr::include_graphics("./LBAM/figure5.png")
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted heat stress for LBAM across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-lbam-heat-stress
-knitr::include_graphics("./LBAM/figure6.png")
+knitr::include_graphics("figure6.png")
 ```
 
 ```{r}
 #| echo: false
 #| out-width: 70%
 #| fig-align: center
-#| fig-cap: "Changes in predicted climatic suitability for LBAM across the CONUS over the 44-year period (1981–2025). Suitability is defined as areas not excluded by climate stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
+#| fig-cap: "Changes in predicted climatic suitability for LBAM across the CONUS over the entire 44-year period (1981–2025). Suitability is defined as areas not excluded by climate stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-lbam-suitability
-knitr::include_graphics("./LBAM/figure7.png")
+knitr::include_graphics("figure7.png")
 ```
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, cold-stress changes remained mixed but decreases persisted in portions of the northern United States, while heat stress continued to increase across much of the CONUS (@fig-lbam-cold-stress-recent, @fig-lbam-heat-stress-recent). Significant suitability increases were more spatially limited than over the full period but remained evident in portions of the central and eastern United States (@fig-lbam-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for LBAM over 1981–2025 no longer showed significant trends during the recent period. Areas with significant decreases were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-lbam-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Increases to heat stress covered most of the CONUS; areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-lbam-heat-stress-recent). Increases to climatic suitability followed the same pattern as the entire 44-year time period, though significant changes were even more spatially restricted (@fig-lbam-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -104,7 +102,7 @@ During 2001–2025, cold-stress changes remained mixed but decreases persisted i
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted cold stress for LBAM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-lbam-cold-stress-recent
-knitr::include_graphics("./LBAM/figure8.png")
+knitr::include_graphics("figure8.png")
 ```
 
 ```{r}
@@ -113,7 +111,7 @@ knitr::include_graphics("./LBAM/figure8.png")
 #| fig-align: center
 #| fig-cap: "Changes (units/year) in predicted heat stress for LBAM across the CONUS over the recent 24-year period (2001–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-lbam-heat-stress-recent
-knitr::include_graphics("./LBAM/figure9.png")
+knitr::include_graphics("figure9.png")
 ```
 
 ```{r}
@@ -122,16 +120,18 @@ knitr::include_graphics("./LBAM/figure9.png")
 #| fig-align: center
 #| fig-cap: "Changes in predicted climatic suitability for LBAM across the CONUS over the recent 24-year period (2001–2025). Suitability is defined as areas not excluded by climate stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-lbam-suitability-recent
-knitr::include_graphics("./LBAM/figure10.png")
+knitr::include_graphics("figure10.png")
 ```
 
 ## **9C. Discussion** {.unlisted}
 
-The LBAM maps show broad changes in predicted phenology over the full period, with many regions experiencing earlier adult emergence and egg hatch. Because LBAM is a multivoltine pest whose development is strongly temperature dependent, earlier seasonal activity could increase the period during which populations can develop and reproduce in environmentally suitable areas. The recent-period maps show that these long-term patterns are not uniform through time, emphasizing the importance of considering both long-term trends and recent climate variability.
+The LBAM maps show broad changes in predicted phenology over the full 44-year period, with many regions experiencing earlier adult emergence and egg hatch. Because LBAM is a multivoltine pest whose development is strongly temperature dependent, earlier seasonal activity could increase the period during which populations can develop and reproduce in environmentally suitable areas. The recent-period maps show that these long-term patterns are not uniform through time, emphasizing the importance of considering both long-term trends and recent climate variability. The combination of decreasing cold stress and increasing heat stress produced relatively broad changes in predicted climatic suitability over the full period. In northern regions, declining cold stress may reduce a major climatic constraint, whereas increasing heat stress in the warmest regions could offset potential suitability gains. The more limited recent-period suitability changes suggest that establishment potential has been comparatively stable in many regions during the shorter period.
 
-The combination of decreasing cold stress and increasing heat stress produced relatively broad changes in predicted climatic suitability over the full period. In northern regions, declining cold stress may reduce a major climatic constraint, whereas increasing heat stress in the warmest regions could offset potential suitability gains. The more limited recent-period suitability changes suggest that establishment potential has been comparatively stable in many regions during the shorter period.
+Previous modeling studies indicated suitable environmental conditions for LBAM across much of the Southeast and along the Pacific coast (`\hyperref[ref-lozier-mills-2011]{Lozier \& Mills 2011}`{=latex}`<a href="#ref-lozier-mills-2011">Lozier &amp; Mills 2011</a>`{=html}, `\hyperref[ref-he-2012]{He et al. 2012}`{=latex}`<a href="#ref-he-2012">He et al. 2012</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Because LBAM does not undergo winter diapause, its distribution and population persistence are likely constrained in colder regions by minimum winter temperatures (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}). Cold tolerance varies among larval instars, with reported lower lethal temperatures ranging from –10.5 °C to –0.9 °C (`\hyperref[ref-burgi-mills-2010]{Bürgi and Mills 2010}`{=latex}`<a href="#ref-burgi-mills-2010">Bürgi and Mills 2010</a>`{=html}), and associations with certain host plants may further increase larval cold tolerance and overwintering survival (`\hyperref[ref-morey-2016]{Morey et al. 2016}`{=latex}`<a href="#ref-morey-2016">Morey et al. 2016</a>`{=html}). In warmer regions, the absence of diapause or other strong seasonal synchronizing cues, such as photoperiod or temperature, allows LBAM to maintain overlapping generations throughout the year (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}). Consistent with this life-history strategy, the DDRP model predicted as many as nine generations per year in portions of the CONUS in 2018, although field observations in California reported an average of 3.27 generations in San Francisco and 4.58 generations in Santa Cruz (`\hyperref[ref-buergi-2011]{Buergi et al. 2011}`{=latex}`<a href="#ref-buergi-2011">Buergi et al. 2011</a>`{=html}, `\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). Beyond temperature, population growth may also be influenced by rainfall and relative humidity, with higher growth rates reported under cooler temperatures and moderate moisture conditions (`\hyperref[ref-danthanarayana-1995]{Danthanarayana 1995}`{=latex}`<a href="#ref-danthanarayana-1995">Danthanarayana 1995</a>`{=html}). Together, these findings indicate that LBAM risk is influenced by multiple interacting environmental factors, including winter temperature, temperature during the growing season, and moisture conditions.
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+Due to the polyphagy of LBAM, it is unlikely to be spatially limited by host plants, though economic damage will likely occur to nursery stock; stone, pome, and citrus fruit orchards; and viticulture operations (`\hyperref[ref-sullivan-2007]{Sullivan 2007}`{=latex}`<a href="#ref-sullivan-2007">Sullivan 2007</a>`{=html}). LBAM is already established in parts of California, where its presence is monitored through grower-based integrated pest management programs (`\hyperref[ref-varela-2021]{Varela et al. 2021}`{=latex}`<a href="#ref-varela-2021">Varela et al. 2021</a>`{=html}). Although USDA-APHIS determined that LBAM had caused no significant damage in commercial agriculture and was no longer a pest of regulatory significance, preventing its further spread remains important for protecting areas where it is not yet established (`\hyperref[ref-usda-aphis-2021]{USDA-APHIS 2021}`{=latex}`<a href="#ref-usda-aphis-2021">USDA-APHIS 2021</a>`{=html}). Historically, LBAM has been intercepted at U.S. ports on *Vaccinium*, *Prunus*, *Malus*, and *Fragaria* material originating from New Zealand and Australia (`\hyperref[ref-sullivan-2007]{Sullivan 2007}`{=latex}`<a href="#ref-sullivan-2007">Sullivan 2007</a>`{=html}), highlighting potential pathways for introduction. In this study, widespread increases in predicted climatic suitability across the Midwest, Pacific Northwest, and parts of California suggest that continued surveillance of nurseries, orchards, and vineyards in these regions could help detect new introductions and prioritize monitoring efforts in areas at risk of establishment.
+
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 ## **9D. References** {.unlisted}
 
@@ -174,7 +174,7 @@ Danthanarayana, W., H. Gu, and S. Ashley. 1995. Population growth potential of *
 <span id="ref-eppo-2024"></span>
 \phantomsection\label{ref-eppo-2024}
 
-EPPO. 2024. *Epiphyas postvittana*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int> (accessed 5 June 2025).
+EPPO. 2024. *Epiphyas postvittana*. EPPO Datasheets on Pests Recommended for Regulation. Online at: <https://gd.eppo.int> (accessed 5 June 2025).
 
 <span id="ref-he-2012"></span>
 \phantomsection\label{ref-he-2012}
@@ -195,6 +195,21 @@ Morey, A. C., R. C. Venette, E. C. Nystrom Santacruz, L. A. Mosca, and W. D. Hut
 \phantomsection\label{ref-suckling-brockerhoff-2010}
 
 Suckling, D. M., and E. G. Brockerhoff. 2010. Invasion biology, ecology, and management of the light brown apple moth (Tortricidae). Annual Review of Entomology 55:285–306.
+
+<span id="ref-sullivan-2007"></span>
+\phantomsection\label{ref-sullivan-2007}
+
+Sullivan, M. 2007. CPHST Pest Datasheet for *Epiphyas postvittana*. USDA-APHIS-PPQ-CPHST (updated November 2014). Available online: <https://download.ceris.purdue.edu/file/3067> (accessed 11 June 2025).
+
+<span id="ref-usda-aphis-2021"></span>
+\phantomsection\label{ref-usda-aphis-2021}
+
+USDA-APHIS. 2021. APHIS Removes the Federal Domestic Quarantine for Light Brown Apple Moth (*Epiphyas postvittana*) and Interstate Movement Restrictions. Federal Order DA-2021-29, 3 December 2021. U.S. Department of Agriculture, Animal and Plant Health Inspection Service. Available online: <https://www.aphis.usda.gov/media/document/6678/file> (accessed 12 November 2026).
+
+<span id="ref-varela-2021"></span>
+\phantomsection\label{ref-varela-2021}
+
+Varela, L. G., D. R. Haviland, W. J. Bentley, L. J. Bettiga, K. M. Daane, R. J. Smith, L. R. Wunderlich, and F. G. Zalom. 2021. Light brown apple moth. UC IPM Pest Management Guidelines: Grape. UC ANR Publication 3448. University of California Agriculture and Natural Resources, Davis, CA. Available online: <https://ipm.ucanr.edu/agriculture/grape/light-brown-apple-moth> (accessed 22 December 2026).
 
 <span id="ref-zimmerman-1978"></span>
 \phantomsection\label{ref-zimmerman-1978}

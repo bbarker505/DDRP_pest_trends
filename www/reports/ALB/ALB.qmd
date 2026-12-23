@@ -256,7 +256,7 @@ Predictions of phenology and climatic suitability for ALB show clear, directiona
 
 Declines in predicted cold stress across northern and high-elevation regions—including parts of the Northeast and Midwest—may indicate increasing potential for overwinter survival in ALB. These regions may be especially vulnerable because of the high abundance of preferred host species for ALB, particularly maple (`\hyperref[ref-smith-wu-2008]{Smith and Wu 2008}`{=latex}`<a href="#ref-smith-wu-2008">Smith and Wu 2008</a>`{=html}; `\hyperref[ref-berland-elliott-2014]{Berland and Elliot 2014}`{=latex}`<a href="#ref-berland-elliott-2014">Berland and Elliot 2014</a>`{=html}). Thus, surveyors and managers may want to increase the prioritization of areas such as northern New England and Michigan. Although significant increases in heat stress—and corresponding reductions in establishment risk—are predicted for the hottest parts of the Southwest, risk in this region is likely already constrained by the relatively low density of hardwood forests.
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. For example, increases in predicted cold stress in parts of the north-central United States may reflect this region's departure from the broader warming pattern during the more recent period, with some areas experiencing cooler conditions relative to the preceding years (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}).
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 \vspace{1.5em}
 
@@ -336,11 +336,6 @@ Li W, and C. Wu. 1993. Species, Distributions, and Host Plants of the Longhorned
 \phantomsection\label{ref-kappel-2017}
 
 Kappel, A. P., R. T. Trotter, M. A. Keena, J. Rogan, and C. A. Williams. 2017. Mapping of the Asian longhorned beetle's time to maturity and risk to invasion at contiguous United States extent. Biological Invasions 19:1999--2013.
-
-<span id="ref-ncei-2021"></span>
-\phantomsection\label{ref-ncei-2021}
-
-National Centers for Environmental Information (NCEI). 2021. U.S. Climate Normals. National Oceanic and Atmospheric Administration, National Centers for Environmental Information. Available online: <https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals> (accessed 7 October 2026).
 
 <span id="ref-nowak-2001"></span>
 \phantomsection\label{ref-nowak-2001}

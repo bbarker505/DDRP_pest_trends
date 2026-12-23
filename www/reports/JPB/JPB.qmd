@@ -142,7 +142,11 @@ A model for JPB developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
+<<<<<<< Updated upstream
 Predicted adult emergence and egg hatch for JPB shifted significantly (P < 0.01) earlier across large portions of CONUS over the entire period (1981–2025), including most East Coast states, parts of the South and Midwest, and the Intermountain West (@fig-jpb-emergence, @fig-jpb-egg-hatch). In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Northeast and Intermountain West. 
+=======
+Trends in predicted first adult emergence and egg hatch for JPB over the 44-year period (1981–2025) were predominantly negative across most of the CONUS, indicating that both phenological events shifted earlier over time (@fig-jpb-emergence, @fig-jpb-egg-hatch). Statistically significant shifts (P < 0.1) were observed in most areas except for the Northern Interior as well as the southern Great Plains and portions of the Great Lakes region. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Northeast and Intermountain region. Later phenological events were observed in very small areas of the Northern Interior and California but were not statistically significant.  
+>>>>>>> Stashed changes
 
 ```{r}
 #| echo: false
@@ -188,7 +192,11 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
+<<<<<<< Updated upstream
 Significant trends in predicted cold stress for JPB over the entire 44-year period (1981–2025) were predominantly negative (@fig-jpb-cold-stress), indicating a general decrease in cold stress over time. In contrast, significant trends in heat stress were largely positive across portions of the South and West, indicating increasing heat stress (@fig-jpb-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for JPB increased in Minnesota, but decreased in portions of the Southwest (@fig-jpb-suitability). However, these changes were statistically significant only in parts the Southwest and California, suggesting that changes in predicted heat stress may reduce the likelihood of JPB establishment in these areas.
+=======
+Significant trends in predicted cold stress for JPB over the entire 44-year period (1981–2025) were predominantly negative across the northern CONUS, indicating a general decrease in cold stress over time (@fig-jpb-cold-stress). In particular, significant decreases were observed in the Northeast and the Great Lakes and Intermountain West regions. In contrast, significant trends in heat stress were largely positive across portions of the South, West, and Great Plains, indicating increasing heat stress (@fig-jpb-heat-stress). Statistically significant increases to heat stress were more spatially limited, excluding the Great Plains; small pockets of significant decreases to heat stress were observed in the Southeast. When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Consistent with these trends, suitability for JPB increased in Minnesota, but decreased in portions of California, the Southwest and Texas (@fig-jpb-suitability). However, these changes were statistically significant only in parts the Southwest and California, suggesting that changes in predicted heat stress may reduce the likelihood of JPB establishment in these areas.
+>>>>>>> Stashed changes
 
 ```{r}
 #| echo: false

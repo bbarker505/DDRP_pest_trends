@@ -256,7 +256,11 @@ Although warmer growing-season temperatures can advance ASRB emergence and incre
 
 The climate-stress maps showed regional changes in both cold and heat stress, but these changes produced little statistically significant change in predicted climatic suitability. This distinction is important because changes in individual stress variables do not necessarily translate into changes in establishment likelihood when the modeled conditions remain within the suitable range. Decreasing cold stress in portions of the northern United States and could reduce a temperature-related limitation on establishment, whereas increasing heat stress in parts of the Southwest and California could impose greater climatic constraints. However, because the climatic-suitability maps showed very few significant changes, these stress trends did not translate into widespread changes in predicted establishment likelihood.
 
+<<<<<<< Updated upstream
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+=======
+The climate-stress maps showed regional changes in both cold and heat stress, but these changes produced little statistically significant change in predicted climatic suitability. This distinction is important because changes in individual stress variables do not necessarily translate into changes in establishment likelihood when the modeled conditions remain within the suitable range. Decreasing cold stress in portions of the northern United States could reduce a temperature-related limitation on establishment, whereas increasing heat stress in parts of the Southwest and California could impose greater climatic constraints. However, because the climatic suitability maps showed very few significant changes, these stress trends did not translate into widespread changes in predicted establishment likelihood.
+>>>>>>> Stashed changes
 
 ## **2D. References** {.unlisted}
 
@@ -321,6 +325,14 @@ Meng, X. F., M. Shi, and X. X. Chen. 2008. Population genetic structure of *Chil
 
 Muralidharan, K., and I. C. Pasalu. 2006. Assessments of crop losses in rice ecosystems due to stem borer damage (Lepidoptera: Pyralidae). Crop Protection 25:409–417.
 
+<<<<<<< Updated upstream
+=======
+<span id="ref-ngoan-1971"></span>
+\phantomsection\label{ref-ngoan-1971}
+
+Ngoan, N. D. 1971. Recent Progress in Rice Insect Research in Vietnam. Pages 133–141 *in* Proceedings of a Symposium on Rice Insects, July 19-24, 1971. Tropical Agriculture Research Center, Tokyo, Japan.
+
+>>>>>>> Stashed changes
 <span id="ref-rahman-2004"></span>
 \phantomsection\label{ref-rahman-2004}
 
