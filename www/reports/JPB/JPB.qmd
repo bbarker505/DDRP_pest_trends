@@ -132,7 +132,7 @@ format:
 
 ## **7A. Introduction** {.unlisted}
 
-Native to Japan, the Japanese beetle (JPB), *Popillia japonica* Newman (Coleoptera: Scarabaeidae), is a highly polyphagous pest with a host range exceeding 400 plant species, including food crops, fruit trees, turfgrass, and ornamental plant (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}, `\hyperref[ref-tayeh-2023]{Tayeh et al. 2023}`{=latex}`<a href="#ref-tayeh-2023">Tayeh et al. 2023</a>`{=html}). Since its initial detection in the United States in 1916 in New Jersey, JPB has spread widely across the eastern and central regions of the country, as well as parts of eastern Canada (`\hyperref[ref-dickerson-1918]{Dickerson and Weiss 1918}`{=latex}`<a href="#ref-dickerson-1918">Dickerson and Weiss 1918</a>`{=html}, `\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}, `\hyperref[ref-althoff-rice-2022]{Althoff and Rice 2022}`{=latex}`<a href="#ref-althoff-rice-2022">Althoff and Rice 2022</a>`{=html}). Although isolated infestations have been successfully eradicated in several western states, including Nevada and California, the beetle persists in localized areas of the Pacific Northwest, including parts of Colorado, British Columbia, Washington, and Oregon (`\hyperref[ref-althoff-rice-2022]{Althoff and Rice 2022}`{=latex}`<a href="#ref-althoff-rice-2022">Althoff and Rice 2022</a>`{=html}, `\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}, `\hyperref[ref-stoven-2021]{Stoven et al. 2021}`{=latex}`<a href="#ref-stoven-2021">Stoven et al. 2021</a>`{=html}). Total associated costs of JPB in the United States are estimated at $460 million annually, with $234 million a year spent on control and turf replacement costs (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-usda-aphis-2015]{USDA-APHIS 2015}`{=latex}`<a href="#ref-usda-aphis-2015">USDA-APHIS 2015</a>`{=html}).
+Native to Japan, the Japanese beetle (JPB), *Popillia japonica* Newman (Coleoptera: Scarabaeidae), is a highly polyphagous pest with a host range exceeding 400 plant species, including food crops, fruit trees, turfgrass, and ornamental plants (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}, `\hyperref[ref-tayeh-2023]{Tayeh et al. 2023}`{=latex}`<a href="#ref-tayeh-2023">Tayeh et al. 2023</a>`{=html}). Since its initial detection in the United States in 1916 in New Jersey, JPB has spread widely across the eastern and central regions of the country, as well as parts of eastern Canada (`\hyperref[ref-dickerson-1918]{Dickerson and Weiss 1918}`{=latex}`<a href="#ref-dickerson-1918">Dickerson and Weiss 1918</a>`{=html}, `\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}, `\hyperref[ref-althoff-rice-2022]{Althoff and Rice 2022}`{=latex}`<a href="#ref-althoff-rice-2022">Althoff and Rice 2022</a>`{=html}). Although isolated infestations have been successfully eradicated in several western states, including Nevada and California, the beetle persists in localized areas of the Pacific Northwest, including parts of Colorado, British Columbia, Washington, and Oregon (`\hyperref[ref-althoff-rice-2022]{Althoff and Rice 2022}`{=latex}`<a href="#ref-althoff-rice-2022">Althoff and Rice 2022</a>`{=html}, `\hyperref[ref-eppo-2025]{EPPO 2025}`{=latex}`<a href="#ref-eppo-2025">EPPO 2025</a>`{=html}, `\hyperref[ref-stoven-2021]{Stoven et al. 2021}`{=latex}`<a href="#ref-stoven-2021">Stoven et al. 2021</a>`{=html}). Total associated costs of JPB in the United States are estimated at $460 million annually, with $234 million a year spent on control and turf replacement costs (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-usda-aphis-2015]{USDA-APHIS 2015}`{=latex}`<a href="#ref-usda-aphis-2015">USDA-APHIS 2015</a>`{=html}).
 
 A model for JPB developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The full set of model parameters for JPB, including developmental temperature thresholds, degree-day requirements for individual life stages, and climate stress thresholds and limits, are available at USPest.org (`\hyperref[ref-barker-coop-2024]{Barker and Coop 2024}`{=latex}`<a href="#ref-barker-coop-2024">Barker and Coop 2024</a>`{=html}).
 
@@ -142,11 +142,7 @@ A model for JPB developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-<<<<<<< Updated upstream
-Predicted adult emergence and egg hatch for JPB shifted significantly (P < 0.01) earlier across large portions of CONUS over the entire period (1981–2025), including most East Coast states, parts of the South and Midwest, and the Intermountain West (@fig-jpb-emergence, @fig-jpb-egg-hatch). In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Northeast and Intermountain West. 
-=======
 Trends in predicted first adult emergence and egg hatch for JPB over the 44-year period (1981–2025) were predominantly negative across most of the CONUS, indicating that both phenological events shifted earlier over time (@fig-jpb-emergence, @fig-jpb-egg-hatch). Statistically significant shifts (P < 0.1) were observed in most areas except for the Northern Interior as well as the southern Great Plains and portions of the Great Lakes region. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.5 days per year, with some of the largest declines occurring at higher elevations in the Northeast and Intermountain region. Later phenological events were observed in very small areas of the Northern Interior and California but were not statistically significant.  
->>>>>>> Stashed changes
 
 ```{r}
 #| echo: false
@@ -168,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for JPB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period. Significant trends were similar in magnitude but less spatially extensive (@fig-jpb-emergence-recent, @fig-jpb-egg-hatch-recent), occurring mostly in East Coast states and the Upper Midwest. Most trends in the West were not were not significant. In contrast to the longer-term trends, some  isolated areas of the West, primarily in the southern Intermountain West, exhibited significant trends toward later phenological events.
+Trends in predictions of first adult emergence and egg hatch for JPB over the recent 24-year period (2001–2025) were partially consistent with those observed over the 1981–2025 period (@fig-jpb-emergence-recent, @fig-jpb-egg-hatch-recent). Although earlier trends were still observed across most of the CONUS, later events expanded across the West. Significant earlier trends were more spatially limited to the Eastern Seaboard and Midwest though similar in magnitude. Most trends in the West were not were not significant. In contrast to the longer-term trends, some isolated areas of the interior West, primarily in the southern Intermountain West, exhibited significant trends toward later phenological events.
 
 ```{r}
 #| echo: false
@@ -192,11 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-<<<<<<< Updated upstream
-Significant trends in predicted cold stress for JPB over the entire 44-year period (1981–2025) were predominantly negative (@fig-jpb-cold-stress), indicating a general decrease in cold stress over time. In contrast, significant trends in heat stress were largely positive across portions of the South and West, indicating increasing heat stress (@fig-jpb-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for JPB increased in Minnesota, but decreased in portions of the Southwest (@fig-jpb-suitability). However, these changes were statistically significant only in parts the Southwest and California, suggesting that changes in predicted heat stress may reduce the likelihood of JPB establishment in these areas.
-=======
 Significant trends in predicted cold stress for JPB over the entire 44-year period (1981–2025) were predominantly negative across the northern CONUS, indicating a general decrease in cold stress over time (@fig-jpb-cold-stress). In particular, significant decreases were observed in the Northeast and the Great Lakes and Intermountain West regions. In contrast, significant trends in heat stress were largely positive across portions of the South, West, and Great Plains, indicating increasing heat stress (@fig-jpb-heat-stress). Statistically significant increases to heat stress were more spatially limited, excluding the Great Plains; small pockets of significant decreases to heat stress were observed in the Southeast. When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Consistent with these trends, suitability for JPB increased in Minnesota, but decreased in portions of California, the Southwest and Texas (@fig-jpb-suitability). However, these changes were statistically significant only in parts the Southwest and California, suggesting that changes in predicted heat stress may reduce the likelihood of JPB establishment in these areas.
->>>>>>> Stashed changes
 
 ```{r}
 #| echo: false
@@ -227,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Statistically significant trends in predicted heat and cold stress for JPB during the recent period (2001–2025) were more spatially limited than those observed over the entire period (1981–2025) (@fig-jpb-cold-stress-recent, @fig-jpb-heat-stress-recent). Areas with significant increases in heat stress were generally consistent between the two periods, whereas several areas that exhibited significant decreases in cold stress over the entire period, including the Great Lakes region, no longer showed significant trends. Conversely, parts of the Great Plains and Rocky Mountains exhibited significant increases in cold stress during the recent period. Trends in predicted climatic suitability were broadly consistent with those observed over the entire period but were less spatially extensive, with significant decreases in suitability confined to isolated areas of the Southwest and California, where heat stress increased (@fig-jpb-suitability-recent).
+Statistically significant trends in predicted heat and cold stress for JPB during the recent period (2001–2025) were more spatially limited than those observed over the entire period (1981–2025) (@fig-jpb-cold-stress-recent, @fig-jpb-heat-stress-recent). Increase to cold stress were observed across the Northern Interior into the Great Plains, while decreases occurred in the Northeast and the Great Lakes and Intermountain regions. Statistically significant results followed the same pattern though spatially limited. In contrast, increases to heat stress were observed in Texas and the Southwest, while decreases were observed across the Great Plains. Significant changes to heat stress were limited mainly to the Southwest. Trends in predicted climatic suitability were broadly consistent with those observed over the entire period but were less spatially extensive, with significant decreases in suitability confined to isolated areas of the Southwest and California where heat stress had increased (@fig-jpb-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -260,9 +252,9 @@ knitr::include_graphics("figure10.png")
 
 Because JPB is widely established across much of the East and Midwest, trends toward earlier predicted adult emergence and egg hatch could have practical implications for monitoring and management. Pest managers may need to adjust the timing of seasonal activities to maintain their effectiveness. For example, traps targeting adult beetles may need to be deployed earlier to improve early detection of new infestations, while insecticide treatments targeting larvae may need to be applied earlier because first- and second-instar larvae are more susceptible to insecticides than older larvae. Similarly, releases of larval parasitoids, such as *Tiphia vernalis* (Rohwer), may need to be timed to coincide with earlier larval development.
 
-A trend toward earlier phenological events could increase the likelihood of univoltinism in cooler regions. Although JPB is generally univoltine in the United States, semivoltinism has been reported in colder areas, such as New England, where larvae overwinter a second winter as second or third instars in the soil, typically beneath managed turfgrass (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-vittum-1986]{Vittum 1986}`{=latex}`<a href="#ref-vittum-1986">Vittum 1986</a>`{=html}). Consistent with field observations, a CLIMEX model predicted univoltinism across most of the beetle’s current North American range, but semivoltinism in the Northeast and along the United States–Canada border (`\hyperref[ref-kistner-thomas-2019]{Kistner-Thomas 2019}`{=latex}`<a href="#ref-kistner-thomas-2019">Kistner-Thomas 2019</a>`{=html}). 
+A trend toward earlier phenological events could increase the likelihood of univoltinism in cooler regions. Although JPB is generally univoltine in the United States, semivoltinism has been reported in colder areas, such as New England, where larvae overwinter a second winter as second or third instars in the soil, typically beneath managed turfgrass (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-vittum-1986]{Vittum 1986}`{=latex}`<a href="#ref-vittum-1986">Vittum 1986</a>`{=html}). Consistent with field observations, a CLIMEX model predicted univoltinism across most of the beetle’s current North American range, but semivoltinism in the Northeast and along the United States–Canada border (`\hyperref[ref-kistner-thomas-2019]{Kistner-Thomas 2019}`{=latex}`<a href="#ref-kistner-thomas-2019">Kistner-Thomas 2019</a>`{=html}). Significant earlier phenological events predicted throughout the Pacific Northwest by this study in particular may pertain to the ongoing spread and eradication efforts of the beetle across Oregon and Washington state (`\hyperref[ref-stoven-2021]{Stoven et al. 2021}`{=latex}`<a href="#ref-stoven-2021">Stoven et al. 2021</a>`{=html}, `\hyperref[ref-zhu-et-al-2023]{Zhu et al. 2023}`{=latex}`<a href="#ref-zhu-et-al-2023">Zhu et al. 2023</a>`{=html}).
 
-Although cold stress declined for JPB in northern and high-elevation regions of the CONUS, these changes did not translate into significant shifts in predicted establishment risk. However, previous research linked JPB occurrence at its expanding range edge in the Midwest and Great Plains to minimum temperatures and long-term weather trends (`\hyperref[ref-kucherov-2025]{Kucherov et al. 2025}`{=latex}`<a href="#ref-kucherov-2025">Kucherov et al. 2025</a>`{=html}), suggesting that changes in cold stress could influence its distribution over time. Declining cold stress may also reduce the effectiveness of *Ovavesicula popilliae*, a microsporidian biocontrol agent that increases JPB larval mortality under cold overwintering conditions (`\hyperref[ref-smitley-2026]{Smitley et al. 2026}`{=latex}`<a href="#ref-smitley-2026">Smitley et al. 2026</a>`{=html}). In contrast, Kucherov *et al.* (`\hyperlink{ref-kucherov-2025}{2025}`{=latex}`<a href="#ref-kucherov-2025">2025</a>`{=html}) found negative associations between JPB occurrence and maximum temperature, consistent with our finding of significant declines in predicted climatic suitability across the Southwest and California, where heat stress increased over both the entire (1981–2025) and recent (2001–2025) periods. These declines also align with evidence that JPB survival is low under hot, dry conditions (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-vittum-1986]{Vittum 1986}`{=latex}`<a href="#ref-vittum-1986">Vittum 1986</a>`{=html}, `\hyperref[ref-allsopp-1996]{Allsopp 1996}`{=latex}`<a href="#ref-allsopp-1996">Allsopp 1996</a>`{=html}).
+Although cold stress declined for JPB in northern and high-elevation regions of the CONUS, these changes did not translate into significant shifts in predicted establishment risk. However, previous research linked JPB occurrence at its expanding range edge in the Midwest and Great Plains, where corn and soy crops are at great risk, to minimum temperatures and long-term weather trends (`\hyperref[ref-kucherov-2025]{Kucherov et al. 2025}`{=latex}`<a href="#ref-kucherov-2025">Kucherov et al. 2025</a>`{=html}), suggesting that changes in cold stress could influence its distribution over time. Declining cold stress may also reduce the effectiveness of *Ovavesicula popilliae*, a microsporidian biocontrol agent that increases JPB larval mortality under cold overwintering conditions (`\hyperref[ref-smitley-2026]{Smitley et al. 2026}`{=latex}`<a href="#ref-smitley-2026">Smitley et al. 2026</a>`{=html}). In contrast, Kucherov *et al.* (`\hyperlink{ref-kucherov-2025}{2025}`{=latex}`<a href="#ref-kucherov-2025">2025</a>`{=html}) found negative associations between JPB occurrence and maximum temperature, consistent with this study's finding of significant declines in predicted climatic suitability across the Southwest and California, where heat stress increased over both the entire (1981–2025) and recent (2001–2025) periods. These declines also align with evidence that JPB survival is low under hot, dry conditions (`\hyperref[ref-fleming-1972]{Fleming 1972}`{=latex}`<a href="#ref-fleming-1972">Fleming 1972</a>`{=html}, `\hyperref[ref-vittum-1986]{Vittum 1986}`{=latex}`<a href="#ref-vittum-1986">Vittum 1986</a>`{=html}, `\hyperref[ref-allsopp-1996]{Allsopp 1996}`{=latex}`<a href="#ref-allsopp-1996">Allsopp 1996</a>`{=html}).
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
@@ -277,22 +269,22 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 <span id="ref-allsopp-1996"></span>
 \phantomsection\label{ref-allsopp-1996}
 
-Allsopp, P. G. 1996. Japanese beetle, *Popillia japonica* Newman (Coleoptera: Scarabaeidae): rate of movement and potential distribution of an immigrant species. The Coleopterists Bulletin 50:81–95.
+Allsopp, P. G. 1996. Japanese beetle, *Popillia japonica* Newman (Coleoptera: Scarabaeidae): Rate of movement and potential distribution of an immigrant species. The Coleopterists Bulletin 50:81–95.
 
 <span id="ref-althoff-rice-2022"></span>
 \phantomsection\label{ref-althoff-rice-2022}
 
-Althoff, E. R., and K. B. Rice. 2022. Japanese beetle (Coleoptera: Scarabaeidae) invasion of North America: history, ecology, and management. Journal of Integrated Pest Management 13:1–11.
+Althoff, E. R., and K. B. Rice. 2022. Japanese beetle (Coleoptera: Scarabaeidae) invasion of North America: History, ecology, and management. Journal of Integrated Pest Management 13:1–11.
 
 <span id="ref-barker-coop-2024"></span>
 \phantomsection\label{ref-barker-coop-2024}
 
-Barker, B. S., and L. Coop. 2024. Japanese beetle, *Popillia japonica*. Phenology/degree-day and climate suitability model analysis for USPEST.ORG. Prepared for National Institute of Food and Agriculture, Agriculture and Food Research Initiative, and Tactical Sciences for Agricultural Biosecurity. Vs. 1.0 (11/22/24). Available online: <https://uspest.org/CAPS/Popillia_japonica_white_paper.pdf> (accessed 29 May 2025).
+Barker, B. S., and L. Coop. 2024. Japanese Beetle, *Popillia japonica*. Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for National Institute of Food and Agriculture, Agriculture and Food Research Initiative, and Tactical Sciences for Agricultural Biosecurity. Vs. 1.0 (11/22/24). Available online: <https://uspest.org/CAPS/Popillia_japonica_white_paper.pdf> (accessed 29 May 2025).
 
 <span id="ref-della-rocca-milanesi-2022"></span>
 \phantomsection\label{ref-della-rocca-milanesi-2022}
 
-Della Rocca, F., and P. Milanesi. 2022. The new dominator of the world: modeling the global distribution of the Japanese beetle under land use and climate change scenarios. Land 11:567.
+Della Rocca, F., and P. Milanesi. 2022. The new dominator of the world: Modeling the global distribution of the Japanese beetle under land use and climate change scenarios. Land 11:567.
 
 <span id="ref-dickerson-1918"></span>
 \phantomsection\label{ref-dickerson-1918}
@@ -302,7 +294,7 @@ Dickerson, E.L. and Weiss H.B. (1918). *Popillia japonica* Newman, a recently in
 <span id="ref-eppo-2025"></span>
 \phantomsection\label{ref-eppo-2025}
 
-EPPO. 2025. *Popillia japonica*. EPPO datasheets on pests recommended for regulation. Available online: <https://gd.eppo.int> (accessed 5 August 2025).
+EPPO. 2025. *Popillia japonica*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int> (accessed 5 August 2025).
 
 <span id="ref-fleming-1972"></span>
 \phantomsection\label{ref-fleming-1972}
@@ -337,7 +329,7 @@ Pulighe, G., F. Lupia, and V. Manente. 2025. Climate-driven invasion risks of Ja
 <span id="ref-pulighe-2025"></span>
 \phantomsection\label{ref-smitley-2026}
 
-Smitley D, Krischik V, Lewis P, Nomura Y, Cranshaw W, Deans C, Parkanzky E, Guédot C, Hajek AE. 2026. Biological and microbial control: increasing prevalence of *Ovavesicula popilliae* (Microsporidia), a pathogen of Japanese beetle (Coleoptera: Scarabaeidae), in the Midwest and North-central United States from 1999 to 2025. Journal of Economic Entomology:toag249.
+Smitley D, Krischik V, Lewis P, Nomura Y, Cranshaw W, Deans C, Parkanzky E, Guédot C, Hajek AE. 2026. Biological and microbial control: Increasing prevalence of *Ovavesicula popilliae* (Microsporidia), a pathogen of Japanese beetle (Coleoptera: Scarabaeidae), in the Midwest and North-Central United States from 1999 to 2025. Journal of Economic Entomology 119:3939-3951.
 
 <span id="ref-stoven-2021"></span>
 \phantomsection\label{ref-stoven-2021}
@@ -347,17 +339,22 @@ Stoven, H., J. Rendon, and G. Langellotto-Rhodaback. 2021. Japanese Beetles in O
 <span id="ref-tayeh-2023"></span>
 \phantomsection\label{ref-tayeh-2023}
 
-Tayeh, C., C. Poggi, N. Desneuex, H. Jactel, and F. Verheggen. 2023. Host plants of *Popillia japonica*: a review. Data INRAE. Available online: <https://doi.org/10.57745/SXZNQF> (accessed 29 May 2025).
+Tayeh, C., C. Poggi, N. Desneuex, H. Jactel, and F. Verheggen. 2023. Host Plants of *Popillia japonica*: A Review. Data INRAE. Available online: <https://doi.org/10.57745/SXZNQF> (accessed 29 May 2025).
 
 <span id="ref-usda-aphis-2015"></span>
 \phantomsection\label{ref-usda-aphis-2015}
 
-USDA-APHIS. 2015. Managing the Japanese beetle: A homeowner’s handbook. APHIS Publication 81-25-003. United States Department of Agriculture, Animal and Plant Health Inspection Service, Washington D.C. Available online: <https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf> (accessed 5 Feb 2025).
+USDA-APHIS. 2015. Managing the Japanese Beetle: A Homeowner’s Handbook. APHIS Publication 81-25-003. United States Department of Agriculture, Animal and Plant Health Inspection Service, Washington D.C. Available online: <https://www.aphis.usda.gov/sites/default/files/JBhandbook.pdf> (accessed 5 Feb 2025).
 
 <span id="ref-vittum-1986"></span>
 \phantomsection\label{ref-vittum-1986}
 
 Vittum, P. J. 1986. Biology of the Japanese beetle (Coleoptera: Scarabaeidae) in eastern Massachusetts. Journal of Economic Entomology 79:387–391.
+
+<span id="ref-zhu-et-al-2023"></span>
+\phantomsection\label{ref-zhu-et-al-2023}
+
+Zhu, G., L. C. Oeller, R. Wojahn, C. Acosta, J. M. Milnes, and D. W. Crowder. 2023. Potential distribution and spread of Japanese beetle in Washington State. Journal of Economic Entomology 116:1458–1463.
 
 \par
 \endgroup
