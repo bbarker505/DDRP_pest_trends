@@ -142,13 +142,13 @@ A model for TABS developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for TABS over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-tabs-emergence, @fig-tabs-egg-hatch). Statistically significant (P < 0.1) earlier phenology was predicted across parts of the East, Southwest, California, and the Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.7 days per year. Trends toward later phenology occurred in a some isolated areas of the Great Plains, Intermountain West, and Pacific Northwest but most were not statistically significant.
+Trends in predicted first adult emergence and egg hatch for TABS over the 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time (@fig-tabs-emergence, @fig-tabs-egg-hatch). Statistically significant (P < 0.1) earlier phenology was predicted across parts of the East, Southwest, California, and the Pacific Northwest. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.7 days per year. Trends toward later phenology occurred in some isolated areas of the Great Plains, Intermountain West, and Pacific Northwest, but most were not statistically significant.
 
 ```{r}
 #| echo: false
 #| out-width: 70%
 #| fig-align: center
-#| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for TABS across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant."
+#| fig-cap: "Changes (days/year) in predicted dates of first adult emergence for TABS across the CONUS over the entire 44-year period (1981–2025). Maps show (A) all changes and (B) statistically significant changes (P < 0.1); areas shown in gray are not statistically significant. Areas shown as 0 in (B) had significant trends but very small changes."
 #| label: fig-tabs-emergence
 knitr::include_graphics("figure1.png")
 ```
@@ -164,7 +164,7 @@ knitr::include_graphics("figure2.png")
 
 #### **Recent period: 2001--2025**
 
-Trends in predictions of first adult emergence and egg hatch for TABS over the recent 24-year period (2001–2025) were mostly inconsistent with those observed over the 1981–2025 period. More here. Significantly later phenology was predicted across portions of the Lower Great Plains and isolated areas throughout the West (@fig-tabs-emergence-recent, @fig-tabs-egg-hatch-recent). Significant changes were relatively localized, particularly in the central and eastern United States.
+Trends in predictions of first adult emergence and egg hatch for TABS over the recent 24-year period (2001–2025) were mostly inconsistent with those observed over the 1981–2025 period (@fig-tabs-emergence-recent, @fig-tabs-egg-hatch-recent). While some areas of the Southeast and the Great Lakes and Intermountain regions demonstrated earlier trends, trends of up to 1.5 days later appeared over the rest of CONUS. Significantly later phenology was predicted across localized portions of the lower Great Plains and isolated areas throughout the West. Significant later changes were limited to small pockets in the East and California. 
 
 ```{r}
 #| echo: false
@@ -188,7 +188,7 @@ knitr::include_graphics("figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Over the entire 44-year period (1981–2025), predicted cold stress for TABS decreased across much of the CONUS, with significant decreases especially evident in the Upper Midwest, Northeast, and the Intermountain West (@fig-tabs-cold-stress). Predicted heat stress significantly increased throughout parts of the Southwest, California, and Pacific Northwest (@fig-tabs-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for TABS increased across a band at *ca*. X-X N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. 
+Over the entire 44-year period (1981–2025), predicted cold stress for TABS decreased across much of the CONUS, with significant decreases especially evident evident in the Great Lakes region, the Midwest, the Northeast, and the Intermountain West (@fig-tabs-cold-stress). Predicted heat stress increased throughout the Southwest, California, and Pacific Northwest; significant increases were more spatially limited in the same regions (@fig-tabs-heat-stress). When annual accumulated stress units exceed limits specified in DDRP models, climatic suitability may change. Climatic suitability for TABS increased across a band at *ca.* 35&ndash;40&deg; N in the East and isolated areas of the Intermountain West owing to decreasing cold stress. Observed significant changes to climatic suitability followed the same pattern.
 
 ```{r}
 #| echo: false
@@ -219,7 +219,7 @@ knitr::include_graphics("figure7.png")
 
 #### **Recent period: 2001--2025**
 
-Many areas that exhibited significant decreases in cold stress for TABS over 1981–2025 no longer showed significant trends during the recent period. These areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-tabs-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-tabs-heat-stress-recent). Only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025 exhibited significant trends over 2001–2025 (@fig-tabs-suitability-recent).
+Many areas that exhibited significant decreases in cold stress for TABS over 1981–2025 no longer showed significant trends during the recent period, despite the majority of CONUS experiencing decreasing cold stress. These significant areas were concentrated in scattered patches across the Northeast, Southeast, Southwest, and Intermountain West (@fig-tabs-cold-stress-recent). Significant increases in predicted cold stress occurred in a few small, isolated areas of the Northwest. Areas with significant increases in heat stress were concentrated in the Southwest, particularly Texas, whereas parts of California showed significant decreases (@fig-tabs-heat-stress-recent). While changes to climatic suitability roughly matched that of the full period, only parts of the areas predicted to have significantly increasing climatic suitability over 1981–2025, mainly in the Southeast, exhibited significant trends over 2001–2025 (@fig-tabs-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -256,6 +256,8 @@ The increase in predicted climatic suitability across portions of the southern a
 
 Higher temperatures generally promote TABS development and abundance, while moisture availability can also influence its survival and population abundance (`\hyperref[ref-cherif-2019]{Cherif et al. 2019}`{=latex}`<a href="#ref-cherif-2019">Cherif et al. 2019</a>`{=html}, `\hyperref[ref-tonnang-2015]{Tonnang et al. 2015}`{=latex}`<a href="#ref-tonnang-2015">Tonnang et al. 2015</a>`{=html}, `\hyperref[ref-sylla-2018]{Sylla et al. 2018}`{=latex}`<a href="#ref-sylla-2018">Sylla et al. 2018</a>`{=html}, `\hyperref[ref-bacci-2021]{Bacci et al. 2021}`{=latex}`<a href="#ref-bacci-2021">Bacci et al. 2021</a>`{=html}). Occurrence records from Africa suggest that TABS can persist under relatively hot and dry conditions when host plants are available, although low soil moisture and cold winters may limit survival (`\hyperref[ref-tonnang-2015]{Tonnang et al. 2015}`{=latex}`<a href="#ref-tonnang-2015">Tonnang et al. 2015</a>`{=html}). In Brazil, low rainfall has been associated with higher pest abundance, whereas reduced abundance during the rainy season in Senegal was attributed primarily to limited host-plant availability, suggesting that relationships between moisture and TABS abundance may depend on host availability (`\hyperref[ref-sylla-2018]{Sylla et al. 2018}`{=latex}`<a href="#ref-sylla-2018">Sylla et al. 2018</a>`{=html}, `\hyperref[ref-bacci-2021]{Bacci et al. 2021}`{=latex}`<a href="#ref-bacci-2021">Bacci et al. 2021</a>`{=html}). Multiple species distribution models predict suitable conditions for TABS throughout the southeastern United States and along much of the Pacific Coast (`\hyperref[ref-santana-2019]{Santana et al. 2019}`{=latex}`<a href="#ref-santana-2019">Santana et al. 2019</a>`{=html}, `\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-ponti-2021]{Ponti et al. 2021}`{=latex}`<a href="#ref-ponti-2021">Ponti et al. 2021</a>`{=html}, `\hyperref[ref-marchioro-krechemer-2024]{Marchioro and Krechemer 2024}`{=latex}`<a href="#ref-marchioro-krechemer-2024">Marchioro and Krechemer 2024</a>`{=html}, `\hyperref[ref-gao-2025]{Gao et al. 2025}`{=latex}`<a href="#ref-gao-2025">Gao et al. 2025</a>`{=html}, `\hyperref[ref-nitta-2025]{Nitta et al. 2025}`{=latex}`<a href="#ref-nitta-2025">Nitta et al. 2025</a>`{=html}). 
 
+Suitable conditions may overlap with regions of high tomato production, such as California and Florida (USDA-APHIS-PPQ 2022). However, other solanaceous crops are grown commercially across the U.S. and solanaceous plants are common in home gardens; thus, TABS is unlikely to be limited by host availability (). TABS was intercepted four times at U.S. ports between 2013 and 2019, on tomato fruit in passenger baggage from Lebanon (2013) and India (2017), on imported tile from Italy (2016), and on imported cut hydrangea flowers from Colombia (2019) ((`\hyperref[ref-usda-aphis-ppq-2022]{USDA-APHIS-PPQ 2022}`{=latex}`<a href="#ref-usda-aphis-ppq-2022">USDA-APHIS-PPQ 2022</a>`{=html}).
+
 TABS is multivoltine, with reported annual generation numbers ranging from 2–5 in Bulgaria and four in Turkey to 10–12 in South America and 13 overlapping generations in Spain, where year-round activity has been reported (`\hyperref[ref-desneux-2010]{Desneux et al. 2010}`{=latex}`<a href="#ref-desneux-2010">Desneux et al. 2010</a>`{=html}, `\hyperref[ref-mamay-yanik-2012]{Mamay and Yanik 2012}`{=latex}`<a href="#ref-mamay-yanik-2012">Mamay and Yanik 2012</a>`{=html}, `\hyperref[ref-karadjova-2013]{Karadjova et al. 2013}`{=latex}`<a href="#ref-karadjova-2013">Karadjova et al. 2013</a>`{=html}, `\hyperref[ref-vercher-aznar-2010]{Vercher Aznar et al. 2010}`{=latex}`<a href="#ref-vercher-aznar-2010">Vercher Aznar et al. 2010</a>`{=html}). In the contiguous United States, estimates of annual voltinism range from 3–9 generations under historical climate conditions, with up to 13 generations predicted under favorable conditions (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-azrag-2023]{Azrag et al. 2023}`{=latex}`<a href="#ref-azrag-2023">Azrag et al. 2023</a>`{=html}).
 
 The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
@@ -276,12 +278,12 @@ Azrag, A. G. A., F. Obala, H. E. Z. Tonnang, B. N. Hogg, S. Ndlela, and S. A. Mo
 <span id="ref-bacci-2021"></span>
 \phantomsection\label{ref-bacci-2021}
 
-Bacci, L., É. M. da Silva, J. C. Martins, R. S. da Silva, M. Chediak, C. C. Milagres, and M. C. Picanço. 2021. The seasonal dynamic of *Tuta absoluta* in Solanum lycopersicon cultivation: Contributions of climate, plant phenology, and insecticide spraying. Pest Management Science 77:3187–3197.
+Bacci, L., É. M. da Silva, J. C. Martins, R. S. da Silva, M. Chediak, C. C. Milagres, and M. C. Picanço. 2021. The seasonal dynamic of *Tuta absoluta* in *Solanum lycopersicon* cultivation: Contributions of climate, plant phenology, and insecticide spraying. Pest Management Science 77:3187–3197.
 
 <span id="ref-barker-coop-2020"></span>
 \phantomsection\label{ref-barker-coop-2020}
 
-Barker, B. S., and L. Coop. 2020. TABS, *Tuta absoluta*. Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (1/23/2020). Online at: <https://uspest.org/CAPS/Tuta_absoluta_white_paper.pdf> (accessed 16 December 2025).
+Barker, B. S., and L. Coop. 2020. TABS, *Tuta absoluta*. Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (1/23/2020). Available online: <https://uspest.org/CAPS/Tuta_absoluta_white_paper.pdf> (accessed 16 December 2025).
 
 <span id="ref-biondi-2018"></span>
 \phantomsection\label{ref-biondi-2018}
@@ -306,7 +308,7 @@ Desneux, N., E. Wajnberg, K. A. G. Wyckhuys, G. Burgio, S. Arpaia, C. A. Narváe
 <span id="ref-eppo-2025"></span>
 \phantomsection\label{ref-eppo-2025}
 
-EPPO. 2025. *Tuta absoluta*. EPPO datasheets on pests recommended for regulation. Available at: https://gd.eppo.int/ (accessed 16 December 2025).
+EPPO. 2025. *Tuta absoluta*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 16 December 2025).
 
 <span id="ref-gao-2025"></span>
 \phantomsection\label{ref-gao-2025}
@@ -353,6 +355,11 @@ Sylla, S., O. Seydi, K. Diarra, and T. Brévault. 2018. Seasonal decline of the 
 
 Tonnang, H. E. Z., S. F. Mohamed, F. Khamis, and S. Ekesi. 2015. Identification and risk assessment for worldwide invasion and spread of *Tuta absoluta* with a focus on Sub-Saharan Africa: Implications for phytosanitary measures and management. PLoS ONE 10:e0135283.
 
+<span id="ref-usda-aphis-ppq-2022"></span>
+\phantomsection\label{ref-usda-aphis-ppq-2022}
+
+USDA-APHIS-PPQ. 2022. Cooperative Agricultural Pest Survey (CAPS) Pest Datasheet for *Phthorimaea absoluta* (Gelechiidae): Tomato Leafminer. Version 3 (30 December 2022). United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine, Raleigh, NC. Available online: <https://caps.ceris.purdue.edu/file-4600/> (accessed 12 November 2026).
+
 <span id="ref-vercher-aznar-2010"></span>
 \phantomsection\label{ref-vercher-aznar-2010}
 
@@ -361,7 +368,7 @@ Vercher Aznar, R., A. Calabuig, and C. Felipe. 2010. Ecología, muestreos y umbr
 <span id="ref-xue-2025"></span>
 \phantomsection\label{ref-xue-2025}
 
-Xue, Y., C. Huang, X. Xian, W. Liu, F. Wan, N. Desneux, G. Zhang, and Y. Zhang. 2025. Modeling the spread patterns and climatic niche dynamics of the TABS *Tuta absoluta* following its invasion of China. Journal of Pest Science 98:2417–2426.
+Xue, Y., C. Huang, X. Xian, W. Liu, F. Wan, N. Desneux, G. Zhang, and Y. Zhang. 2025. Modeling the spread patterns and climatic niche dynamics of the tomato leaf miner *Tuta absoluta* following its invasion of China. Journal of Pest Science 98:2417–2426.
 
 \par
 \endgroup
