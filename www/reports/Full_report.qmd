@@ -144,17 +144,17 @@ format:
 
 # **Abstract**
 
-Early detection of invasive plant pests helps Plant Protection and Quarantine (PPQ) carry out its mission to safeguard agriculture and facilitate safe trade by assuring that our response to incursions is rapid and efficient, minimizing the costs of a response. The goal of this project was to develop a web app that delivers maps and other products that communicate the potential influence of recent (1981&minus;2025) weather changes on the seasonal activities (phenology) and establishment of 18 major invasive insects for the contiguous United States. Project deliverables will inform strategic planning by PPQ and state agencies in terms of both when and where to conduct pest surveillance. For example, a trend towards the earlier appearance of adult insects may indicate that monitoring traps should be installed earlier in the season, whereas areas that are becoming increasingly suitable for pest establishment should be prioritized for surveillance.
+Early detection of invasive plant pests helps the U.S. Department of Agriculture (USDA) Animal and Plant Health Inspection Service (APHIS) Plant Protection and Quarantine (PPQ) carry out its mission to safeguard agriculture and facilitate safe trade by assuring that our response to incursions is rapid and efficient, minimizing the costs of a response. The goal of this project was to develop a web app that delivers maps and other products that communicate the potential influence of recent (1981&minus;2025) weather changes on the seasonal activities (phenology) and establishment of 18 major invasive insects for the contiguous United States. Project deliverables will inform strategic planning by PPQ and state agencies in terms of both when and where to conduct pest surveillance. For example, a trend towards the earlier appearance of adult insects may indicate that monitoring traps should be installed earlier in the season, whereas areas that are becoming increasingly suitable for pest establishment should be prioritized for surveillance.
 
 # **Background**
 
-Recent weather trends may be promoting overwintering survival and increasing developmental rates of invasive insects, potentially allowing them to expand their range, emerge earlier, and attain higher densities over a longer growing season. The primary purpose of this project was to deliver predictions of the impacts of weather changes on the seasonal activities (phenology) and establishment risk of 18 major invasive insects that threaten agriculture in the United States to aid in early detection efforts. This project used a proven modeling system known as the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) to assess the potential impacts of recent weather trends (1981&minus;2025) on the timing of pest activities (phenology) such as emergence, number of generations, and establishment for 18 major invasive species for the contiguous United States (CONUS; @tbl-species-list). We expected that a trend toward earlier phenological events and increasing climatic suitability would be most prevalent in the northeastern and midwestern U.S. owing to particularly large increases (3 to > 5&deg;F) in winter and spring temperatures in these regions since 1981 (`\hyperref[ref-vose-2017]{Vose et al. 2017}`{=latex}`<a href="#ref-vose-2017">Vose et al. 2017</a>`{=html}, `\hyperref[ref-marvel-2023]{Marvel et al. 2023}`{=latex}`<a href="#ref-marvel-2023">Marvel et al. 2023</a>`{=html}).
+Recent weather trends may be promoting overwintering survival and increasing developmental rates of invasive insects, potentially allowing them to expand their range, emerge earlier, and attain higher densities over a longer growing season. The primary purpose of this project was to deliver predictions of the impacts of weather changes on the seasonal activities (phenology) and establishment risk of 18 major invasive insects that threaten agriculture in the United States to aid in early detection efforts. This project used a proven modeling system known as the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) to assess the potential impacts of recent weather trends (1981&minus;2025) on the timing of pest activities (phenology) such as emergence, number of generations, and establishment for 18 major invasive species for the contiguous United States (CONUS; @tbl-species-list). We expected that a trend toward earlier phenological events and increasing climatic suitability would be most prevalent in the Northeast and Midwest owing to particularly large increases (3 to > 5&deg;F) in winter and spring temperatures in these regions since 1981 (`\hyperref[ref-vose-2017]{Vose et al. 2017}`{=latex}`<a href="#ref-vose-2017">Vose et al. 2017</a>`{=html}; `\hyperref[ref-marvel-2023]{Marvel et al. 2023}`{=latex}`<a href="#ref-marvel-2023">Marvel et al. 2023</a>`{=html}).
 
 # **Goal and Objectives**
 
 Our goal was to develop a web app that delivers maps and other products that communicate the potential influence of recent (1981&minus;2025) weather changes on the phenology and establishment of 18 major invasive insects for the CONUS. The project addressed the following three objectives:
 
-1. Evaluate trends in predictions of selected phenological events (adult emergence and egg hatch) and climatic suitability over the full 44-year period (1981–2025) and a more recent 24-year period (2001–2025).
+1. Evaluate trends in predictions of selected phenological events (adult emergence and egg hatch) and climatic suitability over the entire 44-year period (1981–2025) and a more recent 24-year period (2001–2025).
 
 2. Identify areas in the CONUS where trends are consistent across the 18 species, including earlier predicted pest activities, decreasing cold stress, increasing heat stress, and increasing climatic suitability.
 
@@ -179,7 +179,7 @@ knitr::kable(data) %>%
 
 # **Methods**
 
-All analyses and modeling were conducted using R versions 4.4 or 4.5 (R Development Core Team 2025). Raster data processing and calculations were performed using the R package *terra* v. 4.5 (`\hyperref[ref-hijmans-2025]{Hijmans 2025}`{=latex}`<a href="#ref-hijmans-2025">Hijmans 2025</a>`{=html}). All plots were produced using the R package *ggplot2* v. 3.5.2 (`\hyperref[ref-wickham-2016]{Wickham 2016}`{=latex}`<a href="#ref-wickham-2016">Wickham 2016</a>`{=html}).
+All analyses and modeling were conducted using R version 4.5 (`\hyperref[ref-r-2025]{R Core Team 2025}`{=latex}`<a href="#ref-r-2025">R Core Team 2025</a>`{=html}). Raster data processing and calculations were performed using the R package *terra* v. 4.5 (`\hyperref[ref-hijmans-2025]{Hijmans 2025}`{=latex}`<a href="#ref-hijmans-2025">Hijmans 2025</a>`{=html}). All plots were produced using the R package *ggplot2* v. 3.5.2 (`\hyperref[ref-wickham-2016]{Wickham 2016}`{=latex}`<a href="#ref-wickham-2016">Wickham 2016</a>`{=html}).
 
 ## **i. Overview of DDRP**
 
@@ -194,26 +194,30 @@ Over the daily time-step, DDRP produces outputs that include maps of the potenti
 #| echo: false
 #| out-width: 100%
 #| fig-align: center
-#| fig-cap: "Workflow for producing maps for the DDRP Pest Trends web application. (A) Daily minimum and maximum temperatures (1981–2025) and species-specific model parameters served as inputs to the Degree-Days, Risk, and Phenological Event Mapping (DDRP) system. (B) DDRP models estimate pest phenology, including adult emergence and egg hatch, and climatic suitability based on cold and heat stress, which together inform potential distribution. (C) Time series analyses compare trends over the full 1981–2025 period and the more recent 2001–2025 period. (D) Individual-species outputs characterize trend direction, statistical significance, and magnitude of change. (E) Summary statistics across 18 invasive pest species identify geographic areas with consistent trends in phenology and climatic suitability."
+#| fig-cap: "Workflow for producing maps for the DDRP Pest Trends web application. (A) Daily minimum and maximum temperatures (1981–2025) and species-specific model parameters served as inputs to the Degree-Days, Risk, and Phenological Event Mapping (DDRP) system. (B) DDRP models estimate pest phenology, including adult emergence and egg hatch, and climatic suitability based on cold and heat stress, which together inform potential distribution. (C) Time series analyses compare trends over the entire 44-year (1981–2025) period and the more recent 24-year (2001–2025) period. (D) Individual-species outputs characterize trend direction, statistical significance, and magnitude of change. (E) Summary statistics across 18 invasive pest species identify geographic areas with consistent trends in phenology and climatic suitability."
 #| label: fig-project-diagram
 knitr::include_graphics("Full_report_figs/Pest_trends_flow_diagram.png")
 ```
 
 ## **ii. Trend analyses for individual species**
 
-Five types of predictions produced by DDRP were retained for trend analyses for this study: (1) dates (day of year) of first adult emergence, (2) dates of first egg hatch, (3) cold stress accumulation, (4) heat stress accumulation, and (5) the potential distribution, as measured by areas not excluded by cold and heat stresses (@fig-project-diagram B). Modeling in DDRP used daily minimum and maximum temperature data for 1981 to 2025 at 4-km^2^ resolution from the [PRISM](http://www.prism.oregonstate.edu) (Parameter-elevation Relationships on Independent Slopes Model) (`\hyperref[ref-daly-1994]{Daly et al. 1994}`{=latex}`<a href="#ref-daly-1994">Daly et al. 1994</a>`{=html}, `\hyperref[ref-daly-2008]{2008}`{=latex}`<a href="#ref-daly-2008">2008</a>`{=html}) database.
+Five types of predictions produced by DDRP were retained for trend analyses for this study: (1) dates (day of year) of first adult emergence, (2) dates of first egg hatch, (3) cold stress accumulation, (4) heat stress accumulation, and (5) the potential distribution, as measured by areas not excluded by cold and heat stresses (@fig-project-diagram B). Modeling in DDRP used daily minimum and maximum temperature data for 1981 to 2025 at 4-km^2^ resolution from the [PRISM database](http://www.prism.oregonstate.edu) (Parameter-elevation Relationships on Independent Slopes Model) (`\hyperref[ref-daly-1994]{Daly et al. 1994}`{=latex}`<a href="#ref-daly-1994">Daly et al. 1994</a>`{=html}; `\hyperref[ref-daly-2008]{2008}`{=latex}`<a href="#ref-daly-2008">2008</a>`{=html}).
 
-We evaluated the direction and magnitude of changes in predictions over two periods: 1981–2025 (the full 44-year period) and 2001–2025 (the recent 25-year period; @fig-project-diagram C). Analyzing both periods allowed us to characterize long-term trends and determine whether more recent changes in predicted phenology and climatic suitability differed from patterns observed over the longer period. Trends were assessed using the Mann–Kendall test and Theil–Sen regression, two rank-based, non-parametric methods widely used for analyzing environmental and remotely sensed time series (`\hyperref[ref-goossens-berger-1986]{Goossens and Berger 1986}`{=latex}`<a href="#ref-goossens-berger-1986">Goossens and Berger 1986</a>`{=html}). These methods do not require normally distributed data and are therefore suitable for environmental variables that may depart from a normal distribution. The Mann–Kendall test identifies whether an increasing or decreasing trend exists and assesses its statistical significance (`\hyperref[ref-mann-1945]{Mann 1945}`{=latex}`<a href="#ref-mann-1945">Mann 1945</a>`{=html}, `\hyperref[ref-kendall-1975]{Kendall 1975}`{=latex}`<a href="#ref-kendall-1975">Kendall 1975</a>`{=html}, `\hyperref[ref-gilbert-1987]{Gilbert 1987}`{=latex}`<a href="#ref-gilbert-1987">Gilbert 1987</a>`{=html}). Kendall’s tau quantifies the direction and strength of the trend, ranging from −1 (strong negative trend) to +1 (strong positive trend). Trends were considered statistically significant at P < 0.10, a threshold often used in spatial analyses of environmental and remotely sensed time series to identify potentially meaningful trends while accounting for variability in climatic data (`\hyperref[ref-wang-2020]{Wang et al. 2020}`{=latex}`<a href="#ref-wang-2020">Wang et al. 2020</a>`{=html}).
+We evaluated the direction and magnitude of changes in predictions over two periods: 1981–2025 (the entire 44-year period) and 2001–2025 (the recent 24-year period; @fig-project-diagram C). Analyzing both periods allowed us to characterize long-term trends and determine whether more recent changes in predicted phenology and climatic suitability differed from patterns observed over the longer period. Trends were assessed using the Mann–Kendall test and Theil–Sen regression, two rank-based, non-parametric methods widely used for analyzing environmental and remotely sensed time series (`\hyperref[ref-goossens-berger-1986]{Goossens and Berger 1986}`{=latex}`<a href="#ref-goossens-berger-1986">Goossens and Berger 1986</a>`{=html}). These methods do not require normally distributed data and are therefore suitable for environmental variables that may depart from a normal distribution. The Mann–Kendall test identifies whether an increasing or decreasing trend exists and assesses its statistical significance (`\hyperref[ref-mann-1945]{Mann 1945}`{=latex}`<a href="#ref-mann-1945">Mann 1945</a>`{=html}; `\hyperref[ref-kendall-1975]{Kendall 1975}`{=latex}`<a href="#ref-kendall-1975">Kendall 1975</a>`{=html}; `\hyperref[ref-gilbert-1987]{Gilbert 1987}`{=latex}`<a href="#ref-gilbert-1987">Gilbert 1987</a>`{=html}). Kendall’s tau quantifies the direction and strength of the trend, ranging from −1 (strong negative trend) to +1 (strong positive trend). Trends were considered statistically significant at P < 0.10, a threshold often used in spatial analyses of environmental and remotely sensed time series to identify potentially meaningful trends while accounting for variability in climatic data (`\hyperref[ref-wang-2020]{Wang et al. 2020}`{=latex}`<a href="#ref-wang-2020">Wang et al. 2020</a>`{=html}).
 
 Theil–Sen regression estimates the rate of change over time as the median slope across all pairs of observations. Slopes are expressed in the relevant units per year: days per year for phenological events and cumulative climate stress units per year for cold and heat stress. For phenology, negative slopes indicate that developmental events are occurring earlier, whereas positive slopes indicate later timing. These shifts may affect seasonal activity, survival, reproduction, and establishment potential, depending on the species and its life history. Changes in annual climate stress units indicate whether temperature stress is increasing or decreasing over time. Decreasing cold stress may increase climatic suitability as accumulated units fall below moderate or severe exclusion limits, whereas increasing cold stress may reduce suitability as these limits are exceeded. The opposite applies to heat stress: increasing heat stress may reduce suitability as accumulated units exceed exclusion limits, whereas decreasing heat stress may improve suitability. Decreasing cold stress may improve winter survival and allow range expansion into previously unsuitable areas, whereas increasing heat stress may reduce summer survival and limit establishment.
 
-The Mann-Kendall and Theil-Sen analyses were implemented in the R package `modifiedmk` v. 1.6 (`\hyperref[ref-patakamuri-2021]{Patakamuri 2021}`{=latex}`<a href="#ref-patakamuri-2021">Patakamuri 2021</a>`{=html}) and used predictions that were corrected for serial correlation (autocorrelation) using the approach of von Storch (`\hyperref[ref-von-storch-1995]{1995}`{=latex}`<a href="#ref-von-storch-1995">1995</a>`{=html}) and Kulkarni and von Storch (`\hyperref[ref-kulkarni-von-storch-1995]{1995}`{=latex}`<a href="#ref-kulkarni-von-storch-1995">1995</a>`{=html}). This correction for autocorrelation, also known as “prewhitening,” is often applied to avoid violating the Mann-Kendall test’s assumption of no autocorrelation in the time series, which may increase the likelihood of type 1 error (rejecting the null hypothesis when it might be true) (`\hyperref[ref-kulkarni-von-storch-1995]{Kulkarni and von Storch 1995}`{=latex}`<a href="#ref-kulkarni-von-storch-1995">Kulkarni and von Storch 1995</a>`{=html}, `\hyperref[ref-yue-2002]{Yue et al. 2002}`{=latex}`<a href="#ref-yue-2002">Yue et al. 2002</a>`{=html}, `\hyperref[ref-zhang-zwiers-2004]{Zhang and Zwiers 2004}`{=latex}`<a href="#ref-zhang-zwiers-2004">Zhang and Zwiers 2004</a>`{=html}). The accumulation of degree-days and climate stresses in our models exhibits a seasonal cycle driven by temperature, which would increase autocorrelation in the time series (`\hyperref[ref-coen-2020]{Coen et al. 2020}`{=latex}`<a href="#ref-coen-2020">Coen et al. 2020</a>`{=html}).
+The Mann-Kendall and Theil-Sen analyses were implemented in the R package `modifiedmk` v. 1.6 (`\hyperref[ref-patakamuri-2021]{Patakamuri 2021}`{=latex}`<a href="#ref-patakamuri-2021">Patakamuri 2021</a>`{=html}) and used predictions that were corrected for serial correlation (autocorrelation) using the approach of von Storch (`\hyperref[ref-von-storch-1995]{1995}`{=latex}`<a href="#ref-von-storch-1995">1995</a>`{=html}) and Kulkarni and von Storch (`\hyperref[ref-kulkarni-von-storch-1995]{1995}`{=latex}`<a href="#ref-kulkarni-von-storch-1995">1995</a>`{=html}). This correction for autocorrelation, also known as “prewhitening,” is often applied to avoid violating the Mann-Kendall test’s assumption of no autocorrelation in the time series, which may increase the likelihood of type 1 error (rejecting the null hypothesis when it might be true) (`\hyperref[ref-kulkarni-von-storch-1995]{Kulkarni and von Storch 1995}`{=latex}`<a href="#ref-kulkarni-von-storch-1995">Kulkarni and von Storch 1995</a>`{=html}; `\hyperref[ref-yue-2002]{Yue et al. 2002}`{=latex}`<a href="#ref-yue-2002">Yue et al. 2002</a>`{=html}; `\hyperref[ref-zhang-zwiers-2004]{Zhang and Zwiers 2004}`{=latex}`<a href="#ref-zhang-zwiers-2004">Zhang and Zwiers 2004</a>`{=html}). The accumulation of degree-days and climate stresses in our models exhibits a seasonal cycle driven by temperature, which would increase autocorrelation in the time series (`\hyperref[ref-coen-2020]{Coen et al. 2020}`{=latex}`<a href="#ref-coen-2020">Coen et al. 2020</a>`{=html}).
 
-A cumulative link model (CLM) was used to assess temporal changes in predicted climate suitability for establishment, represented by three ordinal categories of climate-stress exclusion: no exclusion, moderate exclusion, and severe exclusion (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). The model estimates temporal trends in the probability of a location falling into each suitability category. Positive trends indicate a shift toward no exclusion, consistent with decreasing temperature-related stress and potentially more favorable conditions for establishment. Conversely, negative trends indicate a shift toward moderate or severe exclusion, consistent with increasing temperature-related stress and potentially less favorable conditions for establishment. The CLM was fitted in R using the ordinal package (v. 2023.12-4) (`\hyperref[ref-christensen-2025]{Christensen 2025}`{=latex}`<a href="#ref-christensen-2025">Christensen 2025</a>`{=html}), with a logit link function and the proportional odds assumption. Model coefficients (β) were used to assess the direction and magnitude of temporal trends, and corresponding P-values were used to evaluate statistical significance. Positive coefficients indicate a shift toward lower climate stress and greater potential for establishment, whereas negative coefficients indicate a shift toward greater climate stress and lower potential for establishment. Coefficients are expressed on the log-odds scale and are not restricted to a fixed range.
+A cumulative link model (CLM) was used to assess temporal changes in predicted climate suitability for establishment, represented by three ordinal categories of climate-stress exclusion: no exclusion, moderate exclusion, and severe exclusion (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). The model estimates temporal trends in the probability of a location falling into each suitability category. Positive trends indicate a shift toward no exclusion, consistent with decreasing temperature-related stress and potentially more favorable conditions for establishment. Conversely, negative trends indicate a shift toward moderate or severe exclusion, consistent with increasing temperature-related stress and potentially less favorable conditions for establishment. The CLM was fitted in R using the ordinal package (v. 2023.12-4) (`\hyperref[ref-christensen-2025]{Christensen 2025}`{=latex}`<a href="#ref-christensen-2025">Christensen 2025</a>`{=html}), with a logit link function and the proportional odds assumption. The model coefficient ($\beta$) was used to assess the direction and magnitude of temporal trends, while the corresponding P-value was used to evaluate statistical significance. A positive coefficient indicates a shift toward lower climate stress and greater potential for establishment, whereas a negative coefficient indicates a shift toward greater climate stress and lower potential for establishment. The coefficient is expressed on the log-odds scale and is not restricted to a fixed range.
 
 ## **iii. Comparative analyses**
 
 Outputs from trend analyses for the 18 species (@fig-project-diagram D) were combined to identify areas where pests consistently exhibited earlier first adult emergence and first egg hatch, decreasing cold stress, and increasing heat stress (@fig-project-diagram E). Spatial descriptive statistics were calculated across species, including the mean and variance in the magnitude of change and the frequency of statistically significant increasing versus decreasing trends. Analyses were conducted separately for 1981–2025 and 2001–2025 to characterize spatial patterns in long-term trends and determine whether more recent trends differed from those observed over the longer period.
+
+# **Acknowledgments**
+
+We thank Jarrod Morrice, Glen Fowler, and Amber Tripodi for their helpful suggestions on improving the content and format of this report, and Mike Kelley for assistance in locating pest interception data. This work was supported, in part, by a Cooperative Agreement (Award No. AP25PPQS&T00C083) from the USDA APHIS through the Plant Protection Act Section 7721 program. The findings and conclusions in this report do not necessarily reflect the views of USDA APHIS. Additional support was provided by the USDA National Institute of Food and Agriculture (NIFA) (Award No. 2022-68013-37138), the USDA NIFA Crop Protection and Pest Management Extension Implementation Program (Award No. 2024-70006-35581), the U.S. Department of Defense Strategic Environmental Research and Development Program (U.S. Army Corps of Engineers, Contract No. RC23-3611), and the Oregon State University Agricultural Research Fund. ChatGPT (OpenAI) was used to assist with grammatical editing and improving the clarity of the report. All final content was reviewed and approved by the authors.
 
 # **References**
 
@@ -228,7 +232,7 @@ Barker, B. S., L. Coop, T. Wepprich, F. S. Grevstad, and G. Cook. 2020. DDRP: re
 
 <a id="ref-christensen-2025"></a>
 \phantomsection\label{ref-christensen-2025}
-Christensen, R. H. B. 2025. ordinal---regression models for ordinal data. R package version 2025.12-29, <https://CRAN.R-project.org/package=ordinal>.
+Christensen, R. H. B. 2025. ordinal---regression models for ordinal data. R package version 2025.12-29. <https://CRAN.R-project.org/package=ordinal>.
 
 <a id="ref-coen-2020"></a>
 \phantomsection\label{ref-coen-2020}
@@ -252,7 +256,7 @@ Goossens, C., and A. Berger. 1986. Annual and seasonal climatic variations over 
 
 <a id="ref-hijmans-2025"></a>
 \phantomsection\label{ref-hijmans-2025}
-Hijmans, R. J. 2025. Package "terra": spatial data analysis. R package version 1.8, <https://cran.r-project.org/web/packages/terra/index.html>.
+Hijmans, R. J. 2025. Package "terra": spatial data analysis. R package version 1.8. <https://cran.r-project.org/web/packages/terra/index.html>.
 
 <a id="ref-kendall-1975"></a>
 \phantomsection\label{ref-kendall-1975}
@@ -272,7 +276,11 @@ Marvel, K., W. Su, R. Delgado, S. Aarons, A. Chatterjee, M. E. Garcia, Z. Hausfa
 
 <a id="ref-patakamuri-2021"></a>
 \phantomsection\label{ref-patakamuri-2021}
-Patakamuri, S. K. 2021. Package "modifiedmk": Modified versions of Mann Kendall and Spearman's Rho trend tests. R package version 1.6, <https://cran.r-project.org/web/packages/modifiedmk/index.html>.
+Patakamuri, S. K. 2021. Package "modifiedmk": Modified versions of Mann Kendall and Spearman's Rho trend tests. R package version 1.6. <https://cran.r-project.org/web/packages/modifiedmk/index.html>.
+
+<a id="ref-r-2025"></a>
+\phantomsection\label{ref-r-2025}
+R Core Team. 2025. R: A Language and Environment for Statistical Computing. Vienna, Austria: R Foundation for Statistical Computing. <https://www.r-project.org/>.
 
 <a id="ref-von-storch-1995"></a>
 \phantomsection\label{ref-von-storch-1995}
@@ -374,35 +382,27 @@ Select a species to jump to its Results, or download its individual report as a 
 
 ## **9. Light brown apple moth** {#lbam}
 
-In progress - check back soon
+<a id="lbam_content"></a>
 
-<!-- <a id="lbam_content"></a> -->
-
-<!-- {{< include LBAM_content.qmd >}} -->
+{{< include LBAM_content.qmd >}}
 
 ## **10. Oak ambrosia beetle** {#oab}
 
-In progress - check back soon
+<a id="oab_content"></a>
 
-<!-- <a id="oab_content"></a> -->
-
-<!-- {{< include OAB_content.qmd >}} -->
+{{< include OAB_content.qmd >}}
 
 ## **11. Old world bollworm** {#owbw}
 
-In progress - check back soon
+<a id="owbw_content"></a>
 
-<!-- <a id="owbw_content"></a> -->
-
-<!-- {{< include OWBW_content.qmd >}} -->
+{{< include OWBW_content.qmd >}}
 
 ## **12. Pine tree lappet moth** {#ptlm}
 
-In progress - check back soon
+<a id="ptlm_content"></a>
 
-<!-- <a id="ptlm_content"></a> -->
-
-<!-- {{< include PTLM_content.qmd >}} -->
+{{< include PTLM_content.qmd >}}
 
 ## **13. Spotted lanternfly** {#slf}
 
@@ -412,42 +412,32 @@ In progress - check back soon
 
 ## **14. Cotton cutworm** {#sli}
 
-In progress - check back soon
+<a id="sli_content"></a>
 
-<!-- <a id="sli_content"></a> -->
-
-<!-- {{< include SLI_content.qmd >}} -->
+{{< include SLI_content.qmd >}}
 
 ## **15. Silver Y moth** {#slym}
 
-In progress - check back soon
+<a id="slym_content"></a>
 
-<!-- <a id="slym_content"></a> -->
-
-<!-- {{< include SLYM_content.qmd >}} -->
+{{< include SLYM_content.qmd >}}
 
 ## **16. Small tomato borer** {#stb}
 
-In progress - check back soon
+<a id="stb_content"></a>
 
-<!-- <a id="stb_content"></a> -->
-
-<!-- {{< include STB_content.qmd >}} -->
+{{< include STB_content.qmd >}}
 
 ## **17. Sunn pest** {#sunp}
 
-In progress - check back soon
+<a id="sunp_content"></a>
 
-<!-- <a id="sunp_content"></a> -->
-
-<!-- {{< include SUNP_content.qmd >}} -->
+{{< include SUNP_content.qmd >}}
 
 ## **18. Tomato leafminer** {#tabs}
 
-In progress - check back soon
+<a id="tabs_content"></a>
 
-<!-- <a id="tabs_content"></a> -->
+{{< include TABS_content.qmd >}}
 
-<!-- {{< include TABS_content.qmd >}} -->
-
-<!-- See the [comparative analysis results](#comparative-analysis) report for a synthesis of trends in pest phenology and climate suitability across all 18 species. -->
+See the [comparative analysis results](#comparative-analysis) report for a synthesis of trends in pest phenology and climate suitability across all 18 species.

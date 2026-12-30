@@ -1,17 +1,15 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download PTLM report as PDF](PTLM/PTLM.pdf){.btn .btn-primary}
+[Download PTLM report as PDF](PTLM.pdf){.btn .btn-primary}
 :::
 ::::
 
 ## **12A. Introduction** {.unlisted}
 
-The pine-tree lappet moth, *Dendrolimus pini* Linnaeus (Lepidoptera: Lasiocampidae) (PTLM), is an economically important pest of pine trees that is native to Europe and Asia (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}). Its current range includes Europe, Russia, Kazakhstan, Northern China, and Morocco (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}, `\hyperref[ref-eppo-2024]{EPPO 2024}`{=latex}`<a href="#ref-eppo-2024">EPPO 2024</a>`{=html}). PTLM’s primary host is the Scots pine (*Pinus sylvestris*), but it can successfully develop on 17 other species of pine, Douglas fir (*Pseudotsuga menziesii*), and Eastern hemlock (*Tsuga canadensis*), and may be able to successfully develop on *Pinus* spp. outside of its current range (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}, `\hyperref[ref-lukowski-2021]{Łukowski 2021}`{=latex}`<a href="#ref-lukowski-2021">Łukowski 2021</a>`{=html}). Surviving affected trees take several years to recover from defoliation and are more susceptible to other forest pests (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}). If introduced to the United States, PTLM could cause significant damage to forests dominated by pine and monoculture pin plantations, potentially resulting in economic damage to the timber and Christmas tree industries (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}, `\hyperref[ref-ray-2016]{Ray et al. 2016}`{=latex}`<a href="#ref-ray-2016">Ray et al. 2016</a>`{=html}).
+The pine-tree lappet moth, *Dendrolimus pini* Linnaeus (Lepidoptera: Lasiocampidae) (PTLM), is an economically important pest of pine trees that is native to Eurasia (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}). Its current range includes Europe, Russia, Kazakhstan, Northern China, and Morocco (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}; `\hyperref[ref-eppo-2024]{EPPO 2024}`{=latex}`<a href="#ref-eppo-2024">EPPO 2024</a>`{=html}). PTLM’s primary host is the Scots pine (*Pinus sylvestris*), but it can successfully develop on at least 17 other pine species, Douglas fir (*Pseudotsuga menziesii*), and Eastern hemlock (*Tsuga canadensis*), and may be able to successfully develop on *Pinus* spp. outside of its current range (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}; `\hyperref[ref-lukowski-2021]{Łukowski 2021}`{=latex}`<a href="#ref-lukowski-2021">Łukowski 2021</a>`{=html}). Surviving  trees take several years to recover from defoliation and are more susceptible to other forest pests (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}). While there have been no recorded interceptions of PTLM at U.S. ports of entry (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}), the introduction of this pest could cause significant damage to forests dominated by pine and monoculture pine plantations, potentially resulting in economic losses to the timber and Christmas tree industries (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}; `\hyperref[ref-ray-2016]{Ray et al. 2016}`{=latex}`<a href="#ref-ray-2016">Ray et al. 2016</a>`{=html}).
 
-Climate suitability models indicate that PTLM could establish across much of the contiguous United States, although predictions vary among models, with the most suitable areas generally concentrated in temperate forest regions of the Northeast, Midwest, Appalachia, and Pacific Northwest (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}, `\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}). In Europe, the species is typically univoltine but may require two or more years to complete its life cycle in cooler regions (`\hyperref[ref-moore-evans-2016]{Moore and Evans 2016}`{=latex}`<a href="#ref-moore-evans-2016">Moore and Evans 2016</a>`{=html}, `\hyperref[ref-sukovata-2019]{Sukovata 2019}`{=latex}`<a href="#ref-sukovata-2019">Sukovata 2019</a>`{=html}). DDRP predicts one generation per year across much of the western and northern United States, two generations in parts of Appalachia and the Midwest, and three to four generations in portions of the Southeast (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}). Host species can affect larval and pupal development rates, and photoperiod regulates diapause and subsequent spring emergence (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}, `\hyperref[ref-winokur-1991]{Winokur 1991}`{=latex}`<a href="#ref-winokur-1991">Winokur 1991</a>`{=html}, `\hyperref[ref-lukowski-2021]{Łukowski 2021}`{=latex}`<a href="#ref-lukowski-2021">Łukowski 2021</a>`{=html}). PTLM outbreaks have also been associated with warmer and drier conditions, which may influence pest development directly or indirectly through effects on the host plant (`\hyperref[ref-lesniak-1976]{Lesniak 1976}`{=latex}`<a href="#ref-lesniak-1976">Lesniak 1976</a>`{=html}, `\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}, `\hyperref[ref-moore-evans-2016]{Moore and Evans 2016}`{=latex}`<a href="#ref-moore-evans-2016">Moore and Evans 2016</a>`{=html}, `\hyperref[ref-hentschel-2018]{Hentschel et al. 2018}`{=latex}`<a href="#ref-hentschel-2018">Hentschel et al. 2018</a>`{=html}).
-
-A model for PTLM developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The phenology model applies a lower developmental threshold of 7.2 ºC and upper threshold of 30.0 ºC for all life stages (egg, larva, pupa, and adult) and assumes the larva is the overwintering stage. The climatic suitability model applies a lower cold stress threshold and upper heat stress threshold of −15 °C and 30 °C, respectively. The full set of model parameters for PTLM, including degree-day requirements for individual life stages and climate stress limits, are presented in @tbl-ptlm-parameters. Details on model parameterization are Online at USPest.org (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}).
+A model for PTLM developed for the Degree-Day, establishment Risk, and Phenological event mapping system (DDRP) is operationalized to produce near real-time forecasts for the contiguous United States (CONUS) at <https://uspest.org/DDRP>. The full set of model parameters for PTLM, including developmental temperature thresholds, degree-day requirements for individual life stages, and climate stress thresholds and limits, are available at USPest.org (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}).
 
 ## **12B. Results** {.unlisted}
 
@@ -19,7 +17,7 @@ A model for PTLM developed for the Degree-Day, establishment Risk, and Phenologi
 
 #### **Entire period: 1981--2025**
 
-Over 1981–2025, predicted adult emergence and egg hatch showed mixed spatial trends, with earlier events common across the southern and eastern United States and later events occurring in portions of the northern interior (@fig-ptlm-emergence, @fig-ptlm-egg-hatch). Significant changes were concentrated in the eastern and central United States.
+Trends in predicted first adult emergence and egg hatch for PTLM over the entire 44-year period (1981–2025) were negative across most of the CONUS, indicating that these phenological events shifted earlier over time (@fig-ptlm-emergence, @fig-ptlm-egg-hatch). Statistically significant (P < 0.1) decreases were slightly more spatially limited, occurring mostly in parts of the East, Midwest, Intermountain West, and California. In these regions, predicted adult emergence and egg hatch decreased by approximately 0.01–0.7 days per year, with some of the largest declines occurring in the Intermountain West. Later phenological events were observed in parts of the northern Great Plains, Great Lakes region, and Pacific Northwest, although most of these trends were not statistically significant.
 
 ```{r}
 #| echo: false
@@ -41,7 +39,7 @@ knitr::include_graphics("./PTLM/figure2.png")
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, predicted egg hatch generally shifted earlier across much of the western and central United States, whereas adult emergence showed a more mixed pattern, including later events across portions of the northern and central interior (@fig-ptlm-emergence-recent, @fig-ptlm-egg-hatch-recent). Significant changes were spatially limited.
+Trends in predictions of first adult emergence and egg hatch for PTLM over the recent 24-year period (2001–2025) were only partially consistent with those observed over the entire 44-year period (1981–2025). Significant trends towards earlier phenological events were more spatially restricted, occurring mostly along the Eastern Seaboard (@fig-ptlm-emergence-recent, @fig-ptlm-egg-hatch-recent). Conversely, trends toward later phenological events were more spatially extensive, although significant trends were limited primarily to isolated areas in the Great Lakes region, Southwest, and Intermountain West. 
 
 ```{r}
 #| echo: false
@@ -65,7 +63,7 @@ knitr::include_graphics("./PTLM/figure4.png")
 
 #### **Entire period: 1981--2025**
 
-Predicted cold stress decreased across much of the northern United States over 1981–2025, while heat stress increased broadly across the western and southern United States (@fig-ptlm-cold-stress, @fig-ptlm-heat-stress). Significant increases in climatic suitability occurred across portions of the central and eastern United States, with additional localized areas in the West (@fig-ptlm-suitability).
+Over the entire 44-year period (1981–2025), predicted cold stress for PTLM decreased across the CONUS, except along coastal states in the South and West (@fig-ptlm-cold-stress). Significant decreases were more spatially limited and particularly evident in parts of the Northeast, Great Lakes region, and Intermountain West. Predicted heat stress increased across much of the CONUS, with widespread significant increases observed across large areas of the West and more scattered significant increases in the Southeast and Northeast (@fig-ptlm-heat-stress). When annual accumulated stress units exceed the limits specified in DDRP models, climatic suitability may change. Predicted climatic suitability for PTLM increased across the Southeast, Midwest, Great Plains, and Intermountain West, although significant increases were more spatially limited, occurring in scattered areas across much of the West.
 
 ```{r}
 #| echo: false
@@ -89,14 +87,14 @@ knitr::include_graphics("./PTLM/figure6.png")
 #| echo: false
 #| out-width: 70%
 #| fig-align: center
-#| fig-cap: "Changes in predicted climatic suitability for PTLM across the CONUS over the 44-year period (1981–2025). Suitability is defined as areas not excluded by climate stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
+#| fig-cap: "Changes in predicted climatic suitability for PTLM across the CONUS over the entire 44-year period (1981–2025). Suitability is defined as areas not excluded by climate stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
 #| label: fig-ptlm-suitability
 knitr::include_graphics("./PTLM/figure7.png")
 ```
 
 #### **Recent period: 2001--2025**
 
-During 2001–2025, cold-stress changes became more mixed, with increases across portions of the northern and central interior (@fig-ptlm-cold-stress-recent). Heat stress continued to increase broadly in the West and South (@fig-ptlm-heat-stress-recent). Climatic-suitability increases were more spatially limited during the recent period but remained evident in portions of the central and eastern United States (@fig-ptlm-suitability-recent).
+Decreases in predicted cold stress for PTLM over the recent period were more spatially restricted than those observed over the entire 44-year period (1981–2025), occurring primarily in the Northeast, Great Lakes region, and Intermountain West. However, significant decreases were concentrated mainly in the Intermountain West (@fig-ptlm-cold-stress-recent). Trends in predicted heat stress were generally consistent with those observed over the entire period, although significant increases were largely limited to Texas, the Northeast, and Florida, whereas significant decreases occurred in parts of the Sonoran Desert region and California (@fig-ptlm-heat-stress-recent). Increases in climatic suitability followed a similar but less spatially extensive pattern, with significant increases occurring primarily across the Great Plains and Southeast (@fig-ptlm-suitability-recent).
 
 ```{r}
 #| echo: false
@@ -127,11 +125,13 @@ knitr::include_graphics("./PTLM/figure10.png")
 
 ## **12C. Discussion** {.unlisted}
 
-Predicted phenology for PTLM was more spatially heterogeneous than for several of the other species, particularly during the recent period. Earlier egg hatch across broad areas could shift the timing of early-season activity, whereas the contrasting adult-emergence patterns indicate that different stages may respond differently to regional climate trends. Management timing may therefore benefit from considering multiple phenological events rather than relying on a single event.
+Although PTLM is not established in the CONUS, understanding predicted changes in phenology can inform surveillance planning. In areas exhibiting significant trends toward earlier phenology, predicted dates shifted earlier by approximately 0.01–0.7 days per year, suggesting that surveillance materials may need to be deployed earlier in the season. Surveillance may be particularly important in coniferous forest regions across the Pacific Northwest and Intermountain West, as well as in the Northeast and Great Lakes region, where suitable host species occur. Surveillance around major maritime U.S. ports of entry is also important given the potential for introduction through international trade (`\hyperref[ref-molet-2012]{Molet 2012}`{=latex}`<a href="#ref-molet-2012">Molet 2012</a>`{=html}).
 
-The full-period increase in predicted suitability across portions of the central and eastern United States coincided with widespread decreases in cold stress and increasing heat stress in warmer regions. The recent-period increase in cold stress across parts of the northern interior may help explain the reduced spatial extent of suitability changes during 2001–2025.
+Climatic suitability models indicate that PTLM could establish across much of the CONUS, although predictions vary among models, with the most suitable areas generally concentrated in temperate forest regions of the Northeast, Midwest, Appalachia, and Pacific Northwest (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}; `\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}). This study revealed increasing suitability across these regions over both the 44-year and 24-year periods, underscoring the importance of continued surveillance. These trends overlap with the distribution of temperate coniferous and temperate broadleaf and mixed forests associated with PTLM, found primarily east of the Mississippi River, with additional areas in the Intermountain West, Pacific Northwest, and Sierra Nevada.
 
-The stronger and more spatially extensive trends in predicted phenology and climate stress over the full 44-year period may reflect both the larger sample size, which can reduce noise and improve detection of directional patterns, and differences in the underlying climate trends between the two time periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
+PTLM is typically univoltine across its native range in Europe but may require two or more years to complete its life cycle in cooler regions (`\hyperref[ref-moore-evans-2016]{Moore and Evans 2016}`{=latex}`<a href="#ref-moore-evans-2016">Moore and Evans 2016</a>`{=html}; `\hyperref[ref-sukovata-2019]{Sukovata 2019}`{=latex}`<a href="#ref-sukovata-2019">Sukovata 2019</a>`{=html}). In contrast, the DDRP model predicted one generation per year across much of the western and northern CONUS, two generations in parts of Appalachia and the Midwest, and three to four generations in parts of the Southeast (`\hyperref[ref-barker-coop-2020]{Barker and Coop 2020}`{=latex}`<a href="#ref-barker-coop-2020">Barker and Coop 2020</a>`{=html}). These predictions suggest that PTLM could exhibit substantial variation in voltinism across the CONUS, although actual generation numbers may differ from model estimates because development is influenced by environmental and biological factors not fully represented in the model. For example, host plant species can affect larval and pupal development rates, while photoperiod regulates diapause and subsequent spring emergence (`\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}; `\hyperref[ref-winokur-1991]{Winokur 1991}`{=latex}`<a href="#ref-winokur-1991">Winokur 1991</a>`{=html}; `\hyperref[ref-lukowski-2021]{Łukowski 2021}`{=latex}`<a href="#ref-lukowski-2021">Łukowski 2021</a>`{=html}). In addition, PTLM outbreaks have been associated with warmer and drier conditions in preceding years, potentially reflecting direct effects on pest development as well as indirect effects mediated through host plants (`\hyperref[ref-lesniak-1976]{Lesniak 1976}`{=latex}`<a href="#ref-lesniak-1976">Lesniak 1976</a>`{=html}; `\hyperref[ref-hardin-suazo-2012]{Hardin and Suazo 2012}`{=latex}`<a href="#ref-hardin-suazo-2012">Hardin and Suazo 2012</a>`{=html}; `\hyperref[ref-moore-evans-2016]{Moore and Evans 2016}`{=latex}`<a href="#ref-moore-evans-2016">Moore and Evans 2016</a>`{=html}; `\hyperref[ref-hentschel-2018]{Hentschel et al. 2018}`{=latex}`<a href="#ref-hentschel-2018">Hentschel et al. 2018</a>`{=html}). These factors represent additional sources of uncertainty when interpreting predictions of voltinism and phenology for PTLM across the CONUS.
+
+The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. Thus, differences between the two periods should be interpreted as reflecting both long-term climate trends and shorter-term regional variability.
 
 ## **12D. References** {.unlisted}
 
@@ -144,17 +144,17 @@ The stronger and more spatially extensive trends in predicted phenology and clim
 <span id="ref-barker-coop-2020"></span>
 \phantomsection\label{ref-barker-coop-2020}
 
-Barker, B. S., and L. Coop. 2020. Pine tree lappet moth, *Dendrolimus pini*.  Phenology/degree-day and climate suitability white paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (6/11/2020). Online at: <https://uspest.org/CAPS/Dendrolimus_pini_white_paper.pdf> (accessed 12 November 2025).
+Barker, B. S., and L. Coop. 2020. Pine Tree Lappet Moth, *Dendrolimus pini*. Phenology/Degree-Day and Climate Suitability White Paper for USPEST.ORG. Prepared for United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ). Vs. 1.0 (6/11/2020). Available online: <https://uspest.org/CAPS/Dendrolimus_pini_white_paper.pdf> (accessed 12 November 2025).
 
 <span id="ref-eppo-2024"></span>
 \phantomsection\label{ref-eppo-2024}
 
-EPPO. 2024. *Dendrolimus pini*. EPPO datasheets on pests recommended for regulation. Online at: <https://gd.eppo.int/> (accessed 12 November 2025).
+EPPO. 2024. *Dendrolimus pini*. EPPO Datasheets on Pests Recommended for Regulation. Available online: <https://gd.eppo.int/> (accessed 12 November 2025).
 
 <span id="ref-hardin-suazo-2012"></span>
 \phantomsection\label{ref-hardin-suazo-2012}
 
-Hardin, J. A., and A. Suazo. 2012. New Pest Response Guidelines: *Dendrolimus* Pine Moths. United States Department of Agriculture (USDA) – Animal and Plant Health Inspection Service (APHIS) – Plant Protection and Quarantine (PPQ).
+Hardin, J. A., and A. Suazo. 2012. New Pest Response Guidelines: *Dendrolimus* Pine Moths. United States Department of Agriculture, Animal and Plant Health Inspection Service, Plant Protection and Quarantine.
 
 <span id="ref-hentschel-2018"></span>
 \phantomsection\label{ref-hentschel-2018}
@@ -171,10 +171,15 @@ Lesniak, A. 1976. Climatic and meteorological conditions of the pine tree (*Dend
 
 Łukowski, A., M. J. Giertych, D. Adamczyk, E. Mąderek, and P. Karolewski. 2021. Preference and performance of the pine-tree lappet *Dendrolimus pini* on various pine species. Forests 12:1261.
 
+<span id="ref-molet-2012"></span>
+\phantomsection\label{ref-molet-2012}
+
+Molet, T. 2012. CPHST Pest Datasheet for *Dendrolimus pini*. USDA-APHIS-PPQ-CPHST (last updated 26 July 2016). Available online: <https://caps.ceris.purdue.edu/file-3031> (accessed 12 November 2026).
+
 <span id="ref-moore-evans-2016"></span>
 \phantomsection\label{ref-moore-evans-2016}
 
-Moore, R., and H. Evans. 2016. Pest risk analysis for *Dendrolimus pini*. Forest Commission – Forest Research. United Kingdom.
+Moore, R., and H. Evans. 2016. Pest Risk Analysis for *Dendrolimus pini*. Forest Commission – Forest Research. United Kingdom.
 
 <span id="ref-ray-2016"></span>
 \phantomsection\label{ref-ray-2016}
