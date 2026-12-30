@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download FCM report as PDF](FCM.pdf){.btn .btn-primary}
+[Download FCM report as PDF](./FCM/FCM.pdf){.btn .btn-primary}
 :::
 ::::
 

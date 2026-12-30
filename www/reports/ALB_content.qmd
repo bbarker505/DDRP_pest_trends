@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download ALB report as PDF](ALB.pdf){.btn .btn-primary}
+[Download ALB report as PDF](./ALB/ALB.pdf){.btn .btn-primary}
 :::
 ::::
 

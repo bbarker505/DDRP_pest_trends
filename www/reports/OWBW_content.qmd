@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download OWBW report as PDF](OWBW.pdf){.btn .btn-primary}
+[Download OWBW report as PDF](./OWBW/OWBW.pdf){.btn .btn-primary}
 :::
 ::::
 

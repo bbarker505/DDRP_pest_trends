@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download TABS report as PDF](TABS.pdf){.btn .btn-primary}
+[Download TABS report as PDF](./TABS/TABS.pdf){.btn .btn-primary}
 :::
 ::::
 

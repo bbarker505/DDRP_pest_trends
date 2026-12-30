@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download STB report as PDF](STB.pdf){.btn .btn-primary}
+[Download STB report as PDF](./STB/STB.pdf){.btn .btn-primary}
 :::
 ::::
 

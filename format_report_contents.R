@@ -117,6 +117,38 @@ for (species_code in species_list) {
   )
   
   # ----------------------------------------------------------
+  # Update PDF download link
+  # ----------------------------------------------------------
+  
+  # Change:
+  # [Download JPB report as PDF](JPB.pdf)
+  #
+  # To:
+  # [Download JPB report as PDF](./JPB/JPB.pdf)
+  
+  pdf_link_pattern <- paste0(
+    "\\]\\(",
+    species_code,
+    "\\.pdf\\)"
+  )
+  
+  pdf_link_replacement <- paste0(
+    "](",
+    "./",
+    species_code,
+    "/",
+    species_code,
+    ".pdf)"
+  )
+  
+  lines <- gsub(
+    pattern = pdf_link_pattern,
+    replacement = pdf_link_replacement,
+    x = lines,
+    perl = TRUE
+  )
+  
+  # ----------------------------------------------------------
   # Save modified QMD file
   # ----------------------------------------------------------
   

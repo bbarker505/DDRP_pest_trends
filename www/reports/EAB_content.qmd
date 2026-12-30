@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download EAB report as PDF](EAB.pdf){.btn .btn-primary}
+[Download EAB report as PDF](./EAB/EAB.pdf){.btn .btn-primary}
 :::
 ::::
 

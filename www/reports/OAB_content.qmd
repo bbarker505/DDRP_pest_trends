@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download OAB report as PDF](OAB.pdf){.btn .btn-primary}
+[Download OAB report as PDF](./OAB/OAB.pdf){.btn .btn-primary}
 :::
 ::::
 

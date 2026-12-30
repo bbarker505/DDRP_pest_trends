@@ -1,7 +1,7 @@
 
 :::: {.content-visible when-format="html"}
 ::: {style="text-align: left;"}
-[Download report as PDF](ECW.pdf){.btn .btn-primary}
+[Download report as PDF](./ECW/ECW.pdf){.btn .btn-primary}
 :::
 ::::
 
