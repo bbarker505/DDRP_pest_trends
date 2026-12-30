@@ -1,2 +1,4 @@
 /.quarto/
 **/*.quarto_ipynb
+# Ignore all HTML files
+*.html
