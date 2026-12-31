@@ -347,7 +347,7 @@ Significant changes in climatic suitability for the five species already establi
 knitr::include_graphics("figure15.png")
 ```
 
-## **Discussion**
+## **Discussion** {.unlisted}
 
 Comparing maps of trends in phenology across the 18 species with those for the five individual species reveals several geographic similarities. Predictions for both adult emergence and egg hatch over the entire 44-year period generally exhibit a horseshoe-shaped pattern across the CONUS, with earlier phenological events predicted across most of the country except in northern interior regions and much of the Great Plains. In contrast, areas with significantly earlier predicted events over the recent period were concentrated in the Great Lakes region and highly localized areas of the West. In some western areas that exhibited significant trends toward earlier phenology over the entire 44-year period, trends were no longer significant or shifted toward later phenology over the recent period. Collectively, these patterns indicate that although the direction of phenological change is shared among multiple invasive pest species across substantial portions of the CONUS, the geographic consistency of these trends varies considerably between the two study periods.
 
@@ -365,9 +365,7 @@ For invasive pests that do not occur in the CONUS, trends in predicted climatic 
 
 As with phenology, similarities in predicted climatic suitability responses may, in part, reflect shared model parameters and climatic sensitivities. For climatic suitability, particularly comparable temperature-based stress thresholds and limits. Thus, despite differences in species biology and host use, species may exhibit similar geographic patterns of change because their modeled responses are governed by comparable thermal tolerances. However, interpreting changes in climatic suitability should also account for differences in dispersal capabilities. Species with strong dispersal capabilities, such as silver Y moth, common cutworm, and Sunn Pest, may be more capable of reaching newly suitable areas, whereas species with more limited dispersal may not readily occupy areas where climatic conditions are becoming favorable. Consequently, climatic suitability trends should be considered alongside species-specific dispersal potential when assessing changes in establishment risk.
 
-\vspace{1.5em}
-
-## **References**
+## **References** {.unlisted}
 
 \begingroup
 \setlength{\parindent}{-0.5in}
