@@ -59,7 +59,7 @@ format:
         \pagestyle{plain}
 
         % ---------------------------
-        % Section spacing (ALB style)
+        % Section spacing 
         % ---------------------------
         \RedeclareSectionCommand[
           beforeskip=2.5ex,
@@ -211,7 +211,7 @@ The Mann-Kendall and Theil-Sen analyses were implemented in the R package `modif
 
 A cumulative link model (CLM) was used to assess temporal changes in predicted climate suitability for establishment, represented by three ordinal categories of climate-stress exclusion: no exclusion, moderate exclusion, and severe exclusion (`\hyperref[ref-barker-2020]{Barker et al. 2020}`{=latex}`<a href="#ref-barker-2020">Barker et al. 2020</a>`{=html}). The model estimates temporal trends in the probability of a location falling into each suitability category. Positive trends indicate a shift toward no exclusion, consistent with decreasing temperature-related stress and potentially more favorable conditions for establishment. Conversely, negative trends indicate a shift toward moderate or severe exclusion, consistent with increasing temperature-related stress and potentially less favorable conditions for establishment. The CLM was fitted in R using the ordinal package (v. 2023.12-4) (`\hyperref[ref-christensen-2025]{Christensen 2025}`{=latex}`<a href="#ref-christensen-2025">Christensen 2025</a>`{=html}), with a logit link function and the proportional odds assumption. The model coefficient ($\beta$) was used to assess the direction and magnitude of temporal trends, while the corresponding P-value was used to evaluate statistical significance. A positive coefficient indicates a shift toward lower climate stress and greater potential for establishment, whereas a negative coefficient indicates a shift toward greater climate stress and lower potential for establishment. The coefficient is expressed on the log-odds scale and is not restricted to a fixed range.
 
-## **iii. Comparative analyses**
+## **iii. Cross-species comparisons of trends**
 
 Outputs from trend analyses for the 18 species (@fig-project-diagram D) were combined to identify areas where pests consistently exhibited earlier first adult emergence and first egg hatch, decreasing cold stress, and increasing heat stress (@fig-project-diagram E). Spatial descriptive statistics were calculated across species, including the mean and variance in the magnitude of change and the frequency of statistically significant increasing versus decreasing trends. Analyses were conducted separately for 1981–2025 and 2001–2025 to characterize spatial patterns in long-term trends and determine whether more recent trends differed from those observed over the longer period.
 

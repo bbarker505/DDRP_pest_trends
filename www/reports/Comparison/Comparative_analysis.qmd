@@ -1,66 +1,96 @@
 ---
-title: "Comparative analysis of trends across pest species"
+title: "Cross-species comparisons of trends"
+date: last-modified
+date-format: "MMMM D, YYYY"
+execute:
+  eval: true
 format:
   html:
     toc: true
+    css:
+      - ../style.css
+    embed-resources: true
   pdf:
+    latex-auto-install: false
     toc: false
     fig-dpi: 300
     fig-format: png
     geometry:
       - top=15mm
       - left=15mm
-      - right=15mm 
+      - right=15mm
       - bottom=15mm
       - footskip=10mm
-      - includeheadfoot  
+      - includeheadfoot
     include-in-header:
       text: |
         \usepackage{float}
         \floatplacement{figure}{H}
         \usepackage{hanging}
         \usepackage{caption}
-    
+
         % ---------------------------
         % Title
         % ---------------------------
         \usepackage{titling}
+        
         \setlength{\droptitle}{-6em}
         
+        % Reduce space between title and date
         \pretitle{\begin{flushleft}\LARGE\bfseries}
         \posttitle{\par\end{flushleft}\vspace{-2.5em}}
         
-        % Reduce space after author
-        \preauthor{\begin{flushleft}}
-        \postauthor{\end{flushleft}\vspace{-2.5em}}
-        
-        % Reduce space after date
-        \predate{\begin{flushleft}}
-        \postdate{\end{flushleft}\vspace{-2.5em}}
+        % Increase space between date and first section
+        \predate{\begin{flushleft}\large Last modified: }
+        \postdate{\par\end{flushleft}\vspace{0.5em}}
         
         \pagestyle{plain}
-        
+
         % ---------------------------
-        % Section spacing (KOMA)
+        % Section spacing 
         % ---------------------------
         \RedeclareSectionCommand[
           beforeskip=2.5ex,
           afterskip=1.2ex,
           afterindent=false
         ]{section}
-    
+
         \RedeclareSectionCommand[
           beforeskip=2.5ex,
           afterskip=1.2ex,
           afterindent=false
         ]{subsection}
 
+        \RedeclareSectionCommand[
+          beforeskip=2.5ex,
+          afterskip=1.2ex,
+          afterindent=false
+        ]{subsubsection}
+
+        \RedeclareSectionCommand[
+          beforeskip=2.5ex,
+          afterskip=1.2ex,
+          afterindent=false
+        ]{paragraph}
+
         % ---------------------------
-        % Paragraph formatting (main text)
+        % Paragraph formatting
         % ---------------------------
+        % Prevent indentation after all section headings
+        \usepackage{etoolbox}
+        
+        \makeatletter
+        \@ifundefined{chapter}{}{%
+          \patchcmd{\@makechapterhead}
+            {\thispagestyle{plain}}
+            {\thispagestyle{plain}\@afterindentfalse}
+            {}{}%
+        }
+        \makeatother
+
         \setlength{\parindent}{0.25in}
         \setlength{\parskip}{0pt}
-    
+        
         % ---------------------------
         % References environment
         % ---------------------------
@@ -68,11 +98,12 @@ format:
           \begingroup
           \setlength{\parindent}{0pt}
           \setlength{\parskip}{0.3em}
-          \everypar{\hangindent=0.5in 
+          \everypar{\hangindent=0.5in
           \hangafter=1}
         }{
           \endgroup
         }
+  
         
         % ---------------------------
         % Caption formatting
@@ -86,6 +117,11 @@ format:
           labelfont=bf,
           labelsep=period
           }
+          
+          % ---------------------------
+          % Citation formatting
+          % ---------------------------
+          \usepackage[colorlinks=true, linkcolor=blue]{hyperref}
 ---
 
 :::: {.content-visible when-format="html"}
