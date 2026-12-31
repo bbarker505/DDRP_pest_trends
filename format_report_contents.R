@@ -11,7 +11,7 @@ main_dir <- "./www/reports"
 # Species to do
 species_list <- c("SLF", "EAB", "ALB", "LBAM", "JPB", "STB", "ASRB", "CGN",
                   "ECW", "FCM", "JPSB", "OAB", "OWBW", "PTLM", "SLI", "SLYM",
-                  "SUNP", "TABS")
+                  "SUNP", "TABS", "Comparison")
 
 # Loop through all species and generate content files and PDFs
 for (species_code in species_list) {

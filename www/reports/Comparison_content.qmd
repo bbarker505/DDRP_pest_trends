@@ -1,0 +1,290 @@
+
+:::: {.content-visible when-format="html"}
+::: {style="text-align: left;"}
+[Download comparison report as PDF](./Comparative_analysis/Comparative_analysis.pdf){.btn .btn-primary}
+:::
+::::
+
+## **Introduction** {.unlisted}
+
+Here, we combine and analyze the results of trend analyses for all 18 modeled species across the contiguous United States (CONUS) to identify areas where pests exhibited consistent trends toward earlier first adult emergence and first egg hatch, decreasing cold stress, increasing heat stress, and increasing climatic suitability. Analyses were conducted separately for 1981–2025 and 2001–2025 to characterize spatial patterns in long-term trends and assess whether more recent trends differed from those observed over the longer period. Identifying areas where trends in predicted phenology, climate stress, and suitability converge or diverge across species can help identify geographic priorities for surveillance and inform more efficient allocation of monitoring resources. In particular, areas exhibiting trends toward earlier phenological events or increasing climatic suitability, especially where these overlap with major U.S. ports of entry and agricultural production regions, may warrant increased surveillance attention. Additionally, we examine trends across the five modeled species already established in the CONUS: Asian longhorned beetle (ALB), emerald ash borer (EAB), light brown apple moth (LBAM), Japanese beetle (JPB), and spotted lanternfly (SLF). Identifying regions where a majority of these established species exhibit trends toward earlier phenology or increasing climatic suitability may help inform strategic surveillance priorities and the development of integrated pest management plans.
+
+In maps comparing results across the 18 species, yellow shades indicate locations where multiple species exhibited statistically significant trends (P < 0.1), reflecting strong agreement in the direction of change, but not necessarily in the magnitude of those trends. In contrast, indigo shades and solid gray indicate locations where few or no species exhibited significant trends, respectively. The number of species exhibiting significant trends at a given location does not indicate the magnitude of change. Therefore, areas of high agreement do not necessarily represent locations where emergence timing or temperature stress is changing most rapidly; rather, they identify areas where more species exhibit statistically significant trends in the same direction.
+
+## **Results** {.unlisted}
+
+### **i. Phenology**
+
+#### **First adult emergence**
+
+##### **Entire period: 1981--2025**
+
+Agreement among the 18 invasive pest species in significant trends toward earlier predicted dates of first adult emergence over the entire 44-year period (1981–2025) varied considerably across the CONUS (@fig-18spp-emergence A). The greatest spatially continuous areas of moderate to high agreement occurred across the East, particularly throughout portions of the Mid-Atlantic, Northeast, and Appalachian regions. In contrast, agreement across the western and central United States was more spatially fragmented, with localized areas of moderate to high agreement interspersed among areas of relatively low agreement. No species exhibited significant trends toward earlier emergence across most of the Great Lakes region, Northern Great Plains, or Sonoran Desert region.
+
+Among the five species already established in the CONUS, the clearest distinction was between species exhibiting relatively extensive, geographically coherent trends toward earlier adult emergence, particularly SLF, and those with weaker or more spatially fragmented patterns, including EAB (@fig-5spp-emergence). LBAM exhibited particularly noticeable geographic contrasts, with trends toward later emergence in isolated areas of the northern interior United States and Pacific Northwest, compared with trends toward earlier emergence across southern and eastern areas. However, its significant shifts toward earlier emergence were the least spatially extensive of the five species. Overall, the strongest shifts toward earlier emergence generally occurred in the West, particularly across the Intermountain West.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Cross-species comparison of significant trends in earlier predicted dates of first adult emergence across the CONUS over the (A) entire 44-year period (1981–2025) and (B) recent 24-year period (2001–2025). Colors indicate the number of species exhibiting statistically significant trends (P < 0.1) toward earlier first adult emergence at each location."
+#| label: fig-18spp-emergence
+knitr::include_graphics("./Comparison/figure1.png")
+```
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Statistically signficant (P < 0.1) Statistically signficant (P < 0.1) changes (days/year) in first adult emergence for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the entire 44-year period (1981–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-emergence
+knitr::include_graphics("./Comparison/figure2.png")
+```
+
+##### **Recent period: 2001--2025**
+
+Significant trends toward earlier adult emergence over the recent 24-year period (2001–2025) were less widespread than those observed over the entire 44-year period (@fig-18spp-emergence B), occurring predominantly along the Eastern Seaboard, Gulf Coast, and Great Lakes region, as well as in localized areas of the West. Agreement among species was generally highest along the Gulf Coast and in western Texas and along the Eastern Seaboard, particularly in Maine. The most notable difference from the 44-year period was greater agreement among species in parts of the Great Lakes region and Northern Great Plains, contrasted with a general lack of agreement across most of the West. 
+
+Among the five species already established in the CONUS, the most notable difference in trends in first adult emergence relative to the entire 44-year period was a more pronounced west–east contrast, with significant trends occurring predominantly in the East rather than across broad areas of the CONUS (@fig-5spp-emergence-recent). This suggests that the spatial distribution of phenological changes over the recent period did not simply reflect the longer-term pattern. Instead, recent trends varied more substantially among regions and species, with trends toward later emergence occurring primarily in isolated areas across the West and extending into the Great Plains and Midwest for some species. Trends toward earlier emergence remained evident along the Eastern Seaboard to varying extents across all five species, with LBAM exhibiting the most spatially restricted but earliest advances in adult emergence. Notably, ALB, EAB, and JPB also exhibited significant trends toward earlier emergence in parts of the Great Lakes region.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Statistically signficant (P < 0.1) changes (days/year) in first adult emergence for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the recent 24-year period (2001–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-emergence-recent
+knitr::include_graphics("./Comparison/figure3.png")
+```
+
+#### **First egg hatch**
+
+##### **Entire period: 1981--2025**
+
+In general, trends toward earlier predicted egg hatch over the entire 44-year period corresponded geographically with those observed for first adult emergence (@fig-18spp-egg-hatch A). Similarly, the highest agreement among species occurred across the East, particularly in portions of the Mid-Atlantic, Northeast, and Appalachian regions, as well as in parts of the Southwest and western Texas. Agreement was also evident, although to a lesser extent, along the Pacific Coast and across portions of the Midwest.
+
+The five species already established in the CONUS exhibited patterns of change in predicted egg hatch timing similar to those observed for first adult emergence over the 44-year period, with trends toward earlier phenology across nearly all of the CONUS except most of the northern interior United States and portions of the Midwest and Intermountain West (@fig-5spp-egg-hatch). ALB exhibited the strongest shifts toward earlier egg hatch, whereas SLF had the least spatially extensive significant trends.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Cross-species comparison of significant trends in earlier predicted dates of first egg hatch across the CONUS over the (A) entire 44-year period (1981–2025) and (B) recent 24-year period (2001–2025). Colors indicate the number of species exhibiting statistically significant trends (P < 0.1) toward earlier first egg hatch at each location."
+#| label: fig-18spp-egg-hatch
+knitr::include_graphics("./Comparison/figure4.png")
+```
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Statistically signficant (P < 0.1) changes (days/year) in first egg hatch for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the entire 44-year period (1981–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-egg-hatch
+knitr::include_graphics("./Comparison/figure5.png")
+```
+
+##### **Recent period: 2001--2025**
+
+The most notable difference in the recent period is a shift in the geographic distribution of egg-hatch trends (@fig-18spp-egg-hatch B). While agreement among the species remains highest in the East, largely along the Eastern Seaboard and Maine, it is to a lower magnitude than the entire 44-year period. Agreement in the West is sparse, though the Great Lakes region now shows some overlap where there was none before. 
+
+The five species already established in the CONUS exhibited patterns of change in predicted egg hatch timing over the recent 24-year period similar to those observed for first adult emergence (@fig-5spp-egg-hatch-recent). However, as with trends in adult emergence, trends toward later egg hatch occurred in isolated areas across the West and extended into the Great Plains and Midwest for some species. This contrasts with the longer-term tendency toward earlier egg hatch across portions of the West and South observed for several species. Significant trends toward earlier egg hatch were evident across all five species along portions of the Eastern Seaboard, extending from the Gulf Coast to New England, and into parts of the Midwest for ALB, EAB, and JPB.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Statistically signficant (P < 0.1) changes (days/year) in first egg hatch for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the recent 24-year period (2001–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-egg-hatch-recent
+knitr::include_graphics("./Comparison/figure6.png")
+```
+
+### **ii. Climatic suitability**
+
+#### **Cold stress**
+
+##### **Entire period: 1981--2025**
+
+Agreement among the 18 species in significant trends toward decreasing predicted cold stress over the 44-year period was highest in the Northeast, Intermountain West, and localized areas of the Great Lakes region (@fig-18spp-cold-stress). Areas of agreement were also observed across the rest of the CONUS, except for a region stretching from the Great Plains south towards Texas, as well as parts of the West. 
+
+The five species already established in the CONUS exhibited significant decreases in predicted cold stress over the entire 44-year period across portions of the Great Lakes region (@fig-5spp-cold-stress). Additionally, all species except EAB exhibited significant decreases in cold stress across parts of New England and the Intermountain West. Across the five species, decreases in cold stress (excluding EAB) were strongest in New England, particularly Maine, the Great Lakes region, and portions of the Rocky Mountains in southwestern Wyoming. Conversely, significant increases in predicted cold stress occurred in a few small, isolated areas of the West, particularly for LBAM.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Cross-species comparison of significant decreasing trends in predicted cold stress across the CONUS over the (A) entire 44-year period (1981–2025) and (B) recent 24-year period (2001–2025). Colors indicate the number of species exhibiting statistically significant trends (P < 0.1) toward decreasing cold stress at each location."
+#| label: fig-18spp-cold-stress
+knitr::include_graphics("./Comparison/figure7.png")
+```
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Changes (units/year) in predicted cold stress for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the entire 44-year period (1981–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-cold-stress
+knitr::include_graphics("./Comparison/figure8.png")
+```
+
+##### **Recent period: 2001--2025**
+
+Over the recent 24-year period, significant decreases in predicted cold stress were less spatially extensive than those observed over the entire 44-year period, with little to no agreement among the 18 species (@fig-18spp-cold-stress B). The greatest agreement occurred in isolated areas of the southern Intermountain West and Maine, with lower levels of agreement across scattered areas of the Eastern Seaboard, South, and Southwest.
+
+Among the five species already established in the CONUS, LBAM continued to exhibit significant decreases in cold stress across a broad area extending from the Southeast into the Northeast, whereas the other four species exhibited significant increases in cold stress across portions of the Great Plains and Pacific Northwest (@fig-5spp-cold-stress-recent). EAB exhibited the least spatially extensive changes in cold stress over the recent period. Overall, LBAM showed the most pronounced response in cold stress trends across both periods, whereas EAB exhibited the least change.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Changes (units/year) in predicted cold stress for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the recent 24-year period (2001–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-cold-stress-recent
+knitr::include_graphics("./Comparison/figure9.png")
+```
+
+#### **Heat stress**
+
+##### **Entire period: 1981--2025**
+
+Agreement among the 18 species in significant trends toward increasing heat stress were observed roughly along a latitudinal band stretching from the Northern Great Plains and Great Lakes region across the Midwest and into the Southeast (@fig-18spp-heat-stress A). The strongest agreement occurred in Nebraska and South Carolina, whereas some highly localized pockets of agreement were visible in some localized areas in Southern California.
+
+Among the five species already established in the CONUS, significant increases in predicted heat stress over the entire 44-year period (1981–2025) occurred primarily in the Southwest, western Texas, and portions of the Pacific Coast, contrasting with the predominantly eastern distribution of increasing heat stress across all 18 species (@fig-5spp-heat-stress). Increasing heat stress for ALB was restricted to these western and southwestern regions, whereas LBAM exhibited patterns more closely resembling the aggregated trends across all 18 species. LBAM also showed the greatest spatial extent of increasing heat stress, with trends extending from the Pacific Northwest into Texas and along the Gulf Coast to Florida. Conversely, significant decreases in heat stress for JPB, LBAM, and SLF occurred in a few isolated areas of the Southeast and Midwest.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Cross-species comparison of significant increasing trends in predicted heat stress across the CONUS over (A) entire 44-year period (1981–2025) and (B) recent 24-year period (2001–2025). Colors indicate the number of species exhibiting statistically significant trends (P < 0.1) toward increasing heat stress at each location."
+#| label: fig-18spp-heat-stress
+knitr::include_graphics("./Comparison/figure10.png")
+```
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Changes (units/year) in predicted heat stress for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the entire 44-year period (1981–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-heat-stress
+knitr::include_graphics("./Comparison/figure11.png")
+```
+
+##### **Recent period: 2001--2025**
+
+Patterns of increasing heat stress across the 18 species over the more recent 24-year period differed markedly from those observed over the entire 44-year period (@fig-18spp-heat-stress B). Agreement among species shifted westward, occurring predominantly across the northern Great Plains, Intermountain West, and desert regions of Arizona and California, with the highest levels of agreement in the desert regions. Smaller areas of agreement persisted across portions of the Midwest and Eastern Seaboard, consistent with patterns observed over the longer period.
+
+Among the five species already established in the CONUS, increases in predicted heat stress over the recent period (2001–2025) occurred primarily in western Texas and isolated areas of the Southwest. In contrast to trends observed over the entire 44-year period, all five species exhibited trends toward decreasing heat stress across the Sonoran Desert region and extending into southern California, although these trends were more spatially restricted for ALB (@fig-5spp-heat-stress-recent). Similar to the longer-term results, LBAM exhibited the most spatially extensive changes in heat stress, with trends occurring across nearly the entire CONUS, whereas ALB exhibited the most geographically restricted shifts.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Changes (units/year) in predicted heat stress for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across the CONUS over the recent 24-year period (2001–2025). Areas shown in gray are not statistically significant. Areas shown as 0 had significant trends but very small changes."
+#| label: fig-5spp-heat-stress-recent
+knitr::include_graphics("./Comparison/figure12.png")
+```
+
+#### **Climatic Suitability**
+
+##### **Entire period: 1981--2025**
+
+Significant increases in climatic suitability over the 44-year period were spatially limited and showed very little geographic overlap among the 18 species. The greatest agreement in changes in climatic suitability occurred in only four species and was restricted to small, isolated areas of the Northeast, Great Lakes region, and Intermountain West (@fig-18spp-suitability A). Very few species exhibited significant increases in suitability across the Great Plains, South, or lower-elevation areas of the West.
+
+Among the five species already established in the CONUS, significant increases in climatic suitability for LBAM corresponded closely with the areas of greatest agreement across all 18 species, extending across portions of the Midwest and into scattered areas along the Pacific Coast. Significant increases in suitability in the Great Lakes region were limited to SLF, which also exhibited increases in the Northeast. In contrast, ALB exhibited a significant decrease in suitability across the Sonoran Desert region, a pattern also observed for EAB, JPB, and SLF. EAB, JPB, and SLF exhibited significant decreases in climatic suitability across parts of Texas and the Southwest, whereas ALB exhibited similar decreases only in the Sonoran Desert region.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Cross-species comparison of significant increasing trends in predicted climatic suitability across the CONUS over the (A) entire 44-year period (1981–2025) and (B) recent 24-year period (2001–2025). Colors indicate the number of species exhibiting statistically significant trends (P < 0.1) toward increasing climatic suitability at each location."
+#| label: fig-18spp-suitability
+knitr::include_graphics("./Comparison/figure13.png")
+```
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Changes in predicted climatic suitability for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across CONUS over the entire 44-year period (1981–2025). Suitability is defined as areas not excluded by cold and heat stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
+#| label: fig-5spp-suitability
+knitr::include_graphics("./Comparison/figure14.png")
+```
+
+##### **Recent period: 2001--2025**
+
+Significant increases in climatic suitability among the 18 species over the recent period showed even less agreement across the CONUS than over the entire 44-year period, with areas of agreement also less spatially extensive. Nevertheless, increases were observed for up to four species in localized areas of Southern California and the Sonoran Desert region. Overlap among two to three species occurred in small, scattered areas of the East, Midwest, and Great Plains.
+
+Significant changes in climatic suitability for the five species already established in the CONUS generally occurred in the same regions identified for the entire 44-year period but were more spatially restricted. LBAM continued to exhibit the most widespread increases in suitability, extending from Texas across the Midwest and into southern New England, with additional localized increases along the California coast. Significant decreases in suitability in the Sonoran Desert region were observed for ALB, EAB, JPB, and SLF, while EAB, JPB, and SLF also exhibited decreases across parts of Texas.
+
+```{r}
+#| echo: false
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: "Changes in predicted climatic suitability for (A) ALB, (B) EAB, (C) JPB, (D) LBAM, and (E) SLF across CONUS over the recent 24-year period (2001–2025). Suitability is defined as areas not excluded by cold and heat stress. Positive changes (warmer colors) indicate an increased likelihood of establishment, whereas negative changes (cooler colors) indicate a decreased likelihood of establishment."
+#| label: fig-5spp-suitability-recent
+knitr::include_graphics("./Comparison/figure15.png")
+```
+
+## **Discussion**
+
+Comparing maps of trends in phenology across the 18 species with those for the five individual species reveals several geographic similarities. Predictions for both adult emergence and egg hatch over the entire 44-year period generally exhibit a horseshoe-shaped pattern across the CONUS, with earlier phenological events predicted across most of the country except in northern interior regions and much of the Great Plains. In contrast, areas with significantly earlier predicted events over the recent period were concentrated in the Great Lakes region and highly localized areas of the West. In some western areas that exhibited significant trends toward earlier phenology over the entire 44-year period, trends were no longer significant or shifted toward later phenology over the recent period. Collectively, these patterns indicate that although the direction of phenological change is shared among multiple invasive pest species across substantial portions of the CONUS, the geographic consistency of these trends varies considerably between the two study periods.
+
+For all five predictions covered in this study, agreement among the 18 species was much higher over the entire 44-year period than over the recent 24-year period. This suggests that the spatial distribution of phenological change over 2001–2025 does not simply reproduce the longer-term pattern. The stronger and more spatially extensive trends in predicted phenology and climate stress over the entire 44-year period likely reflect both the greater number of years included, which may reduce interannual variability and improve the detection of directional trends, and differences in the underlying climatic trends between the two study periods. In particular, the recent 24-year period may capture climate variability or regional trends that differ from those observed over the longer 44-year period. For example, increases in predicted cold stress in parts of the north-central United States may reflect this region's departure from the broader warming pattern over the more recent period, with some areas experiencing cooler conditions relative to the preceding years (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}).
+
+The high levels of agreement among species with substantially different life histories and host associations suggest that similarities in predicted phenological responses may, in part, reflect shared model parameters in the phenology and climatic suitability models. For phenology, these similarities may arise from comparable developmental thresholds and degree-day requirements. Thus, despite differences in species biology and host use, species may exhibit similar geographic patterns of change because their modeled responses are governed by comparable thermal requirements. Areas exhibiting consistent trends toward earlier phenology across species over both time periods, including northern New England, may require surveillance activities to begin earlier in the season. For multivoltine species, earlier phenology could also increase the potential for additional generations or changes in voltinism, potentially intensifying pest damage in areas at risk of establishment.
+
+The substantial reduction in the spatial extent of areas exhibiting trends toward earlier phenology and decreasing cold stress over the recent period (2001–2025), compared with the entire 44-year period (1981–2025), is consistent with broader patterns of winter warming across the CONUS (`\hyperref[ref-ncei-2021]{NCEI 2021}`{=latex}`<a href="#ref-ncei-2021">NCEI 2021</a>`{=html}). This pattern also aligns with observed declines in cold-wave frequency and the occurrence of cold extremes, which have been documented across much of the United States, including the Northwest and Southwest (`\hyperref[ref-peterson-2013]{Peterson et al. 2013}`{=latex}`<a href="#ref-peterson-2013">Peterson et al. 2013</a>`{=html}; `\hyperref[ref-mutiibwa-2015]{Mutiibwa et al. 2015}`{=latex}`<a href="#ref-mutiibwa-2015">Mutiibwa et al. 2015</a>`{=html}; `\hyperref[ref-ibeduchi-2025]{Ibeduchi et al. 2025}`{=latex}`<a href="#ref-ibeduchi-2025">Ibeduchi et al. 2025</a>`{=html}). Together, these findings suggest that the more limited areas of significantly earlier phenology and decreasing cold stress across species over the recent period reflect a broader reduction in cold-related climatic constraints, although localized increases in cold stress occurred for some species and regions.
+
+Significant increases in heat stress across the 18 species exhibited more complex geographic, temporal, and species-specific patterns than trends in cold stress, resulting in fewer areas of agreement across both time periods. The greatest agreement occurred over the recent 24-year period in desert regions of southwestern Arizona and Southern California. Among the five species already established in the CONUS, predicted increases in heat stress occurred almost exclusively in the West (with the exception of LBAM) over both time periods, although increases were more spatially restricted over the recent period. The strongest increases were concentrated around the Sonoran Desert. These patterns are consistent with observed increases in extreme heat across these regions in recent decades. Previous studies have documented increases in heat-wave frequency, duration, and intensity across the West and Southwest, with particularly pronounced increases in Southern California (`\hyperref[ref-hulley-2020]{Hulley et al. 2020}`{=latex}`<a href="#ref-hulley-2020">Hulley et al. 2020</a>`{=html}). In California, increases in extreme heat days and nights have been greatest in Southern California, particularly along the South Coast (`\hyperref[ref-oehha-2018]{OEHHA 2018}`{=latex}`<a href="#ref-oehha-2018">OEHHA 2018</a>`{=html}). These regional patterns are also consistent with broader assessments documenting increases in hot days across the West during the 21st century (`\hyperref[ref-marvel-2023]{Marvel et al. 2023}`{=latex}`<a href="#marvel-2023">Marvel et al. 2023</a>`{=html}). Although areas with increasing heat stress did not always translate to reduced climatic suitability, these results may suggest that these areas could eventually impose greater climatic constraints on some species, decreasing the likelihood of establishment.
+
+Although all 18 species exhibited statistically significant changes in either heat or cold stress, these changes did not necessarily translate into significant changes in climatic suitability. Agreement in increases in predicted suitability among species was more limited than agreement for the other predictions examined in this study. For some species, such as the Asiatic rice borer and honeydew moth, significant increases in suitability were extremely limited, whereas other species, such as Old World bollworm and Sunn Pest, exhibited more spatially extensive increases. Areas exhibiting high levels of agreement across the 18 species, such as northern New England (particularly Maine) and parts of the Southeast and Intermountain West, may warrant particular attention in surveillance efforts because they may be trending toward more favorable conditions for establishment. 
+
+For invasive pests that do not occur in the CONUS, trends in predicted climatic suitability may help identify areas where conditions are becoming more favorable for potential establishment. Areas with trends toward increasing suitability in areas with important introduction pathways, such as U.S. ports of entry, and major agricultural production regions, are particularly important to consider for surveillance. Among the five species already established in the CONUS, all except LBAM exhibited decreases in predicted suitability in Texas and the Sonoran Desert, patterns that were not apparent in the aggregated maps for the 18 species. LBAM displayed the greatest increase in predicted suitability, corresponding with widespread decreases in cold stress despite widespread increases in heat stress. 
+
+As with phenology, similarities in predicted climatic suitability responses may, in part, reflect shared model parameters and climatic sensitivities. For climatic suitability, particularly comparable temperature-based stress thresholds and limits. Thus, despite differences in species biology and host use, species may exhibit similar geographic patterns of change because their modeled responses are governed by comparable thermal tolerances. However, interpreting changes in climatic suitability should also account for differences in dispersal capabilities. Species with strong dispersal capabilities, such as silver Y moth, common cutworm, and Sunn Pest, may be more capable of reaching newly suitable areas, whereas species with more limited dispersal may not readily occupy areas where climatic conditions are becoming favorable. Consequently, climatic suitability trends should be considered alongside species-specific dispersal potential when assessing changes in establishment risk.
+
+\vspace{1.5em}
+
+## **References**
+
+\begingroup
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+
+\noindent
+
+<span id="ref-mutiibwa-2015"></span>
+\phantomsection\label{ref-mutiibwa-2015}
+
+Mutiibwa, D., S. J. Vavrus, S. A. Mcafee, and T. P. Albright. 2015. Recent spatiotemporal patterns in temperature extremes across conterminous United States. Journal of Geophysical Research: Atmospheres 120:7378–7392.
+
+<span id="ref-ncei-2021"></span>
+\phantomsection\label{ref-ncei-2021}
+
+National Centers for Environmental Information (NCEI). 2021. U.S. Climate Normals. National Oceanic and Atmospheric Administration, National Centers for Environmental Information. Available online: <https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals> (accessed 7 October 2026).
+
+<span id="ref-ibeduchi-2025"></span>
+\phantomsection\label{ref-ibeduchi-2025}
+
+Ibebuchi, C. C., Lee, C. C., and S. C. Sheridan. 2025. Recent trends in extreme temperature events across the contiguous United States. International Journal of Climatology 45:e8693.
+
+<span id="ref-oehha-2018"></span>
+\phantomsection\label{ref-oehha-2018}
+
+OEHHA (Office of Environmental Health Hazard Assessment). 2018. Indicators of Climate Change in California. California Environmental Protection Agency, Sacramento, CA.
+
+<span id="ref-oswald-2018"></span>
+\phantomsection\label{ref-oswald-2018}
+
+Oswald, E. M. 2018. An analysis of the prevalence of heat waves in the United States between 1948 and 2015. Journal of Applied Meteorology and Climatology 57: 1535–1549.
+
+<span id="ref-peterson-2013"></span>
+\phantomsection\label{ref-peterson-2013}
+
+Peterson, T. C., R. R. Heim, R. Hirsch, D. P. Kaiser, H. Brooks, N. S. Diffenbaugh, R. M. Dole, et al. 2013. Monitoring and understanding changes in heat waves, cold waves, floods, and droughts in the United States: State of knowledge. Bulletin of the American Meteorological Society 94:821–834. 
+
+<span id="ref-marvel-2023"></span>
+\phantomsection\label{ref-marvel-2023}
+
+Marvel, K., W. Su, R. Delgado, S. Aarons, A. Chatterjee, M. E. Garcia, Z. Hausfather, K. Hayhoe, D. A. Hence, E. B. Jewett, A. Robel, D. Singh, A. Tripati, and R. S. Vose. 2023. Chapter 2: Climate trends. *In* A. R. Crimmins, C. W. Avery, D. R. Easterling, K. E. Kunkel, B. C. Stewart, & T. K. Maycock (Eds.), Fifth National Climate Assessment. U.S. Global Change Research Program.
+
+\par
+\endgroup
+

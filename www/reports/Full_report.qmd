@@ -309,7 +309,9 @@ Zhang, X., and F. W. Zwiers. 2004. Comment on "Applicability of prewhitening to 
 \par
 \endgroup
 
-# **Pest reports**
+# **Results**
+
+## **ii. Pest reports: trends for individual species**
 
 Select a species to jump to its Results, or download its individual report as a PDF.  
 
@@ -440,4 +442,6 @@ Select a species to jump to its Results, or download its individual report as a 
 
 {{< include TABS_content.qmd >}}
 
-See the [comparative analysis results](#comparative-analysis) report for a synthesis of trends in pest phenology and climate suitability across all 18 species.
+## **iii. Comparative analyses** {#comparative-analysis}
+
+An analysis of trends in pest phenology and climate suitability across all 18 species is the [comparative analysis report](#comparative-analysis).

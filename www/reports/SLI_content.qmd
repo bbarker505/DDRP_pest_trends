@@ -17,7 +17,7 @@ A model for SLI developed for the Degree-Day, establishment Risk, and Phenologic
 
 #### **Entire period: 1981--2025**
 
-Trends in predicted first adult emergence and egg hatch for SLI over the entire 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred across parts of the northern interior and West (@fig-sli-emergence, @fig-sli-egg-hatch). Statistically significant trends (P < 0.1) were more spatially restricted, occurring primarily in the East, the Southwest, and Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year. Only a few small, isolated areas exhibited significant trends towards later phenology.
+Trends in predicted first adult emergence and egg hatch for SLI over the entire 44-year period (1981–2025) were predominantly negative, indicating that both phenological events shifted earlier over time. Earlier phenology was spatially extensive, occurring across much of the CONUS, although trends toward later phenology occurred across parts of the Great Lakes region, Northern Great Plains, and West (@fig-sli-emergence, @fig-sli-egg-hatch). Statistically significant trends (P < 0.1) were more spatially restricted, occurring primarily in the East, the Southwest, and Intermountain West. Within these regions, predicted adult emergence and egg hatch shifted earlier by approximately 0.01–0.6 days per year. Only a few small, isolated areas exhibited significant trends towards later phenology.
 
 ```{r}
 #| echo: false
